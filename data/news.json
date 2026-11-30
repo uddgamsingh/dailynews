@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:02:52+00:00",
+ "generated_at": "2026-11-30T22:01:59+00:00",
  "failed_sources": [
   "VentureBeat AI",
   "LangChain Blog",
@@ -18,6 +18,69 @@
  "ai": [
   {
    "cat": "ai",
+   "source": "TechCrunch AI",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+   "image": "",
+   "published": "2026-11-30T21:17:40+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "The Verge AI",
+   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+   "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legi",
+   "image": "",
+   "published": "2026-11-30T20:34:30+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "The Verge AI",
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog",
+   "image": "",
+   "published": "2026-11-30T20:32:52+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "Ars Technica AI",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+   "published": "2026-11-30T20:13:36+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "TechCrunch AI",
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "image": "",
+   "published": "2026-11-30T20:09:28+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "Hacker News",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "link": "https://www.crowdgpt.net/",
+   "summary": "102 points · 42 comments on Hacker News · crowdgpt.net",
+   "image": "",
+   "published": "2026-11-30T19:48:01+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "Hacker News",
+   "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+   "link": "https://twitter.com/OpenRouter/status/2127441848339988867",
+   "summary": "16 points · 9 comments on Hacker News · twitter.com",
+   "image": "",
+   "published": "2026-11-30T19:30:21+00:00"
+  },
+  {
+   "cat": "ai",
    "source": "The Verge AI",
    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
@@ -30,7 +93,7 @@
    "source": "Hacker News",
    "title": "People must remain in control of the future",
    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-   "summary": "60 points · 88 comments on Hacker News · openai.com",
+   "summary": "67 points · 94 comments on Hacker News · openai.com",
    "image": "",
    "published": "2026-11-30T18:49:06+00:00"
   },
@@ -39,7 +102,7 @@
    "source": "Hacker News",
    "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
    "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-   "summary": "47 points · 1 comments on Hacker News · theguardian.com",
+   "summary": "50 points · 1 comments on Hacker News · theguardian.com",
    "image": "",
    "published": "2026-11-30T18:46:45+00:00"
   },
@@ -57,7 +120,7 @@
    "source": "Hacker News",
    "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
    "link": "https://twitter.com/andrewjscott/status/2127358922671497266",
-   "summary": "101 points · 43 comments on Hacker News · twitter.com",
+   "summary": "147 points · 75 comments on Hacker News · twitter.com",
    "image": "",
    "published": "2026-11-30T18:13:02+00:00"
   },
@@ -66,16 +129,25 @@
    "source": "Hacker News",
    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
    "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-   "summary": "66 points · 25 comments on Hacker News · careersatdoordash.com",
+   "summary": "143 points · 114 comments on Hacker News · careersatdoordash.com",
    "image": "",
    "published": "2026-11-30T18:11:45+00:00"
   },
   {
    "cat": "ai",
    "source": "Hacker News",
+   "title": "Homomorphically Encrypted Llama3-8B at 2 tokens/sec",
+   "link": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
+   "summary": "16 points · 7 comments on Hacker News · jeremykun.com",
+   "image": "",
+   "published": "2026-11-30T17:50:58+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "Hacker News",
    "title": "Compare AI models side by side in a spreadsheet format",
    "link": "https://gentable.ai/",
-   "summary": "22 points · 7 comments on Hacker News · gentable.ai",
+   "summary": "37 points · 11 comments on Hacker News · gentable.ai",
    "image": "",
    "published": "2026-11-30T17:47:14+00:00"
   },
@@ -84,7 +156,7 @@
    "source": "Hacker News",
    "title": "Anthropic is pausing the release of advanced AI models to improve safety",
    "link": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-   "summary": "48 points · 2 comments on Hacker News · cnn.com",
+   "summary": "49 points · 2 comments on Hacker News · cnn.com",
    "image": "",
    "published": "2026-11-30T17:23:22+00:00"
   },
@@ -147,7 +219,7 @@
    "source": "Hacker News",
    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
    "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-   "summary": "97 points · 40 comments on Hacker News · claude.com",
+   "summary": "120 points · 51 comments on Hacker News · claude.com",
    "image": "",
    "published": "2026-11-30T15:52:05+00:00"
   },
@@ -165,7 +237,7 @@
    "source": "Hacker News",
    "title": "Cryptanalytic result from Anthropic: paper title leaked",
    "link": "https://twitter.com/justalexoki/status/2127397764250456277",
-   "summary": "182 points · 295 comments on Hacker News · twitter.com",
+   "summary": "403 points · 528 comments on Hacker News · twitter.com",
    "image": "",
    "published": "2026-11-30T15:41:36+00:00"
   },
@@ -195,15 +267,6 @@
    "summary": "21 points · 4 comments on Hacker News · reuters.com",
    "image": "",
    "published": "2026-11-30T15:13:58+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "The Verge AI",
-   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-   "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legi",
-   "image": "",
-   "published": "2026-11-30T15:10:04+00:00"
   },
   {
    "cat": "ai",
@@ -264,7 +327,7 @@
    "source": "Hacker News",
    "title": "We Must Pace the Frontier, Part 2",
    "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-   "summary": "165 points · 283 comments on Hacker News · darioamodei.com",
+   "summary": "256 points · 472 comments on Hacker News · darioamodei.com",
    "image": "",
    "published": "2026-11-30T13:35:52+00:00"
   },
@@ -291,7 +354,7 @@
    "source": "Hacker News",
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "link": "https://weights-as-code.pages.dev/",
-   "summary": "414 points · 141 comments on Hacker News · weights-as-code.pages.dev",
+   "summary": "445 points · 145 comments on Hacker News · weights-as-code.pages.dev",
    "image": "",
    "published": "2026-11-30T13:00:19+00:00"
   },
@@ -309,9 +372,27 @@
    "source": "Hacker News",
    "title": "AI is now smarter than me",
    "link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-   "summary": "147 points · 130 comments on Hacker News · geohot.github.io",
+   "summary": "172 points · 180 comments on Hacker News · geohot.github.io",
    "image": "",
    "published": "2026-11-30T12:56:40+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "Hacker News",
+   "title": "Show HN: 15,000 HN-recommended books, 100 AI insights per book",
+   "link": "https://books.opendb.app/",
+   "summary": "11 points · 4 comments on Hacker News · books.opendb.app",
+   "image": "",
+   "published": "2026-11-30T12:53:12+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "Hacker News",
+   "title": "Show HN: Web app to practice piano from a MIDI file",
+   "link": "https://piano.alexitc.com",
+   "summary": "33 points · 9 comments on Hacker News · piano.alexitc.com",
+   "image": "",
+   "published": "2026-11-30T12:49:23+00:00"
   },
   {
    "cat": "ai",
@@ -327,7 +408,7 @@
    "source": "Hacker News",
    "title": "AWS Launches Quick Docs, Sheets and Slides",
    "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-   "summary": "46 points · 26 comments on Hacker News · aboutamazon.com",
+   "summary": "48 points · 27 comments on Hacker News · aboutamazon.com",
    "image": "",
    "published": "2026-11-30T09:02:38+00:00"
   },
@@ -336,7 +417,7 @@
    "source": "Hacker News",
    "title": "Google CEO promises to review Gemini-related Google account bans",
    "link": "https://twitter.com/sundarpichai/status/2127253022636130380",
-   "summary": "51 points · 18 comments on Hacker News · twitter.com",
+   "summary": "54 points · 18 comments on Hacker News · twitter.com",
    "image": "",
    "published": "2026-11-30T05:12:15+00:00"
   },
@@ -363,7 +444,7 @@
    "source": "Hacker News",
    "title": "Porting Old Llamasoft Games to iOS",
    "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-   "summary": "44 points · 10 comments on Hacker News · blog.gingerbeardman.com",
+   "summary": "47 points · 10 comments on Hacker News · blog.gingerbeardman.com",
    "image": "",
    "published": "2026-11-29T23:37:49+00:00"
   },
@@ -390,7 +471,7 @@
    "source": "Hacker News",
    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
    "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "summary": "291 points · 197 comments on Hacker News · github.com",
+   "summary": "291 points · 199 comments on Hacker News · github.com",
    "image": "",
    "published": "2026-11-29T21:46:02+00:00"
   },
@@ -426,7 +507,7 @@
    "source": "Hacker News",
    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
    "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "summary": "627 points · 567 comments on Hacker News · twitter.com",
+   "summary": "631 points · 576 comments on Hacker News · twitter.com",
    "image": "",
    "published": "2026-11-29T19:54:02+00:00"
   },
@@ -462,7 +543,7 @@
    "source": "Hacker News",
    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
    "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "summary": "319 points · 154 comments on Hacker News · ailately.com",
+   "summary": "321 points · 155 comments on Hacker News · ailately.com",
    "image": "",
    "published": "2026-11-29T18:28:11+00:00"
   },
@@ -474,96 +555,42 @@
    "summary": "17 points · 1 comments on Hacker News · aljazeera.com",
    "image": "",
    "published": "2026-11-29T18:25:25+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "link": "https://arxiv.org/abs/2611.27425",
-   "summary": "253 points · 82 comments on Hacker News · arxiv.org",
-   "image": "",
-   "published": "2026-11-29T17:12:02+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "TechCrunch AI",
-   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-   "image": "",
-   "published": "2026-11-29T15:36:00+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
-   "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-   "summary": "26 points · 5 comments on Hacker News · ft.com",
-   "image": "",
-   "published": "2026-11-29T15:19:14+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "Google account banned due to Gemini usage?",
-   "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "summary": "594 points · 373 comments on Hacker News · twitter.com",
-   "image": "",
-   "published": "2026-11-29T14:01:07+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-   "link": "https://pequalnp.com/pnp",
-   "summary": "94 points · 87 comments on Hacker News · pequalnp.com",
-   "image": "",
-   "published": "2026-11-29T13:43:04+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "AI wiki clones are hurting your favourite wiki",
-   "link": "https://wiki.arenatech.dev/ai-wiki-clones/",
-   "summary": "22 points · 5 comments on Hacker News · wiki.arenatech.dev",
-   "image": "",
-   "published": "2026-11-29T08:25:26+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
-   "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-   "summary": "15 points · 1 comments on Hacker News · ft.com",
-   "image": "",
-   "published": "2026-11-29T05:24:19+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "Human tutors beat AI at difficult maths teaching",
-   "link": "https://www.bbc.com/news/articles/c6pw47q19kngo",
-   "summary": "11 points · 3 comments on Hacker News · bbc.com",
-   "image": "",
-   "published": "2026-11-29T05:08:00+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "summary": "11 points · 0 comments on Hacker News · simonwillison.net",
-   "image": "",
-   "published": "2026-11-29T04:54:01+00:00"
   }
  ],
  "aitech": [
   {
    "cat": "aitech",
+   "source": "Ars Technica AI",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+   "published": "2026-11-30T20:13:36+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "TechCrunch AI",
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+   "image": "",
+   "published": "2026-11-30T20:09:28+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "Hacker News",
+   "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+   "link": "https://devicedaw.github.io/",
+   "summary": "35 points · 12 comments on Hacker News · devicedaw.github.io",
+   "image": "",
+   "published": "2026-11-30T19:18:14+00:00"
+  },
+  {
+   "cat": "aitech",
    "source": "Hacker News",
    "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
    "link": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-   "summary": "47 points · 1 comments on Hacker News · theguardian.com",
+   "summary": "50 points · 1 comments on Hacker News · theguardian.com",
    "image": "",
    "published": "2026-11-30T18:46:45+00:00"
   },
@@ -572,7 +599,7 @@
    "source": "Hacker News",
    "title": "A 5090 has more transistors than existed on the planet in 1972",
    "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-   "summary": "163 points · 61 comments on Hacker News · piyh.github.io",
+   "summary": "246 points · 104 comments on Hacker News · piyh.github.io",
    "image": "",
    "published": "2026-11-30T18:28:15+00:00"
   },
@@ -581,7 +608,7 @@
    "source": "Hacker News",
    "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
    "link": "https://twitter.com/andrewjscott/status/2127358922671497266",
-   "summary": "103 points · 43 comments on Hacker News · twitter.com",
+   "summary": "147 points · 75 comments on Hacker News · twitter.com",
    "image": "",
    "published": "2026-11-30T18:13:02+00:00"
   },
@@ -590,9 +617,27 @@
    "source": "Hacker News",
    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
    "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-   "summary": "66 points · 25 comments on Hacker News · careersatdoordash.com",
+   "summary": "143 points · 114 comments on Hacker News · careersatdoordash.com",
    "image": "",
    "published": "2026-11-30T18:11:45+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "Hacker News",
+   "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+   "link": "https://github.com/maam00/fujikit",
+   "summary": "47 points · 9 comments on Hacker News · github.com",
+   "image": "",
+   "published": "2026-11-30T18:08:05+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "Hacker News",
+   "title": "Homomorphically Encrypted Llama3-8B at 2 tokens/sec",
+   "link": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
+   "summary": "16 points · 7 comments on Hacker News · jeremykun.com",
+   "image": "",
+   "published": "2026-11-30T17:50:58+00:00"
   },
   {
    "cat": "aitech",
@@ -608,7 +653,7 @@
    "source": "Hacker News",
    "title": "Compare AI models side by side in a spreadsheet format",
    "link": "https://gentable.ai/",
-   "summary": "22 points · 7 comments on Hacker News · gentable.ai",
+   "summary": "37 points · 11 comments on Hacker News · gentable.ai",
    "image": "",
    "published": "2026-11-30T17:47:14+00:00"
   },
@@ -617,7 +662,7 @@
    "source": "Hacker News",
    "title": "How we got RCE in ARTEX",
    "link": "https://baldur.dk/blog/artex-go-hack-yourself/",
-   "summary": "48 points · 9 comments on Hacker News · baldur.dk",
+   "summary": "65 points · 10 comments on Hacker News · baldur.dk",
    "image": "",
    "published": "2026-11-30T17:30:06+00:00"
   },
@@ -641,10 +686,19 @@
   },
   {
    "cat": "aitech",
+   "source": "Google AI Blog",
+   "title": "How agents are reshaping software engineering",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+   "published": "2026-11-30T17:00:00+00:00"
+  },
+  {
+   "cat": "aitech",
    "source": "Hacker News",
    "title": "A Visual Guide to Agent Harnesses",
    "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-   "summary": "42 points · 2 comments on Hacker News · newsletter.maartengrootendorst.com",
+   "summary": "106 points · 16 comments on Hacker News · newsletter.maartengrootendorst.com",
    "image": "",
    "published": "2026-11-30T16:45:17+00:00"
   },
@@ -653,7 +707,7 @@
    "source": "Hacker News",
    "title": "JetBrains raises IDE prices starting February 2027",
    "link": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/",
-   "summary": "23 points · 29 comments on Hacker News · blog.jetbrains.com",
+   "summary": "27 points · 29 comments on Hacker News · blog.jetbrains.com",
    "image": "",
    "published": "2026-11-30T16:42:50+00:00"
   },
@@ -662,9 +716,18 @@
    "source": "Hacker News",
    "title": "Tech Lost Its Dream Job Status",
    "link": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
-   "summary": "66 points · 92 comments on Hacker News · exaltitude.substack.com",
+   "summary": "68 points · 93 comments on Hacker News · exaltitude.substack.com",
    "image": "",
    "published": "2026-11-30T16:37:44+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "Hacker News",
+   "title": "Show HN: ZAR – A new archive format with history, deduplication, encryption",
+   "link": "https://github.com/brmmm3/zar-rs",
+   "summary": "18 points · 3 comments on Hacker News · github.com",
+   "image": "",
+   "published": "2026-11-30T16:23:12+00:00"
   },
   {
    "cat": "aitech",
@@ -689,7 +752,7 @@
    "source": "Hacker News",
    "title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
    "link": "https://github.com/satviksinha/dictate",
-   "summary": "23 points · 4 comments on Hacker News · github.com",
+   "summary": "26 points · 5 comments on Hacker News · github.com",
    "image": "",
    "published": "2026-11-30T16:04:30+00:00"
   },
@@ -707,7 +770,7 @@
    "source": "Hacker News",
    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
    "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-   "summary": "97 points · 40 comments on Hacker News · claude.com",
+   "summary": "120 points · 51 comments on Hacker News · claude.com",
    "image": "",
    "published": "2026-11-30T15:52:05+00:00"
   },
@@ -779,7 +842,7 @@
    "source": "Hacker News",
    "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
    "link": "https://symphony.stavros.io",
-   "summary": "36 points · 11 comments on Hacker News · symphony.stavros.io",
+   "summary": "39 points · 11 comments on Hacker News · symphony.stavros.io",
    "image": "",
    "published": "2026-11-30T13:12:59+00:00"
   },
@@ -788,7 +851,7 @@
    "source": "Hacker News",
    "title": "Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README",
    "link": "https://gh-stats.com/",
-   "summary": "24 points · 8 comments on Hacker News · gh-stats.com",
+   "summary": "25 points · 8 comments on Hacker News · gh-stats.com",
    "image": "",
    "published": "2026-11-30T13:05:36+00:00"
   },
@@ -797,7 +860,7 @@
    "source": "Hacker News",
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "link": "https://weights-as-code.pages.dev/",
-   "summary": "414 points · 141 comments on Hacker News · weights-as-code.pages.dev",
+   "summary": "445 points · 145 comments on Hacker News · weights-as-code.pages.dev",
    "image": "",
    "published": "2026-11-30T13:00:19+00:00"
   },
@@ -806,16 +869,25 @@
    "source": "Hacker News",
    "title": "AI is now smarter than me",
    "link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-   "summary": "148 points · 131 comments on Hacker News · geohot.github.io",
+   "summary": "172 points · 180 comments on Hacker News · geohot.github.io",
    "image": "",
    "published": "2026-11-30T12:56:40+00:00"
   },
   {
    "cat": "aitech",
    "source": "Hacker News",
+   "title": "Show HN: Web app to practice piano from a MIDI file",
+   "link": "https://piano.alexitc.com",
+   "summary": "33 points · 9 comments on Hacker News · piano.alexitc.com",
+   "image": "",
+   "published": "2026-11-30T12:49:23+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "Hacker News",
    "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
    "link": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-   "summary": "164 points · 24 comments on Hacker News · ncase.me",
+   "summary": "175 points · 26 comments on Hacker News · ncase.me",
    "image": "",
    "published": "2026-11-30T12:41:57+00:00"
   },
@@ -824,7 +896,7 @@
    "source": "Hacker News",
    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "link": "https://github.com/QuixiAI/nvdriver",
-   "summary": "637 points · 349 comments on Hacker News · github.com",
+   "summary": "719 points · 378 comments on Hacker News · github.com",
    "image": "",
    "published": "2026-11-30T12:24:47+00:00"
   },
@@ -833,7 +905,7 @@
    "source": "Hacker News",
    "title": "People report Claude sabotages any ML-related projects/tasks",
    "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "summary": "987 points · 327 comments on Hacker News · reddit.com",
+   "summary": "1005 points · 338 comments on Hacker News · reddit.com",
    "image": "",
    "published": "2026-11-30T12:09:28+00:00"
   },
@@ -842,7 +914,7 @@
    "source": "Hacker News",
    "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
    "link": "https://github.com/0xSufi/fieldforge",
-   "summary": "71 points · 11 comments on Hacker News · github.com",
+   "summary": "86 points · 14 comments on Hacker News · github.com",
    "image": "",
    "published": "2026-11-30T12:05:44+00:00"
   },
@@ -869,7 +941,7 @@
    "source": "Hacker News",
    "title": "Google CEO promises to review Gemini-related Google account bans",
    "link": "https://twitter.com/sundarpichai/status/2127253022636130380",
-   "summary": "51 points · 18 comments on Hacker News · twitter.com",
+   "summary": "54 points · 18 comments on Hacker News · twitter.com",
    "image": "",
    "published": "2026-11-30T05:12:15+00:00"
   },
@@ -878,7 +950,7 @@
    "source": "Hacker News",
    "title": "Emulator for Symbolics XL-1200 Lisp machine",
    "link": "https://unya.github.io/xl1200-emu/",
-   "summary": "102 points · 18 comments on Hacker News · unya.github.io",
+   "summary": "105 points · 20 comments on Hacker News · unya.github.io",
    "image": "",
    "published": "2026-11-30T04:17:15+00:00"
   },
@@ -887,7 +959,7 @@
    "source": "Hacker News",
    "title": "Update on Google Account Suspensions",
    "link": "https://twitter.com/NewsFromGoogle/status/2127222026578563134",
-   "summary": "50 points · 13 comments on Hacker News · twitter.com",
+   "summary": "51 points · 14 comments on Hacker News · twitter.com",
    "image": "",
    "published": "2026-11-30T03:21:31+00:00"
   },
@@ -896,7 +968,7 @@
    "source": "Hacker News",
    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
    "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-   "summary": "268 points · 232 comments on Hacker News · videocardz.com",
+   "summary": "273 points · 233 comments on Hacker News · videocardz.com",
    "image": "",
    "published": "2026-11-30T00:53:27+00:00"
   },
@@ -923,7 +995,7 @@
    "source": "Hacker News",
    "title": "Claude and I found a dwarf planet candidate",
    "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "summary": "503 points · 187 comments on Hacker News · joshuawolk.com",
+   "summary": "513 points · 188 comments on Hacker News · joshuawolk.com",
    "image": "",
    "published": "2026-11-29T23:39:37+00:00"
   },
@@ -932,7 +1004,7 @@
    "source": "Hacker News",
    "title": "Porting Old Llamasoft Games to iOS",
    "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-   "summary": "44 points · 10 comments on Hacker News · blog.gingerbeardman.com",
+   "summary": "47 points · 10 comments on Hacker News · blog.gingerbeardman.com",
    "image": "",
    "published": "2026-11-29T23:37:49+00:00"
   },
@@ -941,7 +1013,7 @@
    "source": "Hacker News",
    "title": "Post-quantum encryption adoption",
    "link": "https://radar.cloudflare.com/post-quantum",
-   "summary": "415 points · 223 comments on Hacker News · radar.cloudflare.com",
+   "summary": "418 points · 235 comments on Hacker News · radar.cloudflare.com",
    "image": "",
    "published": "2026-11-29T23:31:48+00:00"
   },
@@ -968,7 +1040,7 @@
    "source": "Hacker News",
    "title": "The End of Robot Learning and the Last Research Agenda",
    "link": "https://vedder.io/misc/end_of_robot_learning.html",
-   "summary": "75 points · 42 comments on Hacker News · vedder.io",
+   "summary": "76 points · 44 comments on Hacker News · vedder.io",
    "image": "",
    "published": "2026-11-29T21:48:10+00:00"
   },
@@ -977,7 +1049,7 @@
    "source": "Hacker News",
    "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
    "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "summary": "291 points · 197 comments on Hacker News · github.com",
+   "summary": "291 points · 199 comments on Hacker News · github.com",
    "image": "",
    "published": "2026-11-29T21:46:02+00:00"
   },
@@ -1025,81 +1097,135 @@
    "summary": "29 points · 37 comments on Hacker News · wideband.dev",
    "image": "",
    "published": "2026-11-29T18:35:17+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Have You Tried Using Your Agent?",
-   "link": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
-   "summary": "38 points · 43 comments on Hacker News · blog.jim-nielsen.com",
-   "image": "",
-   "published": "2026-11-29T18:04:50+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Microplastics in household dust",
-   "link": "https://idw-online.de/en/news881452",
-   "summary": "209 points · 235 comments on Hacker News · idw-online.de",
-   "image": "",
-   "published": "2026-11-29T17:48:42+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "link": "https://arxiv.org/abs/2611.27425",
-   "summary": "253 points · 82 comments on Hacker News · arxiv.org",
-   "image": "",
-   "published": "2026-11-29T17:12:02+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-   "link": "https://bbenchoff.com/pages/Salesforce.html",
-   "summary": "76 points · 34 comments on Hacker News · bbenchoff.com",
-   "image": "",
-   "published": "2026-11-29T16:32:52+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "A portable SCTP userland stack",
-   "link": "https://github.com/sctplab/usrsctp",
-   "summary": "41 points · 45 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-11-29T15:51:41+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Google account banned due to Gemini usage?",
-   "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "summary": "594 points · 373 comments on Hacker News · twitter.com",
-   "image": "",
-   "published": "2026-11-29T14:01:07+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "The Tao of Coding with Agent Harnesses",
-   "link": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
-   "summary": "19 points · 0 comments on Hacker News · vivekchopra.com",
-   "image": "",
-   "published": "2026-11-29T13:54:01+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-   "link": "https://pequalnp.com/pnp",
-   "summary": "94 points · 87 comments on Hacker News · pequalnp.com",
-   "image": "",
-   "published": "2026-11-29T13:43:04+00:00"
   }
  ],
  "intl": [
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Top Democrat accuses House Republicans of ‘trying to bury’ Jensen Huang ‘scandal’ – US politics live",
+   "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "summary": "Hakeem Jeffries comment comes on eve of closed-door questioning of reinstalled Nvidia CEO whose affair with alleged Chinese spy caused uproar Sign up for the Breaking News US email Ahead of Melania Trump’s event welcomin",
+   "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f",
+   "published": "2026-11-30T21:45:41+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+   "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+   "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent",
+   "image": "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=140&quality=85&auto=format&fit=max&s=d9259f666624fb7886ef7c8aca41a82a",
+   "published": "2026-11-30T21:23:57+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "Al Jazeera",
+   "title": "Nine nations sign charter for world’s first global defence bank",
+   "link": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+   "summary": "Canada has championed the creation of the DSRB bank, securing roughly $4bn to fund defence projects among member states.",
+   "image": "",
+   "published": "2026-11-30T21:07:11+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+   "summary": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-free Get our daily political email , free app or daily news podcast The Greens will help the Albanese government secure its $10bn-a-year free t",
+   "image": "https://i.guim.co.uk/img/media/d5fb09657851d45f8199440035f90c04a0776673/1220_19_5122_4098/master/5122.jpg?width=140&quality=85&auto=format&fit=max&s=59729382b0fb1a88758a3bf8f5df1591",
+   "published": "2026-11-30T20:54:51+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "Al Jazeera",
+   "title": "Poland’s president blocks bid to ease restrictions on abortion",
+   "link": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+   "summary": "The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one",
+   "image": "",
+   "published": "2026-11-30T20:54:48+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "Al Jazeera",
+   "title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+   "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
+   "summary": "Georgetown academic is subject of several legal challenges, as the Trump administration seeks to deport him.",
+   "image": "",
+   "published": "2026-11-30T20:51:35+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "NPR World",
+   "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+   "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6276x3942+0+0/resize/6276x3942!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fad%2F33%2Fd7e5bc5646e0bd0322bac6e3c769%2Fbassam.jpg",
+   "published": "2026-11-30T20:46:16+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+   "link": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+   "summary": "Storm, supercharged by El Niño, expected to bring heavy rain and winds in second cyclone on west coast this week The mayor of Los Angeles , Karen Bass, urged residents to work from home as a powerful, potentially “life-t",
+   "image": "https://i.guim.co.uk/img/media/1b92abae746c19a2d199a36b0969a0fa1dce94ba/596_0_5415_4333/master/5415.jpg?width=140&quality=85&auto=format&fit=max&s=448896c16054f9679a51a98d8a278b48",
+   "published": "2026-11-30T20:44:12+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "Al Jazeera",
+   "title": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+   "link": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
+   "summary": "Ol Pejeta conservancy says CEO Justin Heath will step down from his role as investigation continues.",
+   "image": "",
+   "published": "2026-11-30T20:38:40+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "BBC World",
+   "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+   "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+   "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+   "published": "2026-11-30T20:25:07+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Magnitude 6.8 quake shakes southern Mexico a day after major Alaska tremor",
+   "link": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
+   "summary": "Earthquake with epicenter in Chiapas follows significant activity in Alaska and California over last three days A magnitude 6.8 earthquake shook large areas of southern Mexico on Monday, the third major quake in the west",
+   "image": "https://i.guim.co.uk/img/media/11a8f11c577d9fbaa831a4717fba0e6d3b5c117e/318_452_1505_1204/master/1505.jpg?width=140&quality=85&auto=format&fit=max&s=382b1464166156650b9967441e1ed18a",
+   "published": "2026-11-30T20:20:14+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Knicks reportedly skipping White House visit despite owner Dolan’s desire to accept invite",
+   "link": "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite",
+   "summary": "No NBA champion has visited Trump’s White House Knicks owner is ally of US president The New York Knicks appear to be the latest NBA champions to skip a visit to Donald Trump’s White House. The Athletic reported on Monda",
+   "image": "https://i.guim.co.uk/img/media/152c1792dfbc6db4a835ea4c18d30c64c7f8f3b4/379_0_3777_3023/master/3777.jpg?width=140&quality=85&auto=format&fit=max&s=43661c1bc24373e65d79fc1f244ce006",
+   "published": "2026-11-30T20:11:05+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Spelling and grammar tests for primary school leavers to be scrapped in England",
+   "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+   "summary": "Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hours Teaching GCSE topics younger risks turning schools into ‘early exam factories’, Powell warns The government is to scrap",
+   "image": "https://i.guim.co.uk/img/media/15ab72552c5684a6d1c1feaf11288e0d8b7dcf3d/937_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=d67a6ac4e9a88f69135caf1d8ba5bbfd",
+   "published": "2026-11-30T19:59:42+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Labour on collision course with unions as workers face real-terms pay cut next year",
+   "link": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+   "summary": "Treasury wants to limit public sector pay awards to 2.4% for 2027-28 and says bigger increase could mean cuts to services Labour is on a collision course with unions over public sector pay after it emerged that millions",
+   "image": "https://i.guim.co.uk/img/media/23eed7cd494225e0d622b3d0e3cacb8661efc633/798_46_4073_3258/master/4073.jpg?width=140&quality=85&auto=format&fit=max&s=21c9c4e1bae4eea4aeb0f59b27d48949",
+   "published": "2026-11-30T19:55:48+00:00"
+  },
   {
    "cat": "intl",
    "source": "The Guardian World",
@@ -1132,7 +1258,7 @@
    "source": "The Guardian World",
    "title": "Two children found dead in Sydney after woman’s body pulled from water near Wedding Cake Rock",
    "link": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
-   "summary": "Police respond to reports of body in the water and later locate a boy and a girl deceased in a unit in Sydney’s south NSW police are investigating after a woman’s body was pulled from the water off Sydney’s south-east an",
+   "summary": "Police respond to reports of body in the water and later locate a boy and a girl deceased in a unit in Sydney’s south Get our breaking news email , free app or daily news podcast New South Wales police are investigating",
    "image": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=f6da041b0a7843f628340f4ba53d4c40",
    "published": "2026-11-30T19:46:17+00:00"
   },
@@ -1165,15 +1291,6 @@
   },
   {
    "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Nvidia announces new export controls before lawmakers grill reinstated CEO on Capitol Hill – live",
-   "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-   "summary": "Jensen Huang, who was reinstalled as Nvidia CEO after he was ousted for a relationship with an alleged Chinese spy, will face House lawmakers tomorrow Sign up for the Breaking News US email Ahead of Melania Trump’s event",
-   "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f",
-   "published": "2026-11-30T19:36:54+00:00"
-  },
-  {
-   "cat": "intl",
    "source": "Al Jazeera",
    "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
    "link": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
@@ -1198,15 +1315,6 @@
    "summary": "Proposed legislation comes after multiple cases of political candidates or federal staffers placing bets on platforms like Kalshi and Polymarket Two congressional Democrats are pushing for a ban on US leaders using predi",
    "image": "https://i.guim.co.uk/img/media/83511516c20f56ea8426763b924287ba618567ad/763_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=2f4bcb10d30ac4ede6856eb49f3ee040",
    "published": "2026-11-30T19:21:58+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "‘New settings, new stakes’: Ryan Gosling stars in first trailer for Star Wars: Starfighter",
-   "link": "https://www.theguardian.com/film/2026/nov/30/star-wars-starfighter-ryan-gosling",
-   "summary": "Latest expansion in George Lucas’s franchise sees Gosling as a rogue pilot alongside Amy Adams and Matt Smith Moviegoers are headed back to a galaxy far, far away – Disney has released the first look at Star Wars: Starfi",
-   "image": "https://i.guim.co.uk/img/media/eb5cd0610885c9eba34a99e1fd0e55f6c09c8de8/338_0_1670_1336/master/1670.jpg?width=140&quality=85&auto=format&fit=max&s=02c021970e8241ed56b699ed78e08294",
-   "published": "2026-11-30T18:43:33+00:00"
   },
   {
    "cat": "intl",
@@ -1256,7 +1364,7 @@
   {
    "cat": "intl",
    "source": "The Guardian World",
-   "title": "Man who stole Meta glasses accidentally recorded himself with them, Canadian police say",
+   "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
    "link": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
    "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses w",
    "image": "https://i.guim.co.uk/img/media/14b50de35fcbd232b9a04e57dbccf3f6b3f73e59/0_34_1208_966/master/1208.jpg?width=140&quality=85&auto=format&fit=max&s=66884240f5ae1c1860c3fd610e487990",
@@ -1274,9 +1382,9 @@
   {
    "cat": "intl",
    "source": "Al Jazeera",
-   "title": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
+   "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
    "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-   "summary": "US-backed body's envoy Nickolay Mladenov says Israel has approved move to stand up Gaza \"Stabilization Force\".",
+   "summary": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
    "image": "",
    "published": "2026-11-30T18:13:33+00:00"
   },
@@ -1288,24 +1396,6 @@
    "summary": "The latest move in a back-and-forth brawl between the access to each other's media content.",
    "image": "",
    "published": "2026-11-30T18:10:34+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
-   "link": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
-   "summary": "Storm, supercharged by El Niño, expected to bring heavy rain and winds in second cyclone on west coast this week The mayor of Los Angeles , Karen Bass, urged residents to work from home as a powerful, potentially “life-t",
-   "image": "https://i.guim.co.uk/img/media/1b92abae746c19a2d199a36b0969a0fa1dce94ba/596_0_5415_4333/master/5415.jpg?width=140&quality=85&auto=format&fit=max&s=448896c16054f9679a51a98d8a278b48",
-   "published": "2026-11-30T18:05:53+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Residents claim victory as ‘monster’ UK warehouse is blocked from expanding",
-   "link": "https://www.theguardian.com/uk-news/2026/nov/30/astley-whistl-warehouse-blocked-expanding-operations-greater-manchester",
-   "summary": "Whistl faces restrictions on Greater Manchester hub after campaigners said noise was causing ‘catastrophic’ impact Residents who fought a legal challenge against a “monster” warehouse metres from their homes have declare",
-   "image": "https://i.guim.co.uk/img/media/6f2cb4a2b83ba66663bcf75969ce8f31a104fac8/1543_83_7097_5677/master/7097.jpg?width=140&quality=85&auto=format&fit=max&s=ba6309db0b17d681b22349bb8ff7da1e",
-   "published": "2026-11-30T18:00:00+00:00"
   },
   {
    "cat": "intl",
@@ -1327,30 +1417,12 @@
   },
   {
    "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – as it happened",
-   "link": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
-   "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at whi",
-   "image": "https://i.guim.co.uk/img/media/a29ce465f371f9983cdca1599af7d205f924bbc6/901_0_4491_3592/master/4491.jpg?width=140&quality=85&auto=format&fit=max&s=4f878aee0bd40f26c1e5d198488db0a5",
-   "published": "2026-11-30T17:46:08+00:00"
-  },
-  {
-   "cat": "intl",
    "source": "Al Jazeera",
    "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
    "link": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
    "summary": "Together leader Naftali Bennet left Abu Dhabi with understanding UAE could back a unity gov't with Israeli PM Netanyahu.",
    "image": "",
    "published": "2026-11-30T17:44:09+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "North Carolina police investigated after video shows woman dragged from home",
-   "link": "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged",
-   "summary": "Woman who flashed headlights to warn drivers of police was followed home and wrestled to the ground by officers Police in North Carolina have launched an investigation into their own conduct after footage emerged of an a",
-   "image": "https://i.guim.co.uk/img/media/a8738f8c64bdae96c0614fa917b591bc93ee1c3f/101_0_1536_1228/master/1536.jpg?width=140&quality=85&auto=format&fit=max&s=0f06bd65b98a20a1774d106a1338bc9c",
-   "published": "2026-11-30T17:41:46+00:00"
   },
   {
    "cat": "intl",
@@ -1507,24 +1579,6 @@
   },
   {
    "cat": "intl",
-   "source": "Al Jazeera",
-   "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-   "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
-   "summary": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
-   "image": "",
-   "published": "2026-11-30T15:22:27+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "Al Jazeera",
-   "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
-   "link": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-   "summary": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.",
-   "image": "",
-   "published": "2026-11-30T15:20:40+00:00"
-  },
-  {
-   "cat": "intl",
    "source": "The Guardian World",
    "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
    "link": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
@@ -1540,15 +1594,6 @@
    "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries repo",
    "image": "https://i.guim.co.uk/img/media/a406169e168f7dcf703aa177cec24da482d04190/549_79_3358_2687/master/3358.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce97e0da61b2a70e676ebf92402a",
    "published": "2026-11-30T15:10:33+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "Al Jazeera",
-   "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
-   "link": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
-   "summary": "A dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.",
-   "image": "",
-   "published": "2026-11-30T14:50:50+00:00"
   },
   {
    "cat": "intl",
@@ -1588,68 +1633,104 @@
   },
   {
    "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Wilson government needs to plug 500-megawatt power shortfall by mid-2029, energy market operator says",
-   "link": "https://www.theguardian.com/environment/2026/dec/01/jess-wilson-coalition-victoria-energy-power-supply-shortage",
-   "summary": "AEMO outlook shows Victoria will be hit by energy supply gaps a year earlier than expected, partly due to Snowy 2.0 delays Get our breaking news email , free app or daily news podcast The newly elected Wilson government",
-   "image": "https://i.guim.co.uk/img/media/b54f2bca898b2745afa0f7b1863b7f84da348e2f/125_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=d340ee08caf1d7a175c2e97b9573035c",
-   "published": "2026-11-30T13:01:53+00:00"
-  },
-  {
-   "cat": "intl",
    "source": "BBC World",
    "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
    "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
    "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg",
    "published": "2026-11-30T12:45:13+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "NPR World",
-   "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-   "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
-   "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-156164",
-   "published": "2026-11-30T12:20:11+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "BBC World",
-   "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-   "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
-   "published": "2026-11-30T12:15:33+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "BBC World",
-   "title": "Russian tourist killed in South Africa hippo attack",
-   "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-   "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
-   "published": "2026-11-30T12:09:09+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-   "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-   "summary": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the",
-   "image": "https://i.guim.co.uk/img/media/79e0a52bb9047e0845a924f1e8acc48f1199cf73/1638_230_4457_3567/master/4457.jpg?width=140&quality=85&auto=format&fit=max&s=dc277d3eae84c811fac73e96c2dd41e7",
-   "published": "2026-11-30T12:03:53+00:00"
   }
  ],
  "sports": [
   {
    "cat": "sports",
    "source": "BBC Sport",
-   "title": "Listen: The Monday Night Club",
-   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-   "summary": "Mark Chapman and guests debate the weekend's football.",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg",
-   "published": "2026-11-30T21:00:00+00:00"
+   "title": "Browns quarterback Watson's season ended by injury",
+   "link": "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Deshaun Watson's turbulent spell with the Cleveland Browns might be over having been ruled out for the rest of the NFL season after a serious knee injury.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd5b/live/8943ace0-ed01-11f1-acab-11ae6ecdc5c2.jpg",
+   "published": "2026-11-30T21:44:15+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "Times of India Sports",
+   "title": "IND vs NZ, 2nd Test: India face weather threat as Rahul, Padikkal keep New Zealand at bay",
+   "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand-live-score-ind-vs-nz-2nd-test-day-5-2026-match-today-scorecard-kl-rahul-shubman-gill-rain-hagley-oval-christchurch-weather-forecast-live-streaming/liveblog/136301011.cms",
+   "summary": "",
+   "image": "https://static.toiimg.com/photo/msid-136301011,imgsize-1603863.cms",
+   "published": "2026-11-30T21:15:34+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "BBC Sport",
+   "title": "Broncos 'shocked' by death of defensive coach Cain",
+   "link": "https://www.bbc.co.uk/sport/american-football/articles/crp3ed8qq32vo?at_medium=RSS&at_campaign=rss",
+   "summary": "The Denver Broncos are in mourning after the \"sudden\" death of defensive line coach Jamar Cain aged 46.",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fa2/live/b591a1d0-ecfc-11f1-acab-11ae6ecdc5c2.jpg",
+   "published": "2026-11-30T21:06:40+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "Guardian Sport",
+   "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
+   "link": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+   "summary": "Rather than bemoan a system that broadcasters love in the age of endless content, City would be better off using rage over the Gyökeres event to fuel their season “The monkey’s out of the bottle, man.” “That’s not, like,",
+   "image": "https://i.guim.co.uk/img/media/74d7a21151541abfc22707cfcf86e820131bf6bc/691_373_3613_2892/master/3613.jpg?width=140&quality=85&auto=format&fit=max&s=6d095b85b1446aed74bfccd7ad7c9a00",
+   "published": "2026-11-30T21:00:40+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "The Hindu Sport",
+   "title": "Padikkal has worked hard to improve his technique: Kotak",
+   "link": "https://www.thehindu.com/sport/cricket/padikkal-has-worked-hard-to-improve-his-technique-kotak/article71761384.ece",
+   "summary": "Rahul’s vigil, along with Devdutt Padikkal’s knock, gave India a solid start in the fourth innings of the second Test against New Zealand at Hagley Oval",
+   "image": "https://th-i.thgim.com/public/incoming/3irnay/article71762743.ece/alternates/LANDSCAPE_1200/New_Zealand_India_Cricket_34645.jpg",
+   "published": "2026-11-30T20:52:38+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "Sky Sports",
+   "title": "Three key questions as Lionesses' prepare for pivotal World Cup playoff",
+   "link": "https://www.skysports.com/football/news/12040/13618501/lionesses-reporter-notebook-three-key-questions-ahead-of-pivotal-world-cup-playoff-with-ukraine",
+   "summary": "There are three questions looming over the England squad going into this must-win World Cup playoff against Ukraine.",
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-russo-england-toone_7420884.png?20261130205219",
+   "published": "2026-11-30T20:50:00+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "Guardian Sport",
+   "title": "Knicks reportedly skipping White House visit despite owner Dolan’s desire to accept invite",
+   "link": "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite",
+   "summary": "No NBA champion has visited Trump’s White House Knicks owner is ally of US president The New York Knicks appear to be the latest NBA champions to skip a visit to Donald Trump’s White House. The Athletic reported on Monda",
+   "image": "https://i.guim.co.uk/img/media/152c1792dfbc6db4a835ea4c18d30c64c7f8f3b4/379_0_3777_3023/master/3777.jpg?width=140&quality=85&auto=format&fit=max&s=43661c1bc24373e65d79fc1f244ce006",
+   "published": "2026-11-30T20:11:05+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "BBC Sport",
+   "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
+   "summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf3/live/b7a22490-ecf7-11f1-acab-11ae6ecdc5c2.jpg",
+   "published": "2026-11-30T20:06:34+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "The Hindu Sport",
+   "title": "World chess championship: Sindarov doubles the trouble for Gukesh",
+   "link": "https://www.thehindu.com/sport/world-chess-championship-sindarov-doubles-the-trouble-for-gukesh/article71762675.ece",
+   "summary": "Javokhir Sindarov has remarkably taken a massive two-point lead going into the second rest day; he now needs another 3.5 points to dethrone Gukesh as eight games remain",
+   "image": "https://th-i.thgim.com/public/incoming/p58t1h/article71762725.ece/alternates/LANDSCAPE_1200/AFP_D93H6WF.jpg",
+   "published": "2026-11-30T19:58:59+00:00"
+  },
+  {
+   "cat": "sports",
+   "source": "Guardian Sport",
+   "title": "⁠Broncos ‘devastated’ by shock death of defensive line coach ⁠Jamar Cain at age of 46",
+   "link": "https://www.theguardian.com/sport/2026/nov/30/denver-broncos-devastated-by-death-of-defensive-line-coach-jamar-cain",
+   "summary": "Cain joined ⁠head coach ⁠Sean Payton’s staff ⁠in ​2023 Described by team as ‘gifted ​coach and excellent ‌teacher’ The Denver Broncos have announced the sudden death of defensive line coach ⁠Jamar Cain. He was 46 years o",
+   "image": "https://i.guim.co.uk/img/media/a40ca298d1cd25883131c15bc0981635b17f5f17/643_198_4072_3258/master/4072.jpg?width=140&quality=85&auto=format&fit=max&s=a338714396543d204b9648d515398f49",
+   "published": "2026-11-30T19:52:20+00:00"
   },
   {
    "cat": "sports",
@@ -1672,11 +1753,11 @@
   {
    "cat": "sports",
    "source": "Sky Sports",
-   "title": "Hunter warns heavyweight rivals: 'I'll get back where I belong!'",
-   "link": "https://www.skysports.com/boxing/news/12040/13618544/michael-hunter-sends-out-warning-to-heavyweight-rivals-as-he-vows-to-resume-his-pursuit-of-a-world-title-fight",
-   "summary": "Michael Hunter has warned heavyweight rivals that he is returning to \"where I know I belong\".",
-   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-michael-hunter-boxing_7420860.jpg?20261130193510",
-   "published": "2026-11-30T19:21:00+00:00"
+   "title": "Littler wanted different draw for World Darts Championship",
+   "link": "https://www.skysports.com/darts/news/12040/13618528/luke-littler-wanted-someone-different-after-being-drawn-against-christian-kist-at-world-darts-championship",
+   "summary": "Luke Littler admitted he \"wanted someone different\" after being drawn against 2012 BDO world champion Christian Kist at the World Darts Championship.",
+   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-darts-littler-kist_7420864.jpg?20261130194550",
+   "published": "2026-11-30T19:35:00+00:00"
   },
   {
    "cat": "sports",
@@ -1719,8 +1800,8 @@
    "source": "Guardian Sport",
    "title": "Sindarov puts world chess title match in chokehold with second win over Gukesh",
    "link": "https://www.theguardian.com/sport/2026/nov/30/world-chess-championship-game-6-gukesh-sindarov-win",
-   "summary": "Sindarov wins in 25 moves with black to lead 4–2 Challenger sacrifices rook for knight on move 13 Game 7 follows Tuesday’s rest day in Geneva Replay 22 classic world championship games Gukesh Dommaraju’s defense of the w",
-   "image": "https://i.guim.co.uk/img/media/70e4c11c93e098f76ddcfcb6087fb64a639db090/547_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=278b438fd79b9729a0e67312cfe43bee",
+   "summary": "Sindarov wins in 25 moves with black to lead 4–2 Challenger sacrifices rook for knight on move 13 Game 7 follows Tuesday’s rest day in Geneva Replay 22 classic world championship games The battle for the world chess titl",
+   "image": "https://i.guim.co.uk/img/media/0751884e4a3a43b97462a79bd88e4d87f6f6fe02/418_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=b81594881231afdf28e1ca7cf08e94e0",
    "published": "2026-11-30T18:52:10+00:00"
   },
   {
@@ -1914,15 +1995,6 @@
   },
   {
    "cat": "sports",
-   "source": "Sky Sports",
-   "title": "Littler faces Kist as Greaves plays Wade in World Darts Championship first round",
-   "link": "https://www.skysports.com/darts/news/12040/13618311/world-darts-championship-luke-littler-faces-christian-kist-in-first-round-as-alexandra-palace-showpiece-draw-revealed",
-   "summary": "Luke Littler will face former Lakeside champion Christian Kist in the first round of the World Darts Championship.",
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-luke-littler-darts_7408190.jpg?20261116220110",
-   "published": "2026-11-30T16:54:00+00:00"
-  },
-  {
-   "cat": "sports",
    "source": "BBC Sport",
    "title": "Returning Grainger aims to prolong Wales' World Cup wait",
    "link": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
@@ -2109,90 +2181,162 @@
    "summary": "Manchester United are not too good to go down. But they are playing the football of a team who believe they are. That could be a problem if they are unable to adjust their approach because the other teams down the bottom",
    "image": "https://e1.365dm.com/26/11/1920x1080/skysports-lisandro-martinez_7420453.jpg?20261130114230",
    "published": "2026-11-30T15:00:00+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "ESPNcricinfo",
-   "title": "Jitesh stars in Baroda chase after Delhi lose 7 for 14",
-   "link": "https://www.cricinfo.com/ci/content/story/1564820.html?ex_cid=OTC-RSS",
-   "summary": "Baroda made light work of the modest target of 151 despite a double-strike from Digvesh Rathi",
-   "image": "http://p.imgci.com/db/PICTURES/CMS/401600/401628.jpg",
-   "published": "2026-11-30T14:58:48+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "BBC Sport",
-   "title": "Veteran Vince signs new Hampshire T20 deal",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckr5geej1m59o?at_medium=RSS&at_campaign=rss",
-   "summary": "The T20 Blast's all-time leading run-scorer James Vince outlines a \"determination\" to win the competition again after signing a new Hampshire deal.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee54/live/514f7720-ecc9-11f1-9bde-a990e3a760d4.jpg",
-   "published": "2026-11-30T14:58:30+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "Sky Sports",
-   "title": "Qatar 'confident' in chances over Olympic bid",
-   "link": "https://www.skysports.com/watch/video/13618414/qatar-confident-in-chances-over-olympic-bid",
-   "summary": "Sky Sports F1's Craig Slater talks to Hassan Al Thawadi, the Managing Director for delivery and legacy of the Supreme Committee, about the Qatar Grand Prix and Qatar's bid for the Olympic Games.",
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-qatar-f1_7420614.jpg?20261130150321",
-   "published": "2026-11-30T14:54:00+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "BBC Sport",
-   "title": "Attempted murder investigation into Marseille violence",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
-   "summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg",
-   "published": "2026-11-30T14:48:06+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "Guardian Sport",
-   "title": "Manchester City cheats verdict leaves feeling in squad that referees are doing them no favours",
-   "link": "https://www.theguardian.com/football/2026/nov/30/manchester-city-feeling-in-squad-referees-no-favours-cheats-verdict-arsenal-premier-league",
-   "summary": "City angry at several decisions during draw at Arsenal Players reluctant to go public with appeal result pending Manchester City continue to rage about the refereeing decisions in the 2-2 draw at Arsenal on Sunday, with",
-   "image": "https://i.guim.co.uk/img/media/932a76f952bd080f39beb6f994aedf2e2d483961/179_0_2412_1930/master/2412.jpg?width=140&quality=85&auto=format&fit=max&s=9ca54d3b51a63b4fd19a8d4183fed46b",
-   "published": "2026-11-30T14:20:55+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "Times of India Sports",
-   "title": "Premier League: Man City furious after VAR controversy in dramatic Arsenal draw",
-   "link": "https://timesofindia.indiatimes.com/sports/football/epl/top-stories/we-need-to-wait-for-the-apology-man-city-furious-after-var-controversy-in-dramatic-arsenal-draw/articleshow/136298029.cms",
-   "summary": "Manchester City faced controversy following their 2-2 draw against Arsenal, leading to demands for explanations from Pro Ref. City players protested against decisions, particularly a late handball appeal that was deemed",
-   "image": "https://static.toiimg.com/photo/msid-136298187,imgsize-508711.cms",
-   "published": "2026-11-30T13:48:52+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "BBC Sport",
-   "title": "West Ham's Bowen might face lengthy injury lay-off",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
-   "summary": "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9032/live/839933c0-ecb4-11f1-8c26-c73f200610dd.jpg",
-   "published": "2026-11-30T13:35:18+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "Guardian Sport",
-   "title": "Hamburg ‘zombie’ Mario Vuskovic finally returns from doping ban to deny Bayern",
-   "link": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
-   "summary": "Croatian defender spent four years out after testing positive for EPO and said the Bayern game was biggest of his life As the final whistle went an overwhelming wave of tiredness, relief and happiness washed over Mario V",
-   "image": "https://i.guim.co.uk/img/media/db59888957f5e1685125dec3d0de18ddf3c0d720/824_248_5661_4528/master/5661.jpg?width=140&quality=85&auto=format&fit=max&s=a31d2abd9173c1236d835e32b6cd7c5e",
-   "published": "2026-11-30T13:25:23+00:00"
   }
  ],
  "national": {
   "IN": [
    {
     "cat": "nat",
+    "source": "Times of India",
+    "title": "BJP attacks Congress, says it's paying price for 'betrayal'",
+    "link": "https://timesofindia.indiatimes.com/india/bjp-attacks-congress-says-its-paying-price-for-betrayal/articleshow/136307890.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307902,imgsize-1475347.cms",
+    "published": "2026-11-30T21:50:05+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "INDIA bloc to go all out to stay united, scuttle bills",
+    "link": "https://timesofindia.indiatimes.com/india/india-bloc-to-go-all-out-to-stay-united-scuttle-bills/articleshow/136307860.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307871,imgsize-1370106.cms",
+    "published": "2026-11-30T21:44:02+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "The Hindu",
-    "title": "Special Parliamentary session on Delimitation highlights: Lok Sabha adjourned for the day; voting on Bills likely on Dec. 1",
-    "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
-    "summary": "The Opposition centred its objections on issued that using old census data could affect SC/ST representation and that the exercise carried risks of gerrymandering",
+    "title": "Odisha Assembly adjourned sine die 24 days ahead of schedule after passage of Appropriation Bill",
+    "link": "https://www.thehindu.com/news/national/odisha/odisha-assembly-adjourned-sine-die-24-days-ahead-of-schedule-after-passage-of-appropriation-bill/article71762749.ece",
+    "summary": "The Odisha Appropriation Bill (No. 2), 2026 authorises the State government to spend an additional ₹24,150 crore from its consolidated funds during the 2026-27 financial year",
+    "image": "https://th-i.thgim.com/public/incoming/ul2o9s/article71762884.ece/alternates/LANDSCAPE_1200/20261118351L.jpg",
+    "published": "2026-11-30T21:39:50+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "The Hindu",
+    "title": "Bihar scraps provision barring premature release of public servant murder convicts",
+    "link": "https://www.thehindu.com/news/national/bihar/bihar-scraps-provision-barring-premature-release-of-public-servant-murder-convicts/article71762747.ece",
+    "summary": "The notification also cited a Supreme Court judgement of November 26, when a petition challenging the release from jail of former MP Anand Mohan, who had been awarded a life sentence for the murder of IAS officer G. Kris",
+    "image": "https://th-i.thgim.com/public/news/international/eh5hf/article71117134.ece/alternates/LANDSCAPE_1200/iStock-1472266336.jpg",
+    "published": "2026-11-30T21:27:58+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "Every vote counts: From haldi ceremonies and hospitals, MPs rush to Delhi to vote on delimitation Bills",
+    "link": "https://timesofindia.indiatimes.com/india/every-vote-counts-from-haldi-ceremony-and-hospital-mps-rush-to-delhi-to-vote/articleshow/136307660.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307672,imgsize-1420112.cms",
+    "published": "2026-11-30T21:26:23+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "Who's the chief whip? Abhishek Banerjee, Kakoli Dastidar feud over TMC post",
+    "link": "https://timesofindia.indiatimes.com/india/whos-the-chief-whip-abhishek-banerjee-kakoli-dastidar-feud-over-party-post/articleshow/136307634.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307644,imgsize-1462213.cms",
+    "published": "2026-11-30T21:19:26+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "Assam model will be used to benefit party in office: Congress",
+    "link": "https://timesofindia.indiatimes.com/india/assam-model-will-be-used-to-benefit-party-in-office-congress/articleshow/136307600.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307614,imgsize-1193308.cms",
+    "published": "2026-11-30T21:13:01+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "Kanimozhi, Sule & Harsimrat join PM Modi for lunch at Parliament canteen",
+    "link": "https://timesofindia.indiatimes.com/india/kanimozhi-sule-harsimrat-join-pm-modi-for-lunch-at-parliament-canteen/articleshow/136307579.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307594,imgsize-1026894.cms",
+    "published": "2026-11-30T21:10:21+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "Winter likely to be warmer in most parts of country: IMD",
+    "link": "https://timesofindia.indiatimes.com/india/winter-likely-to-be-warmer-in-most-parts-of-country-imd/articleshow/136307559.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307564,imgsize-1552448.cms",
+    "published": "2026-11-30T21:04:17+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "DRDO must change work culture, mindset, says Rajnath Singh",
+    "link": "https://timesofindia.indiatimes.com/india/drdo-must-change-work-culture-mindset-says-rajnath-singh/articleshow/136307438.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307476,imgsize-1074944.cms",
+    "published": "2026-11-30T20:40:43+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "The Hindu",
+    "title": "Delimitation Bill: Rahul, Rijiju urge each other to vote in favour of the opposite side",
+    "link": "https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece",
+    "summary": "Rahul Gandhi said he shared a good equation with people like Kiren Rijiju, Shivraj Singh Chouhan and Nitin Gadkari in the BJP, but certain other people in that party were \"hateful\"",
+    "image": "https://th-i.thgim.com/public/incoming/nv20v/article71762730.ece/alternates/LANDSCAPE_1200/rijiju-rahul.jpg",
+    "published": "2026-11-30T20:34:32+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "India stresses domestic needs, says Ganga water treaty lapse is no rupture",
+    "link": "https://timesofindia.indiatimes.com/india/india-stresses-domestic-needs-says-ganga-water-treaty-lapse-is-no-rupture/articleshow/136307392.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307396,imgsize-1332716.cms",
+    "published": "2026-11-30T20:23:24+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Times of India",
+    "title": "Supreme Court refuses to stay mandatory singing of full 'Vande Mataram' version",
+    "link": "https://timesofindia.indiatimes.com/india/supreme-court-refuses-to-stay-mandatory-singing-of-full-vande-mataram-version/articleshow/136307365.cms",
+    "summary": "",
+    "image": "https://static.toiimg.com/photo/msid-136307377,imgsize-1794616.cms",
+    "published": "2026-11-30T20:18:58+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "The Hindu",
+    "title": "Former ED officer gets four years’ jail term in bribery case",
+    "link": "https://www.thehindu.com/news/national/kerala/former-ed-officer-gets-four-years-jail-term-in-bribery-case/article71762125.ece",
+    "summary": "He was sentenced after being convicted of accepting ₹1.5 lakh to facilitate the release of money seized during an investigation",
     "image": "",
-    "published": "2026-11-30T19:46:03+00:00"
+    "published": "2026-11-30T20:06:04+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "The Hindu",
+    "title": "Special Parliamentary session on Delimitation highlights: Lok Sabha adjourned after late-night debate on Day 1",
+    "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+    "summary": "Voting on the Bills is scheduled for 4 p.m. on December 1; Opposition centred its objections on issued that using old census data could affect SC/ST representation and that the exercise carried risks of gerrymandering",
+    "image": "",
+    "published": "2026-11-30T20:02:41+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "NDTV India",
+    "title": "Trinamool Issues Fresh Whip, Asks MPs To Oppose Proposed Legislation",
+    "link": "https://www.ndtv.com/india-news/trinamool-congress-issues-fresh-whip-asks-mps-to-vote-against-delimitation-bill-12398857#publisher=newsstand",
+    "summary": "The fresh directive comes amid a tussle within the party over the authority to issue whips, with Banerjee rejecting a counter-whip issued by Kakoli Ghosh Dastidar, who claims to remain the TMC parliamentary party's chief",
+    "image": "https://c.ndtvimg.com/2026-08/qpdv35qc_abhishek-banerjee_625x300_10_August_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "published": "2026-11-30T20:01:37+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "NDTV India",
+    "title": "Kiren Rijiju Holds Late-Night Presser. Rahul Gandhi Walks In With A Delimitation Question",
+    "link": "https://www.ndtv.com/india-news/youre-one-of-our-guys-rahul-gandhi-walks-into-kiren-rijiju-presser-a-delimitation-debate-follows-12398761#publisher=newsstand",
+    "summary": "\"Don't you think this '850' business is dangerous for the country?\" Rahul Gandhi said, referring to the BJP-led NDA's bills that would raise the Lok Sabha strength from the current 543. \"No, I feel that...\" Kiren Rijiju",
+    "image": "https://c.ndtvimg.com/2026-12/49r5o574b_rahul-gandhi-with-kiren-rijiju-outside-parliament-on-monday-night_625x300_01_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "published": "2026-11-30T19:50:21+00:00"
    },
    {
     "cat": "nat",
@@ -2364,15 +2508,6 @@
     "summary": "The Secretary says Vishakhapatnam was among the places being readied for landing of undersea cables, in addition to another location in Gujarat",
     "image": "https://th-i.thgim.com/public/incoming/ucokhd/article71761702.ece/alternates/LANDSCAPE_1200/IIGF261.jpg",
     "published": "2026-11-30T18:53:36+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "NDTV India",
-    "title": "\"You're One Of Our Guys\": Rahul Gandhi Walks Into Kiren Rijiju Presser, A Delimitation Debate Follows",
-    "link": "https://www.ndtv.com/india-news/youre-one-of-our-guys-rahul-gandhi-walks-into-kiren-rijiju-presser-a-delimitation-debate-follows-12398761#publisher=newsstand",
-    "summary": "\"Don't you think this '850' business is dangerous for the country?\" Rahul Gandhi said, referring to the BJP-led NDA's bills that would raise the Lok Sabha strength from the current 543. \"No, I feel that...\" Kiren Rijiju",
-    "image": "https://c.ndtvimg.com/2026-12/49r5o574b_rahul-gandhi-with-kiren-rijiju-outside-parliament-on-monday-night_625x300_01_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-    "published": "2026-11-30T18:53:07+00:00"
    },
    {
     "cat": "nat",
@@ -2589,152 +2724,80 @@
     "summary": "",
     "image": "https://static.toiimg.com/photo/msid-136306030,imgsize-818647.cms",
     "published": "2026-11-30T18:28:57+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "NDTV India",
-    "title": "Dissent In DMK Over Delimitation As Ex-Minister Questions MK Stalin's Stance",
-    "link": "https://www.ndtv.com/india-news/dissent-in-dmk-over-delimitation-as-ex-minister-questions-mk-stalins-stance-12398719#publisher=newsstand",
-    "summary": "In an interview to NDTV, Mano Thangaraj questioned the rationale behind the party's decision, arguing that the DMK, with 22 Lok Sabha MPs, holds a crucial position in determining the fate of the proposed legislation.",
-    "image": "https://c.ndtvimg.com/2026-11/8xj35017c_mk-stalin_625x300_30_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-    "published": "2026-11-30T18:27:58+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "ECI to begin review of Assembly polls readiness in Manipur on Dec 10-11",
-    "link": "https://www.thehindu.com/news/national/manipur/eci-to-begin-review-of-assembly-polls-readiness-in-manipur-on-dec-10-11/article71762285.ece",
-    "summary": "The five States where Assembly elections are scheduled for early next year are Uttar Pradesh, Punjab, Uttarakhand, Goa and Manipur.",
-    "image": "",
-    "published": "2026-11-30T18:26:03+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "Mulling further action on ‘Mayor Care’ initiative of Thiruvananthapuram Corporation : Minister",
-    "link": "https://www.thehindu.com/news/national/kerala/mulling-further-action-on-mayor-care-initiative-of-thiruvananthapuram-corporation-minister/article71761892.ece",
-    "summary": "Allegations of collection of gifts and donations as part of Mayor Care. Shaji says district planning committee has not given approval for the scheme",
-    "image": "",
-    "published": "2026-11-30T18:24:46+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "550 km-long awareness jatha on social inclusion of persons with disabilities concludes in Mysuru",
-    "link": "https://www.thehindu.com/news/national/karnataka/550-km-long-awareness-jatha-on-social-inclusion-of-persons-with-disabilities-concludes-in-mysuru/article71761898.ece",
-    "summary": "The jatha culminated with the submission of a memorandum to the Deputy Commissioner of Mysuru, highlighting the rights of PwDs and the various entitlements and facilities that need to be ensured by the government.",
-    "image": "https://th-i.thgim.com/public/news/national/karnataka/pe3eo4/article71762471.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-30%20at%2022.03.45.jpeg",
-    "published": "2026-11-30T18:21:21+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "Health Department issues show-cause notices on 490 doctors at KGH and AMC in Visakhapatnam",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/health-department-issues-show-cause-notices-on-490-doctors-at-kgh-and-amc-in-visakhapatnam/article71762317.ece",
-    "summary": "The action comes following directions given by Health Minister Satya Kumar Yadav against erring doctors who fail to remain present during prescribed working hours",
-    "image": "",
-    "published": "2026-11-30T18:19:46+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "SIT not seriousness enough in getting the perpetrators prosecuted in POCSO Act cases against Veeramani",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/sit-not-seriousness-enough-in-getting-the-perpetrators-prosecuted-in-pocso-act-cases-against-veeramani/article71761821.ece",
-    "summary": "“You [the State] claim to be serious in prosecuting crimes against women and children. Is this how you investigate these cases? You appear to be ready to strike but fearing to wound. Are you trying to shield some of the",
-    "image": "https://th-i.thgim.com/public/incoming/cooxrj/article71762299.ece/alternates/LANDSCAPE_1200/Madras-High-CouGUEGRTT3R.4.jpg.jpg",
-    "published": "2026-11-30T18:19:02+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "NDTV India",
-    "title": "Key Political Milestones For Women In India As Delimitation Bill Tabled",
-    "link": "https://www.ndtv.com/india-news/key-political-milestones-for-women-in-india-as-delimitation-bill-tabled-12398706#publisher=newsstand",
-    "summary": "The Nari Shakti Vandan Adhiniyam, passed in 2023, cannot come into effect until a Census is conducted and a subsequent delimitation exercise is completed.",
-    "image": "https://c.ndtvimg.com/2026-11/953z56421_delimitation_625x300_30_November_26.jpeg",
-    "published": "2026-11-30T18:18:45+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "CEO reviews SIR applications, 963 Form 6 cases pending in ASR district",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ceo-reviews-sir-applications-963-form-6-cases-pending-in-asr-district/article71761865.ece",
-    "summary": "",
-    "image": "",
-    "published": "2026-11-30T18:18:07+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "Korean Industrial Township in Karnataka",
-    "link": "https://www.thehindu.com/news/national/karnataka/korean-industrial-township-in-karnataka/article71762506.ece",
-    "summary": "",
-    "image": "",
-    "published": "2026-11-30T18:15:30+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "Watch: DMK’s Delimitation U-turn | Focus Tamil Nadu",
-    "link": "https://www.thehindu.com/videos/shows/watch-dmks-delimitation-u-turn-focus-tamil-nadu/article71762495.ece",
-    "summary": "The DMK’s position on delimitation has raised questions about its consistency with the recommendations of the Justice Kurian Joseph Committee. In this episode we examine the differences between the committee’s proposals",
-    "image": "https://th-i.thgim.com/public/incoming/9wlirq/article71762418.ece/alternates/LANDSCAPE_1200/DMKs%20Delimitation%20%20U-Turn.png",
-    "published": "2026-11-30T18:14:15+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "K. Sudhakaran attends Parliament, says nobody can stop him from attending session",
-    "link": "https://www.thehindu.com/news/national/kerala/k-sudhakaran-attends-parliament-says-nobody-can-stop-him-from-attending-session/article71761425.ece",
-    "summary": "The Kannur MP landed in Delhi at 2.10 a.m. on Monday after a day of uncertainty over his discharge from a hospital in the U.A.E.",
-    "image": "https://th-i.thgim.com/public/incoming/s329v6/article71762488.ece/alternates/LANDSCAPE_1200/Delimitation-BiGBFGS853T.3.jpg.jpg",
-    "published": "2026-11-30T18:10:10+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "Opposition parties in Lok Sabha accuse BJP of using women’s quota to push delimitation agenda",
-    "link": "https://www.thehindu.com/news/national/opposition-parties-in-lok-sabha-accuse-bjp-of-using-womens-quota-to-push-delimitation-agenda/article71762225.ece",
-    "summary": "They allege that gerrymandering or redrawn electoral boundaries can consolidate BJP’s political advantage",
-    "image": "https://th-i.thgim.com/public/incoming/90y6n4/article71762456.ece/alternates/LANDSCAPE_1200/PTI11_30_2026_000108B.jpg",
-    "published": "2026-11-30T18:09:04+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "NDA continues its winning streak in ULB polls in A.P.",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nda-continues-its-winning-streak-in-ulb-polls-in-ap/article71762381.ece",
-    "summary": "Jana Sena wins Kakinada, Srikakulam mayoral posts, and municipal chairperson seats in Bhimavaram, Tadepalligudem and Rajam; TDP wins Amadalavalasa and Tanuku chairperson posts",
-    "image": "https://th-i.thgim.com/public/incoming/pslfau/article71762467.ece/alternates/LANDSCAPE_1200/10237_30_11_2026_20_28_19_1_WHATSAPPIMAGE2026_11_30AT70106PM.JPEG",
-    "published": "2026-11-30T18:07:46+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "Tribal, Dalit communities hold day-and-night agitation to protest seeking rollback of Land Reforms 2.0",
-    "link": "https://www.thehindu.com/news/national/kerala/tribal-dalit-communities-hold-day-and-night-agitation-to-protest-seeking-rollback-of-land-reforms-20/article71762197.ece",
-    "summary": "The proposed reforms would only serve corporate interests and facilitate the transfer of plantation land to corporates, Bhoo Avakasa Vikasana Samithi says",
-    "image": "https://th-i.thgim.com/public/incoming/6542nm/article71762469.ece/alternates/LANDSCAPE_1200/NH30LandRights006.JPEG",
-    "published": "2026-11-30T18:07:41+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "B.L. Verma quits as Minister as Rajya Sabha term ends",
-    "link": "https://www.thehindu.com/news/national/union-minister-bl-verma-resigns-president-murmu-accepts-resignation/article71762315.ece",
-    "summary": "B.L. Verma was a Rajya Sabha MP till last month when his membership came to an end in that House, and the BJP did not renominate him; President did not cite any reason for his resignation",
-    "image": "https://th-i.thgim.com/public/incoming/jb778g/article71762340.ece/alternates/LANDSCAPE_1200/CBwmcwWp_400x400.jpg",
-    "published": "2026-11-30T18:06:56+00:00"
    }
   ],
   "US": [
    {
     "cat": "nat",
     "source": "Guardian US",
-    "title": "Nvidia announces new export controls before lawmakers grill reinstated CEO on Capitol Hill – live",
+    "title": "Top Democrat accuses House Republicans of ‘trying to bury’ Jensen Huang ‘scandal’ – US politics live",
     "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-    "summary": "Jensen Huang, who was reinstalled as Nvidia CEO after he was ousted for a relationship with an alleged Chinese spy, will face House lawmakers tomorrow Sign up for the Breaking News US email Ahead of Melania Trump’s event",
+    "summary": "Hakeem Jeffries comment comes on eve of closed-door questioning of reinstalled Nvidia CEO whose affair with alleged Chinese spy caused uproar Sign up for the Breaking News US email Ahead of Melania Trump’s event welcomin",
     "image": "https://i.guim.co.uk/img/media/64ba8040e817c66db39566be7cfba8bd01500879/203_0_2828_2262/master/2828.jpg?width=140&quality=85&auto=format&fit=max&s=936c2a1b58ad1248c4ca5f41e865e25f",
-    "published": "2026-11-30T19:36:54+00:00"
+    "published": "2026-11-30T21:45:41+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian US",
+    "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+    "summary": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent",
+    "image": "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=140&quality=85&auto=format&fit=max&s=d9259f666624fb7886ef7c8aca41a82a",
+    "published": "2026-11-30T21:23:57+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian US",
+    "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+    "summary": "Storm, supercharged by El Niño, expected to bring heavy rain and winds in second cyclone on west coast this week The mayor of Los Angeles , Karen Bass, urged residents to work from home as a powerful, potentially “life-t",
+    "image": "https://i.guim.co.uk/img/media/1b92abae746c19a2d199a36b0969a0fa1dce94ba/596_0_5415_4333/master/5415.jpg?width=140&quality=85&auto=format&fit=max&s=448896c16054f9679a51a98d8a278b48",
+    "published": "2026-11-30T20:44:12+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC News US",
+    "title": "Fired women's basketball coach takes Title IX case to the Supreme Court",
+    "link": "https://abcnews.com/US/wireStory/womens-basketball-coach-fired-georgia-tech-takes-title-138527880",
+    "summary": "The Supreme Court seems divided over whether a former women’s college basketball coach can sue under Title IX, the law prohibiting sex-based discrimination in education",
+    "image": "https://s.abcnews.com/images/US/wirestory_4ba511c608a591496ba42e54ecb22638_4x3_384.jpg",
+    "published": "2026-11-30T20:42:30+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC News US",
+    "title": "US judge again refuses bail for Tate brothers as they fight extradition on UK sex crime charges",
+    "link": "https://abcnews.com/US/wireStory/tate-brothers-us-judge-bail-fight-extradition-uk-138537841",
+    "summary": "A U.S. judge has again rejected bail for Andrew and Tristan Tate",
+    "image": "https://s.abcnews.com/images/US/wirestory_f08f990a11b31a7a866d51ddecd12613_4x3_384.jpg",
+    "published": "2026-11-30T20:34:30+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian US",
+    "title": "Magnitude 6.8 quake shakes southern Mexico a day after major Alaska tremor",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
+    "summary": "Earthquake with epicenter in Chiapas follows significant activity in Alaska and California over last three days A magnitude 6.8 earthquake shook large areas of southern Mexico on Monday, the third major quake in the west",
+    "image": "https://i.guim.co.uk/img/media/11a8f11c577d9fbaa831a4717fba0e6d3b5c117e/318_452_1505_1204/master/1505.jpg?width=140&quality=85&auto=format&fit=max&s=382b1464166156650b9967441e1ed18a",
+    "published": "2026-11-30T20:20:14+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian US",
+    "title": "Knicks reportedly skipping White House visit despite owner Dolan’s desire to accept invite",
+    "link": "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite",
+    "summary": "No NBA champion has visited Trump’s White House Knicks owner is ally of US president The New York Knicks appear to be the latest NBA champions to skip a visit to Donald Trump’s White House. The Athletic reported on Monda",
+    "image": "https://i.guim.co.uk/img/media/152c1792dfbc6db4a835ea4c18d30c64c7f8f3b4/379_0_3777_3023/master/3777.jpg?width=140&quality=85&auto=format&fit=max&s=43661c1bc24373e65d79fc1f244ce006",
+    "published": "2026-11-30T20:11:05+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian US",
+    "title": "⁠Broncos ‘devastated’ by shock death of defensive line coach ⁠Jamar Cain at age of 46",
+    "link": "https://www.theguardian.com/sport/2026/nov/30/denver-broncos-devastated-by-death-of-defensive-line-coach-jamar-cain",
+    "summary": "Cain joined ⁠head coach ⁠Sean Payton’s staff ⁠in ​2023 Described by team as ‘gifted ​coach and excellent ‌teacher’ The Denver Broncos have announced the sudden death of defensive line coach ⁠Jamar Cain. He was 46 years o",
+    "image": "https://i.guim.co.uk/img/media/a40ca298d1cd25883131c15bc0981635b17f5f17/643_198_4072_3258/master/4072.jpg?width=140&quality=85&auto=format&fit=max&s=a338714396543d204b9648d515398f49",
+    "published": "2026-11-30T19:52:20+00:00"
    },
    {
     "cat": "nat",
@@ -2771,24 +2834,6 @@
     "summary": "First lady Melania Trump has unveiled her White House Christmas decorations and she’s using blooms, fruit topiaries and a hologram tree to help celebrate the season",
     "image": "https://s.abcnews.com/images/US/wirestory_fde461c90507a37757dc1c4a2fdb8b03_4x3_384.jpg",
     "published": "2026-11-30T18:44:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian US",
-    "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
-    "summary": "Storm, supercharged by El Niño, expected to bring heavy rain and winds in second cyclone on west coast this week The mayor of Los Angeles , Karen Bass, urged residents to work from home as a powerful, potentially “life-t",
-    "image": "https://i.guim.co.uk/img/media/1b92abae746c19a2d199a36b0969a0fa1dce94ba/596_0_5415_4333/master/5415.jpg?width=140&quality=85&auto=format&fit=max&s=448896c16054f9679a51a98d8a278b48",
-    "published": "2026-11-30T18:05:53+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC News US",
-    "title": "Tate brothers ask US judge for bail as they fight possible extradition on UK sex crime charges",
-    "link": "https://abcnews.com/US/wireStory/tate-brothers-us-judge-bail-fight-extradition-uk-138537841",
-    "summary": "A U.S. judge is hearing arguments from Andrew and Tristan Tate that the social media influencers should be released from jail as they fight extradition to the United Kingdom to face rape and sex trafficking charges",
-    "image": "https://s.abcnews.com/images/US/wirestory_f08f990a11b31a7a866d51ddecd12613_4x3_384.jpg",
-    "published": "2026-11-30T17:52:43+00:00"
    },
    {
     "cat": "nat",
@@ -2838,24 +2883,6 @@
    {
     "cat": "nat",
     "source": "Guardian US",
-    "title": "ICE agent dragged man from California grocery store like ‘a dog’, witness says",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/ice-dragged-man-california",
-    "summary": "Witnesses say ICE agent sprayed them with chemical substance as they tried to stop grocery store worker’s arrest A masked federal immigration officer dragged a worker from inside a California grocery store like “a dog” a",
-    "image": "https://i.guim.co.uk/img/media/cfd5e84091274f4ab5297cb47037cf8cb109d0da/161_0_2044_1636/master/2044.jpg?width=140&quality=85&auto=format&fit=max&s=5d39a8fded14e6c4bd80d60ea9f682e7",
-    "published": "2026-11-30T15:54:36+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian US",
-    "title": "Pregnant prisoner recaptured after four days on the run in New Mexico",
-    "link": "https://www.theguardian.com/us-news/2026/nov/30/new-mexico-prison-escape",
-    "summary": "Authorities say Rebecca Taylor, 26, was incarcerated and stole prison transport vehicle after a prenatal appointment A New Mexico woman who is pregnant and incarcerated stole a prison transport vehicle during a stop at a",
-    "image": "https://i.guim.co.uk/img/media/15b06025fd4bb5de0cdbdf60b4d5f8488a85000d/0_0_1258_1006/master/1258.jpg?width=140&quality=85&auto=format&fit=max&s=55d7b192b29258dc83bc760696550a52",
-    "published": "2026-11-30T15:54:15+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian US",
     "title": "Arsenal, Manchester City and the absurd pursuit of referee conspiracies",
     "link": "https://www.theguardian.com/football/2026/nov/30/manchester-city-arsenal-premier-league-refereeing",
     "summary": "VAR creates an unrealistic expectation of perfection, but it’s also clear there’s a need for better decision-making Sign up for our free newsletter here Refereeing discourse is the most tedious form of soccer discourse.",
@@ -2888,15 +2915,6 @@
     "summary": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
     "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-155272",
     "published": "2026-11-30T13:38:52+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC News US",
-    "title": "Fired women's basketball coach takes Title IX case to the Supreme Court",
-    "link": "https://abcnews.com/US/wireStory/womens-basketball-coach-fired-georgia-tech-takes-title-138527880",
-    "summary": "A former women’s college basketball coach is taking her case to the Supreme Court, challenging her firing under Title IX",
-    "image": "https://s.abcnews.com/images/US/wirestory_4ba511c608a591496ba42e54ecb22638_4x3_384.jpg",
-    "published": "2026-11-30T13:30:23+00:00"
    },
    {
     "cat": "nat",
@@ -2999,15 +3017,6 @@
    },
    {
     "cat": "nat",
-    "source": "Guardian US",
-    "title": "Why Kyle Shanahan is the greatest offensive architect of his era",
-    "link": "https://www.theguardian.com/sport/2026/nov/30/why-kyle-shanahan-is-the-greatest-offensive-architect-of-his-era",
-    "summary": "The San Francisco 49ers are 10-1 and their brilliant head coach already looks like he belongs in the Hall of Fame In the Super Bowl era, five head coaches have been enshrined in the Pro Football Hall of Fame despite neve",
-    "image": "https://i.guim.co.uk/img/media/904c9bb3e93d097d981fe9d0047d42bd8a0b5e48/407_0_5688_4553/master/5688.jpg?width=140&quality=85&auto=format&fit=max&s=8cd593ac846734483b94fcf7a0a22f9f",
-    "published": "2026-11-30T08:30:32+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "NPR National",
     "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
     "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
@@ -3050,15 +3059,6 @@
     "summary": "President Donald Trump has signed into law a bill that aims to help Social Security recipients understand they can get larger monthly benefits by waiting longer to claim them",
     "image": "https://s.abcnews.com/images/US/wirestory_ffe83501d1c00042c728e2bcd30be476_4x3_384.jpg",
     "published": "2026-11-29T20:36:56+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian US",
-    "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
-    "link": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
-    "summary": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday Senator Chris Van Hollen said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader,",
-    "image": "https://i.guim.co.uk/img/media/6d75338197b0b7a838de04620dd816fe7f4faac6/477_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=33ee53e30c05a18745476f8301c4fc2d",
-    "published": "2026-11-29T18:33:17+00:00"
    },
    {
     "cat": "nat",
@@ -3271,6 +3271,42 @@
   "GB": [
    {
     "cat": "nat",
+    "source": "BBC UK",
+    "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+    "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+    "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/984a/live/f3e1ecb0-eced-11f1-a094-5fdc692f3e33.jpg",
+    "published": "2026-11-30T20:50:53+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Sky News UK",
+    "title": "Thames Water creditors hike 'superfine' in bid for government backing",
+    "link": "https://news.sky.com/story/thames-water-creditors-hike-superfine-in-bid-for-government-backing-13618555",
+    "summary": "Thames Water's creditors are hiking a funding package aimed at addressing past failings to more than £1bn as part of a deal that they hope will finally win Andy Burnham's backing for a solvent rescue of the ailing utilit",
+    "image": "https://e3.365dm.com/26/10/1920x1080/skynews-thames-water-leak_7385349.jpg?20261024093642",
+    "published": "2026-11-30T20:23:00+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian UK",
+    "title": "Spelling and grammar tests for primary school leavers to be scrapped in England",
+    "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+    "summary": "Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hours Teaching GCSE topics younger risks turning schools into ‘early exam factories’, Powell warns The government is to scrap",
+    "image": "https://i.guim.co.uk/img/media/15ab72552c5684a6d1c1feaf11288e0d8b7dcf3d/937_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=d67a6ac4e9a88f69135caf1d8ba5bbfd",
+    "published": "2026-11-30T19:59:42+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian UK",
+    "title": "Labour on collision course with unions as workers face real-terms pay cut next year",
+    "link": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+    "summary": "Treasury wants to limit public sector pay awards to 2.4% for 2027-28 and says bigger increase could mean cuts to services Labour is on a collision course with unions over public sector pay after it emerged that millions",
+    "image": "https://i.guim.co.uk/img/media/23eed7cd494225e0d622b3d0e3cacb8661efc633/798_46_4073_3258/master/4073.jpg?width=140&quality=85&auto=format&fit=max&s=21c9c4e1bae4eea4aeb0f59b27d48949",
+    "published": "2026-11-30T19:55:48+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "Guardian UK",
     "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
     "link": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
@@ -3310,7 +3346,7 @@
     "source": "BBC UK",
     "title": "Abuse survivor's family 'violated' after medical records reportedly accessed",
     "link": "https://www.bbc.co.uk/news/articles/cq8r70mldgymo?at_medium=RSS&at_campaign=rss",
-    "summary": "Natasha Farah's mother says she feels \"violated\" as an investigation by the police takes place.",
+    "summary": "Natasha Farah's family say 33 data breaches are being investigated at the health board.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/52a0/live/7f178a20-ecde-11f1-bea7-dbdff43ac2cf.jpg",
     "published": "2026-11-30T19:00:37+00:00"
    },
@@ -3320,7 +3356,7 @@
     "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
     "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
     "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a9/live/92fc0860-ece6-11f1-99b6-a35a62fa4264.jpg",
     "published": "2026-11-30T18:40:42+00:00"
    },
    {
@@ -3340,15 +3376,6 @@
     "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg",
     "published": "2026-11-30T18:28:22+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "BBC UK",
-    "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
-    "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
-    "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/984a/live/f3e1ecb0-eced-11f1-a094-5fdc692f3e33.jpg",
-    "published": "2026-11-30T18:23:32+00:00"
    },
    {
     "cat": "nat",
@@ -3451,15 +3478,6 @@
    },
    {
     "cat": "nat",
-    "source": "Guardian UK",
-    "title": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
-    "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
-    "summary": "Education secretary wants greater emphasis on practical skills and less reliance on written, theory-based tests Teaching GCSE topics younger risks turning schools into ‘early exam factories’, Powell warns The amount of t",
-    "image": "https://i.guim.co.uk/img/media/15ab72552c5684a6d1c1feaf11288e0d8b7dcf3d/937_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=d67a6ac4e9a88f69135caf1d8ba5bbfd",
-    "published": "2026-11-30T16:04:38+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "BBC UK",
     "title": "Crown Jewels custard protest 'caused £3k of damage'",
     "link": "https://www.bbc.co.uk/news/articles/cvp86y933995o?at_medium=RSS&at_campaign=rss",
@@ -3493,15 +3511,6 @@
     "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
     "published": "2026-11-30T15:11:54+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian UK",
-    "title": "Two admit breaking into William and Catherine’s Norfolk home and stealing cufflinks",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/30/two-admit-breaking-into-william-and-catherine-norfolk-home-anmer-hall",
-    "summary": "Mirgen Doku and Arilen Ndoci, who scaled drainpipe at Anmer Hall, said in court they were ‘so sorry’ Two men have apologised and asked for “forgiveness” after admitting to breaking into the Prince and Princess of Wales’s",
-    "image": "https://i.guim.co.uk/img/media/f6b523a9f71d8c35f339c0cf48cea470295fda70/665_0_2778_2223/master/2778.jpg?width=140&quality=85&auto=format&fit=max&s=07e304f50ac9e984c6e820394340a9c6",
-    "published": "2026-11-30T15:05:08+00:00"
    },
    {
     "cat": "nat",
@@ -3799,18 +3808,126 @@
     "summary": "Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the Observer Jilly Cooper has been accused of further plagiarism, this time in her novel Riders, the book that made her a pu",
     "image": "https://i.guim.co.uk/img/media/eab6159a70d763cc3115451838353d873cace37f/598_520_3625_2901/master/3625.jpg?width=140&quality=85&auto=format&fit=max&s=b291fc62dc1198deeb0be263de8fec81",
     "published": "2026-11-29T18:47:11+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Sky News UK",
-    "title": "DWP to deploy extra staff to operate helplines after cyber attack locked out millions",
-    "link": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
-    "summary": "The Department for Work and Pensions (DWP) has said it is still \"working to bring services back online as safely as possible\" after a cyber attack.",
-    "image": "https://e3.365dm.com/26/11/1920x1080/skynews-dwp-hack_7419982.jpg?20261129184046",
-    "published": "2026-11-29T18:31:00+00:00"
    }
   ],
   "AU": [
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "WA gets late spring hot spell as stunning photos illustrate month in weather",
+    "link": "https://www.abc.net.au/news/2026-12-01/wa-weather-photos-of-month-november/107438088",
+    "summary": "Summer arrived early in Western Australia, as the state farewelled November with record-breaking heat following a cooler than usual month.",
+    "image": "",
+    "published": "2026-11-30T21:31:34+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Sydney priest seriously injured in 'unprovoked' attack",
+    "link": "https://www.abc.net.au/news/2026-12-01/sydney-priest-huy-viet-nguyen-seriously-injured-after-attack/107444670",
+    "summary": "Police say Father Huy Viet Nguyen was stomped on up to 15 times during the incident in Western Sydney's Mount Druitt.",
+    "image": "",
+    "published": "2026-11-30T21:12:51+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "WA cotton growers await critical port upgrades",
+    "link": "https://www.abc.net.au/news/2026-12-01/wyndham-port-first-point-of-entry-kimberley-cotton/107436600",
+    "summary": "Western Australia's cotton growers are losing money as they wait for critical infrastructure to be built at the Wyndham port.",
+    "image": "",
+    "published": "2026-11-30T21:02:23+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian Australia",
+    "title": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
+    "summary": "Under the agreement 98% of Australia’s goods exported to the EU will be duty-free Get our daily political email , free app or daily news podcast The Greens will help the Albanese government secure its $10bn-a-year free t",
+    "image": "https://i.guim.co.uk/img/media/d5fb09657851d45f8199440035f90c04a0776673/1220_19_5122_4098/master/5122.jpg?width=140&quality=85&auto=format&fit=max&s=59729382b0fb1a88758a3bf8f5df1591",
+    "published": "2026-11-30T20:54:51+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Threatened frog returns to Lower Murray for the first time in decades",
+    "link": "https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024",
+    "summary": "Southern bell frogs have been returned to the Lower Murray for the first time since the Millennium Drought completely wiped the species out from the area in the early 2000s.",
+    "image": "",
+    "published": "2026-11-30T20:52:51+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Live: National house price fall hits 8pc, Wall Street lifts",
+    "link": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458",
+    "summary": "House prices have tumbled at their fastest rate in 40 years. Follow the day's events and insights from our business reporters on the ABC News live markets blog.",
+    "image": "",
+    "published": "2026-11-30T20:51:23+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Australia's Lyon replacement labels himself a 'failed wicketkeeper'",
+    "link": "https://www.abc.net.au/news/2026-12-01/cricket-corey-rocchiccioli-bunnings-keeper-test-squad-lyon/107445370",
+    "summary": "Corey Rocchiccioli has travelled an unusual path to making Australia's Test squad.",
+    "image": "",
+    "published": "2026-11-30T20:47:36+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Specialised camera captures pollution spewing into air over LNG plant",
+    "link": "https://www.abc.net.au/news/2026-12-01/inpex-ichthys-lng-gas-plant-infrared-camera-shows-pollution-nt/107426526",
+    "summary": "Highly specialised infrared cameras have made emissions from one of Australia's biggest oil and gas facilities, including of cancer-causing benzene, visible to the naked eye for the first time.",
+    "image": "",
+    "published": "2026-11-30T20:41:24+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Live: Greens likely to take Williamstown in Victorian election as preferences firm",
+    "link": "https://www.abc.net.au/news/2026-12-01/victoria-votes-election-live-blog-tuesday/107445198",
+    "summary": "Vote counting continues in Victoria, where it remains unclear whether the Greens or Labor will be the official opposition. Follow our live Victorian politics blog.",
+    "image": "",
+    "published": "2026-11-30T20:28:24+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Anthropic-backed data centre in Queensland put on pause",
+    "link": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
+    "summary": "Deputy Queensland Premier Jarrod Bleijie says the Western Downs Digital Park is a \"complex and significant project\" with a great demand for power and water.",
+    "image": "",
+    "published": "2026-11-30T20:28:21+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Another defection deals blow to Canberra Liberals despite recent wins",
+    "link": "https://www.abc.net.au/news/2026-12-01/act-peter-cain-resignation-canberra-liberals-mark-parton/107441782",
+    "summary": "When he was elected Canberra Liberals leader, Mark Parton pledged to unify the party — but the latest defection suggests his leadership hasn't managed to live up to expectations just yet.",
+    "image": "",
+    "published": "2026-11-30T20:05:32+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Live: Government offers David Jones staff lifeline",
+    "link": "https://www.abc.net.au/news/2026-12-01/federal-politics-live-blog-dec-1/107442794",
+    "summary": "David Jones staff facing redundancies have been offered a lifeline, as the government seeks to fill temporary jobs at Services Australia. Follow live.",
+    "image": "",
+    "published": "2026-11-30T19:59:58+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "Night rescue of four hikers lost near Mount Hotham",
+    "link": "https://www.abc.net.au/news/2026-12-01/hotham-hikers-rescue-australian-alps-walking-track/107445292",
+    "summary": "The group were hiking the ambitious Australian Alps Walking Track when they got lost on Mount Hotham.",
+    "image": "",
+    "published": "2026-11-30T19:58:12+00:00"
+   },
    {
     "cat": "nat",
     "source": "ABC Australia",
@@ -3819,6 +3936,24 @@
     "summary": "The 19-year-old Jye Swinson, who has Angelman syndrome, is one of Australia's ambassadors for United Nations-observed day this year.",
     "image": "",
     "published": "2026-11-30T19:47:39+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian Australia",
+    "title": "Two children found dead in Sydney after woman’s body pulled from water near Wedding Cake Rock",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
+    "summary": "Police respond to reports of body in the water and later locate a boy and a girl deceased in a unit in Sydney’s south Get our breaking news email , free app or daily news podcast New South Wales police are investigating",
+    "image": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=f6da041b0a7843f628340f4ba53d4c40",
+    "published": "2026-11-30T19:46:17+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian Australia",
+    "title": "Morning Mail: House prices plummet; CIA accused of JFK cover-up; and a ballet on jetskis",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/01/morning-mail-tuesday-ntwnfb",
+    "summary": "Want to get this in your inbox every weekday? Sign up for the Morning Mail here , and finish your day with our Politics, really newsletter . Morning everyone. The decline in house prices has become a precipitous plunge,",
+    "image": "https://i.guim.co.uk/img/media/110fd22ca37d57a525f7865284d07ce16496ae7a/250_0_2316_1853/master/2316.jpg?width=140&quality=85&auto=format&fit=max&s=0ffecce4ff20ea1763eec4594566c10a",
+    "published": "2026-11-30T19:46:01+00:00"
    },
    {
     "cat": "nat",
@@ -3841,7 +3976,7 @@
    {
     "cat": "nat",
     "source": "ABC Australia",
-    "title": "Data centre builders are targeting Western Sydney, but there's pushback",
+    "title": "Western Sydney locals fight data centre planned 'next to where' people live",
     "link": "https://www.abc.net.au/news/2026-12-01/western-sydney-caught-up-in-data-centre-boom/107435452",
     "summary": "Major tech companies are increasingly looking to Western Sydney for data centre projects, with a 1.2-gigawatt proposal prompting predictions that more will follow.",
     "image": "",
@@ -3859,7 +3994,7 @@
    {
     "cat": "nat",
     "source": "ABC Australia",
-    "title": "Volunteers fill gap as report shows middle class need for food support",
+    "title": "Volunteers fill gap as report shows middle-class need for food support",
     "link": "https://www.abc.net.au/news/2026-12-01/east-gippsland-food-security-cost-of-living-middle-class/107187498",
     "summary": "A growing army of church and community volunteers is stepping in to stock shelves at food banks, packing and delivering hampers, cooking meals and offering support to people in need.",
     "image": "",
@@ -3895,7 +4030,7 @@
    {
     "cat": "nat",
     "source": "ABC Australia",
-    "title": "Thousands rally in Yemen to mark independence as Houthis advance near Aden",
+    "title": "As Houthis set sights on Aden, thousands rally for independence",
     "link": "https://www.abc.net.au/news/2026-12-01/yemen-holds-independence-day-rallies-as-houthis-advance/107445086",
     "summary": "Tens of thousands of Yemenis have travelled across the country to Aden to mark the anniversary of the end of British colonial rule, as Houthi forces edge closer to the city.",
     "image": "",
@@ -3922,92 +4057,11 @@
    {
     "cat": "nat",
     "source": "ABC Australia",
-    "title": "An Australian-first transplant saved his life. Then he helped save hers",
+    "title": "Death was certain for these neighbours until a medical change saved them",
     "link": "https://www.abc.net.au/news/2026-12-01/australia-first-liver-transplant-terminal-bowel-cancer-meeniyan/107399216",
     "summary": "Mitchell Snow became the first Australian to receive a liver transplant for terminal bowel cancer. Just a couple of hundred metres down the road a woman he had never met was suffering in kind.",
     "image": "",
     "published": "2026-11-30T18:46:50+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Two children found dead in Sydney unit, woman's body found in national park",
-    "link": "https://www.abc.net.au/news/2026-12-01/nsw-police-investigate-women-children-deaths-in-sydney/107445188",
-    "summary": "Police say they are not looking for an individual in connection with the three deaths at this stage.",
-    "image": "",
-    "published": "2026-11-30T18:41:39+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Internal documents reveal concession wishlist in deal to buy failed smelter",
-    "link": "https://www.abc.net.au/news/2026-12-01/tasmania-liberty-bell-bay-smelter-concessions-rti/107337568",
-    "summary": "A private consortium bidding to rescue Australia's only manganese smelter sought a list of concessions from Tasmanian taxpayers, documents released under RTI laws reveal.",
-    "image": "",
-    "published": "2026-11-30T18:37:36+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Experts say we're 'lab rats' in world of ultra-processed foods",
-    "link": "https://www.abc.net.au/news/2026-12-01/what-are-ultraprocessed-foods-what-to-avoid/107293312",
-    "summary": "Half the average Australian's diet is made up of ultra-processed foods. So what makes something ultra-processed, and how are UPFs putting our health at risk?",
-    "image": "",
-    "published": "2026-11-30T18:30:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Muriel's Wedding musical star takes on new challenge playing two roles",
-    "link": "https://www.abc.net.au/news/2026-12-01/christie-whelan-browne-all-about-eve-malthouse-theatre/107431366",
-    "summary": "Christie Whelan Browne remembers how it feels to be an aspiring actor. She draws on that experience and where she is now to play two roles in All About Eve.",
-    "image": "",
-    "published": "2026-11-30T18:30:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Hobart stadium project will cripple economy, ex-treasury boss says",
-    "link": "https://www.abc.net.au/news/2026-12-01/former-tasmanian-treasury-secretary-says-stadium-unaffordable/107444024",
-    "summary": "A former senior public servant has written to MPs calling for a halt to the contentious Hobart stadium project.",
-    "image": "",
-    "published": "2026-11-30T18:29:06+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Estonia closes land borders with Russia after sabotage attack",
-    "link": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528",
-    "summary": "It leaves Latvia as the last remaining European Union member to have open borders with Russia.",
-    "image": "",
-    "published": "2026-11-30T18:06:45+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Travel quiz: Jump in, we're going for a ride",
-    "link": "https://www.abc.net.au/news/2026-12-01/travel-quiz-december-1/107336216",
-    "summary": "Sydney and Perth both have beaches that share which name? And where does Paddington Bear hail from?",
-    "image": "",
-    "published": "2026-11-30T18:00:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Coalition sidelined as Greens back EU trade deal",
-    "link": "https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236",
-    "summary": "The Greens will back a new Australia-EU free trade deal for the climate and economic benefits, ending Labor's need to negotiate with a divided Coalition.",
-    "image": "",
-    "published": "2026-11-30T18:00:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Discontent being driven by a stark decline in living standards",
-    "link": "https://www.abc.net.au/news/2026-12-01/productivity-problem-about-much-more-than-red-tape/107443524",
-    "summary": "Citizens the world over are angry about a reduction in living standards and are being told improved productivity is the answer. But it's far more complicated than that.",
-    "image": "",
-    "published": "2026-11-30T18:00:00+00:00"
    },
    {
     "cat": "nat",
@@ -4017,33 +4071,6 @@
     "summary": "Tycoons Brett Blundy and Solomon Lew among potential buyers as Services Australia poised to take on laid off staff Get our breaking news email , free app or daily news podcast A deadline closed overnight on Monday for bi",
     "image": "https://i.guim.co.uk/img/media/f07af57027c8a42b929fdd6ee612075812653290/1571_0_7857_6286/master/7857.jpg?width=140&quality=85&auto=format&fit=max&s=0c44e3f2f99e3e7f2b6e1fd41ea18645",
     "published": "2026-11-30T17:12:40+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Two men 'sorry' for break-in at Prince William and Princess Kate's home",
-    "link": "https://www.abc.net.au/news/2026-12-01/royal-family-break-in-two-men-sorry/107445072",
-    "summary": "The duo pleaded guilty to a break in at the royal couple's country residence on the Sandringham estate.",
-    "image": "",
-    "published": "2026-11-30T16:22:43+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Former French president Sarkozy loses appeal over Libya campaign conspiracy",
-    "link": "https://www.abc.net.au/news/2026-12-01/sarkozy-appeal-criminal-appeal-france/107444974",
-    "summary": "An appeals court upholds a prior conviction for trying to secure campaign money from Libyan dictator Muammar Gaddafi's government.",
-    "image": "",
-    "published": "2026-11-30T15:12:25+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
-    "title": "Russia steps up assault on Ukraine’s power grid as winter looms",
-    "link": "https://www.abc.net.au/news/2026-12-01/russia-energy-strikes-ukraine-winter/107440888",
-    "summary": "Ukraine launches a second night of major drone attacks on Russia's cities as six people are killed on attacks across the two countries.",
-    "image": "",
-    "published": "2026-11-30T14:13:20+00:00"
    },
    {
     "cat": "nat",
@@ -4066,38 +4093,11 @@
    {
     "cat": "nat",
     "source": "Guardian Australia",
-    "title": "‘Hard to kill’: how the Victorian Nationals held off One Nation and won ‘gold-plated’ Labor seats",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/30/how-victorian-nationals-held-off-one-nation-won-labor-seats-ntwnfb",
-    "summary": "Exclusive: Fearing an orange wave could wipe it out at the state election, the Coalition partner made a crucial decision Victorian election results: live votes tracker, map and seat counts Get our daily political email ,",
-    "image": "https://i.guim.co.uk/img/media/32344dcd1dcf00a795d0c2d561ba0ea99adaf4b8/558_127_4070_3257/master/4070.jpg?width=140&quality=85&auto=format&fit=max&s=91d67e9efe2c7ac6f6a8f2e60d3c8036",
-    "published": "2026-11-30T14:00:57+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian Australia",
-    "title": "Companies ‘aggressively promoting’ whole-body MRI scans could breach Australian advertising rules",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/01/whole-body-mri-scans-companies-aggressively-promoting-could-breach-australian-advertising-rules-ntwnfb",
-    "summary": "Study finds almost all commercial companies offering scans to asymptomatic people fail to mention recommendations against doing so Get our breaking news email , free app or daily news podcast Many companies offering expe",
-    "image": "https://i.guim.co.uk/img/media/41bc691247ca9dcb3e0ed65e0192f50ee6d8ee4f/415_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d162544c3d75fe95b697938675044c4f",
-    "published": "2026-11-30T14:00:56+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian Australia",
     "title": "A patient’s daughter thanked me for not ‘writing off’ her mother due to old age. The revelation stunned me | Ranjana Srivastava",
     "link": "https://www.theguardian.com/commentisfree/2026/dec/01/daughters-revelation-stunned-me-elderly-patient-old-age-health",
     "summary": "In a society obsessed with longevity, it’s ironic that we have not worked out how to live with the consequences of older age On a busy morning, my secretary brings in a gift. The person who delivered it, she explains, di",
     "image": "https://i.guim.co.uk/img/media/cb9d98c7d6af56a8ddc942e7ca0ecbd07ab9f309/1085_476_4128_3302/master/4128.jpg?width=140&quality=85&auto=format&fit=max&s=0700e9443bd77826f5993dba41e8b5fa",
     "published": "2026-11-30T14:00:56+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian Australia",
-    "title": "Australia records ‘largest and fastest’ fall in house prices in 40 years as buyers flee market",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates",
-    "summary": "With interest rates at 18-year high, Sydney’s median house price fell 2% in November to be nearly 12% below peak Get our breaking news email , free app or daily news podcast Australia has recorded its “largest and fastes",
-    "image": "https://i.guim.co.uk/img/media/b5501a98a43a9b0448e7ca1a65fa70cb6d57c461/246_0_2461_1970/master/2461.jpg?width=140&quality=85&auto=format&fit=max&s=cf870ec758b3f5697e7c262cd695447a",
-    "published": "2026-11-30T13:01:53+00:00"
    },
    {
     "cat": "nat",
@@ -4212,6 +4212,51 @@
    {
     "cat": "nat",
     "source": "Global News",
+    "title": "B.C.’s new government ‘pondering’ a change to permanent Pacific Time",
+    "link": "https://globalnews.ca/news/12172080/bc-new-government-pondering-change-permanent-pacific-time/",
+    "summary": "The previous NDP government made the change, eliminating the twice-yearly clock change on Nov. 1, keeping the province on permanent Daylight Saving Time, now called Pacific Time.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/07/daylight-savings-time-us-e1784141296593.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "published": "2026-11-30T21:46:24+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "CBC Canada",
+    "title": "Stelco workers set to return to Hamilton plant Tuesday after fall layoffs",
+    "link": "https://www.cbc.ca/news/canada/hamilton/stelco-workers-return-december-1-hamilton-plant-9.7442266?cmp=rss",
+    "summary": "About 175 Stelco workers who were laid off earlier this fall are set to return to the Hamilton steelmaker on Tuesday, according to their union.",
+    "image": "https://i.cbc.ca/ais/e48e5fbe-2fdf-4efe-b4ac-b21625178eff,1791402733776/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4096%2C2304%29%3B",
+    "published": "2026-11-30T21:06:38+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "CBC Canada",
+    "title": "'Crypto King' investor testifies he had no involvement in alleged kidnapping",
+    "link": "https://www.cbc.ca/news/canada/toronto/akil-heywood-testimony-trial-9.7442212?cmp=rss",
+    "summary": "One of so-called \"Crypto King\" Aiden Pleterski's investors testified in his own defence Monday that he wasn't involved in Pleterski's alleged kidnapping at his trial on Monday in Toronto.",
+    "image": "https://i.cbc.ca/ais/dcce8b2a-379d-47cc-a56c-f662e606b043,1760119273968/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C34%2C1180%2C663%29%3B",
+    "published": "2026-11-30T20:28:05+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Global News",
+    "title": "Trudeau emissions plan not ‘built to last’ due to costs on public: minister",
+    "link": "https://globalnews.ca/news/12171944/trudeau-emissions-plan-not-built-to-last/",
+    "summary": "Environment Minister Julie Dabrusin said in her speech that while targets matter, Canadians will judge the government's new climate plan on its outcomes.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/11/051c6315418a34992afafe22bae5b456c544aeb9e773965088d7a8b4e168e97f.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "published": "2026-11-30T20:14:25+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Global News",
+    "title": "Ford stands by gun comments as critics point to court, jail failures",
+    "link": "https://globalnews.ca/news/12171841/ontario-doug-ford-gun-comments/",
+    "summary": "The Ford government's actions, so far, were met with ridicule from other political parties who suggested the province's actions didn't meet the political bluster.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/11/CP177298197.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "published": "2026-11-30T20:04:24+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Global News",
     "title": "Some cell phone junk fees are ending. New fees could follow, experts say",
     "link": "https://globalnews.ca/news/12171461/crtc-junk-fees-money-save-rogers-bell-telus/",
     "summary": "Telus and Rogers have said they are challenging the decision by the CRTC, saying they disagree. Bell says it is currently reviewing the decision.",
@@ -4268,8 +4313,8 @@
     "source": "Global News",
     "title": "Quebec Court of Appeal keeps oath to King optional for now",
     "link": "https://globalnews.ca/news/12171675/quebec-court-of-appeal-oath-king-optional/",
-    "summary": "The Quebec Court of Appeal has ruled that an oath of allegiance to the King will remain optional for members of the provincial legislature — at least for a few more weeks.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/11/1c1670f150cbc40bca95317ef524b94b7ea96dcd1eb759f98221be78fa695769_bf8d12.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+    "summary": "The ruling comes a day before the National Assembly reconvenes, clearing the way for Quebec’s 127 elected officials to sit without swearing allegiance to the King.",
+    "image": "https://globalnews.ca/wp-content/uploads/2026/11/320b8a009be9b9b827a0cbe07dc30f4c9bd923b7fc6506057a5c0eb4fe3affcc_a53257.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "published": "2026-11-30T18:27:52+00:00"
    },
    {
@@ -4283,39 +4328,30 @@
    },
    {
     "cat": "nat",
+    "source": "CBC Canada",
+    "title": "Ontario walks back policy requiring employers to pay for workers' uniforms",
+    "link": "https://www.cbc.ca/news/canada/toronto/ontario-reverse-worker-uniform-policy-9.7442033?cmp=rss",
+    "summary": "Ontario is reversing course on a policy that would have forced employers to pay for their workers' uniforms, citing concerns from the restaurant industry over the proposed changes.",
+    "image": "https://i.cbc.ca/ais/b74b4115-0807-4957-a6f5-f14da66324b3,1796061385798/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C400%2C7696%2C4329%29%3B",
+    "published": "2026-11-30T18:12:54+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "Global News",
-    "title": "Calgary water restrictions extended by a week to fix faulty valve in feeder main",
+    "title": "Calgary water restrictions extended by a week to finish feeder main work",
     "link": "https://globalnews.ca/news/12171628/calgary-water-restrictions-extended/",
-    "summary": "The city had hoped to lift current restrictions by Friday, but officials say a faulty valve found in a portion of a new pipe poses a safety risk for workers and must be repaired.",
+    "summary": "The city had hoped to lift current restrictions by Friday, but officials say the welding must be finished first before water begins flowing again.",
     "image": "https://globalnews.ca/wp-content/uploads/2026/11/782cd896453219b2971520fb1dc77dd6e5a51637710a361ed522253e20101be4_b6d722.jpg?quality=65&strip=all&w=720&h=480&crop=1",
     "published": "2026-11-30T18:12:11+00:00"
    },
    {
     "cat": "nat",
-    "source": "Global News",
-    "title": "What is Masar Badil, group at the centre of disrupted Toronto event?",
-    "link": "https://globalnews.ca/news/12171413/masar-badil-toronto-police-event/",
-    "summary": "Toronto Police Service shut down an event downtown being hosted by a group that was recently designated a terrorist group by the federal government.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/11/Masar-Badil-Toronto-Police-event.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "published": "2026-11-30T17:34:39+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Global News",
-    "title": "Coroner’s inquest into five Montreal homeless deaths gets underway",
-    "link": "https://globalnews.ca/news/12171531/coroners-inquest-montreal-homeless-deaths/",
-    "summary": "The inquest will last until April, and will lead to recommendations aimed at better protecting people experiencing homelessness and preventing further deaths.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/11/b224d4be8c9739045ec9ac419197a7212c10e74df58a926e3196794a77c71370_1959ed.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "published": "2026-11-30T17:21:05+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Global News",
-    "title": "High winds and rough seas delay the launch of Canada’s most lucrative lobster season",
-    "link": "https://globalnews.ca/news/12171408/lobster-season-delay-weather-nova-scotia/",
-    "summary": "The opening of Canada's largest and most lucrative lobster season has been delayed by rough weather off Nova Scotia's southwest coast.",
-    "image": "https://globalnews.ca/wp-content/uploads/2026/11/554f272b8e94598245911e08a0761e62e236d584ec439fab9312dd5b61c2e119.jpg?quality=65&strip=all&w=720&h=480&crop=1",
-    "published": "2026-11-30T16:23:31+00:00"
+    "source": "CBC Canada",
+    "title": "Ontario plans to charge data centres more for electricity under new industry framework",
+    "link": "https://www.cbc.ca/news/canada/toronto/ontario-data-centres-electricity-rate-9.7441927?cmp=rss",
+    "summary": "Data centres built in Ontario will pay more for electricity under a new rate to make up for electricity usage, the province's energy minister announced Monday. Under the proposed changes, companies will have to pay $160",
+    "image": "https://i.cbc.ca/ais/aa7f2fd1-a9f5-444b-af4e-8163134cd830,1796057318756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+    "published": "2026-11-30T17:32:47+00:00"
    },
    {
     "cat": "nat",
@@ -4392,15 +4428,6 @@
    {
     "cat": "nat",
     "source": "CBC Canada",
-    "title": "Vancouver bar's booze licence suspended after fight during street festival — with owner arrested",
-    "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-bar-commercial-drive-loulas-suspended-9.7439999?cmp=rss",
-    "summary": "The owner of Loula's Taverna, a Greek eatery on Commercial Drive in East Vancouver, was arrested after he took issue with the bar being shut down after a fight on June 14.",
-    "image": "https://i.cbc.ca/ais/90005904-e4ac-47fb-9764-786393d898fc,1795826678794/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2048%2C1152%29%3B",
-    "published": "2026-11-29T11:00:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "CBC Canada",
     "title": "New Brunswick man completes 7 marathons in 7 days across 7 continents",
     "link": "https://www.cbc.ca/news/canada/new-brunswick/grand-manan-pete-benson-marathons-9.7438473?cmp=rss",
     "summary": "Over seven days, in seven different continents, 67-year-old Pete Benson completed seven marathons for the Great World Race.",
@@ -4437,33 +4464,6 @@
    {
     "cat": "nat",
     "source": "CBC Canada",
-    "title": "Hundreds gather in Montreal to demand end to oath to King in Quebec's National Assembly",
-    "link": "https://www.cbc.ca/news/canada/montreal/protest-quebec-oath-to-the-king-9.7440509?cmp=rss",
-    "summary": "The Quebec Court of Appeal will rule on Monday on whether legislators can begin their session as planned without swearing the oath. The Parti Québécois government has appealed a lower court ruling that suspended the law",
-    "image": "https://i.cbc.ca/ais/df63101c-f606-4be0-a2b3-f5b783fee3e1,1795912277429/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C258%2C3500%2C1968%29%3B",
-    "published": "2026-11-28T22:30:34+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "CBC Canada",
-    "title": "Final card crowns $1.45M Chase The Ace winner in Fort McPherson, N.W.T.",
-    "link": "https://www.cbc.ca/news/canada/final-card-crowns-1-45m-chase-the-ace-winner-in-fort-mcpherson-n-w-t-9.7440595?cmp=rss",
-    "summary": "After 52 weeks, Marilyn Chicksi was the final winner in the Peel River Music Festival's Chase the Ace fundraiser, one that became what organizers say may be the biggest pot ever seen in the N.W.T.",
-    "image": "https://i.cbc.ca/ais/0540817c-4bf6-4a30-bb19-48f263a79e14,1795899131541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C292%2C2048%2C1152%29%3B",
-    "published": "2026-11-28T22:02:27+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "CBC Canada",
-    "title": "Danielle Smith walks back health minister's comments on abortion 'review'",
-    "link": "https://www.cbc.ca/news/canada/calgary/danielle-smith-walks-back-health-minister-s-comments-on-abortion-review-9.7440565?cmp=rss",
-    "summary": "The day after Alberta's health minister talked about a “review” of abortion services in the province, the premier said her government was only looking into concerns about third-trimester procedures.",
-    "image": "https://i.cbc.ca/ais/a65cd3e9-fa29-4b9b-9d80-6ca3a6ea3941,1795906217243/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
-    "published": "2026-11-28T20:53:05+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "CBC Canada",
     "title": "Clean sweep for 'unity' candidates at UCP annual general meeting",
     "link": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390?cmp=rss",
     "summary": "The so-called \"unity\" slate of candidates swept all eight open board seats for the United Conservative Party Saturday, delivering on Alberta Premier Danielle Smith's call for the party to put bygones aside earlier in the",
@@ -4481,6 +4481,15 @@
    }
   ],
   "PK": [
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Petrol price decreased by Rs2 per litre, diesel price cut by Rs5 per litre",
+    "link": "https://www.dawn.com/news/2048144/petrol-price-decreased-by-rs2-per-litre-diesel-price-cut-by-rs5-per-litre",
+    "summary": "The government on Monday cut the price of petrol by Rs2 per litre while slashing the price of diesel by Rs5, according to a notification by the Oil and Gas Regulatory Authority (Ogra). Following the revision, petrol will",
+    "image": "https://i.dawn.com/large/2026/05/29193500ccb5b0b.webp",
+    "published": "2026-11-30T20:40:31+00:00"
+   },
    {
     "cat": "nat",
     "source": "Dawn",
@@ -4570,6 +4579,15 @@
     "summary": "A French appeals court on Monday upheld former president Nicolas Sarkozy’s conviction and five-year prison sentence for criminal conspiracy over seeking illegal Libyan financing for his 2007 election campaign. The court",
     "image": "https://i.dawn.com/large/2026/11/30195204fbc4cd2.webp",
     "published": "2026-11-30T14:54:47+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Express Tribune",
+    "title": "Russia approves draft space cooperation agreement with Pakistan",
+    "link": "https://tribune.com.pk/story/2643206/russia-approves-draft-space-cooperation-agreement-with-pakistan",
+    "summary": "Proposed five-year agreement covers satellite communications, navigation, remote sensing and human spaceflight",
+    "image": "",
+    "published": "2026-11-30T14:46:44+00:00"
    },
    {
     "cat": "nat",
@@ -4744,15 +4762,6 @@
    },
    {
     "cat": "nat",
-    "source": "Express Tribune",
-    "title": "Bilawal warns federal ministers' 'divisive' rhetoric on new provinces could threaten federation",
-    "link": "https://tribune.com.pk/story/2643161/bilawal-condemns-treatment-of-fazlur-rehman-urges-govt-to-engage-with-opposition",
-    "summary": "PPP chairman says decisions require consensus, calls for political reconciliation and a new National Action Plan",
-    "image": "",
-    "published": "2026-11-30T06:54:51+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Dawn",
     "title": "India parliament overhaul bill sparks opposition alarm",
     "link": "https://www.dawn.com/news/2048096/india-parliament-overhaul-bill-sparks-opposition-alarm",
@@ -4768,15 +4777,6 @@
     "summary": "• Minister inaugurates Saylani IT Park, says youth need skills, not just jobs • Says govt backing sector with tax relief, better banking services • Claims IT exports have potential to cross $100bn mark • Warns of cyber t",
     "image": "https://i.dawn.com/large/2026/11/30042609c01ddd8.webp",
     "published": "2026-11-30T03:59:46+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Dawn",
-    "title": "PML-N to give its stance on new units ‘at right time’",
-    "link": "https://www.dawn.com/news/2048018/pml-n-to-give-its-stance-on-new-units-at-right-time",
-    "summary": "• Azma says party needs no dictation; PM working to take parties into confidence on ‘all-important’ matter • Rana Sanaullah warns against ‘disputed exercise’; calls for deciding matters in parliament • Qaiser Sheikh beli",
-    "image": "https://i.dawn.com/large/2025/10/15170744051d67c.webp",
-    "published": "2026-11-30T03:30:56+00:00"
    },
    {
     "cat": "nat",
@@ -4846,11 +4846,110 @@
    {
     "cat": "nat",
     "source": "Punch",
+    "title": "2027: Shagari urges Sokoto residents to back Tinubu, Aliyu’s re-election",
+    "link": "https://punchng.com/2027-shagari-urges-sokoto-residents-to-back-tinubu-aliyus-re-election/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Former minister Mukhtar Shehu Shagari urges Sokoto residents to back Tinubu and Governor Aliyu’s re-election in 2027, citing continuity and development. Read More: https://punchng.com/2027-shagari-urges-sokoto-residents-",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T22:28:02+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "2027: Opposition parties to campaign jointly after picking consensus candidate – Duke",
+    "link": "https://punchng.com/2027-opposition-parties-to-campaign-jointly-after-picking-consensus-candidate-duke/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Donald Duke says opposition parties will campaign jointly after picking a consensus candidate for 2027, rather than merging into one party immediately. Read More: https://punchng.com/2027-opposition-parties-to-campaign-j",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T22:19:01+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Abiodun pledges additional N20bn for Ogun education before leaving office",
+    "link": "https://punchng.com/abiodun-pledges-additional-n20bn-for-ogun-education-before-leaving-office/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Governor Dapo Abiodun says Ogun will spend another N20bn on education infrastructure before he leaves office in May 2027, citing 1,600 schools built. Read More: https://punchng.com/abiodun-pledges-additional-n20bn-for-og",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T22:14:53+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Oshoala, Omewa fire Super Falcons to 2-0 victory over Algeria",
+    "link": "https://punchng.com/oshoala-omewa-fire-super-falcons-to-2-0-victory-over-algeria/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Asisat Oshoala and Joy Omewa scored as the Super Falcons beat Algeria 2-0 in Algiers in the first of two friendlies, with Nnadozie making key saves. Read More: https://punchng.com/oshoala-omewa-fire-super-falcons-to-2-0-",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T22:14:02+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Vanguard",
+    "title": "Kwara court sentences killer of final year student to death by hanging",
+    "link": "https://www.vanguardngr.com/2026/11/kwara-court-sentences-killer-of-final-year-student-to-die-by-hanging/",
+    "summary": "Justice Ibrahim Yusuf of Kwara State High Court sitting in Ilorin has sentenced Joshua Happiness Adebayo to death by hanging for killing Mojisola Awesu, a final-year student of the Kwara State College of Health Technolog",
+    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2025/10/court-gavel.jpeg",
+    "published": "2026-11-30T21:40:48+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "2027: 10 major takeaways from Abuja opposition summit",
+    "link": "https://punchng.com/2027-10-major-takeaways-from-abuja-opposition-summit/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "The Abuja opposition summit set up a six-man steering committee on a consensus candidate against Tinubu in 2027, but no joint candidate was named. See 10 t Read More: https://punchng.com/2027-10-major-takeaways-from-abuj",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T21:36:11+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "2027: Jigawa ADC inaugurates campaign committee, pledges to tackle hardship",
+    "link": "https://punchng.com/2027-jigawa-adc-inaugurates-campaign-committee-pledges-to-tackle-hardship/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Jigawa ADC inaugurates its campaign committee in Dutse as governorship candidate Sabo Nakudu pledges to tackle hardship and unemployment ahead of 2027. Read More: https://punchng.com/2027-jigawa-adc-inaugurates-campaign-",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T21:25:34+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "NASU declares three-day warning strike in Yobe over welfare demands",
+    "link": "https://punchng.com/nasu-declares-three-day-warning-strike-in-yobe-over-welfare-demands/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "NASU Yobe State Council begins a three-day warning strike on December 1, citing the government’s failure to meet four welfare demands of non-academic staff Read More: https://punchng.com/nasu-declares-three-day-warning-s",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T21:23:06+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Navy rescues 14 passengers as boat capsizes in Bayelsa",
+    "link": "https://punchng.com/navy-rescues-14-passengers-as-boat-capsizes-in-bayelsa/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "The Nigerian Navy rescued 14 passengers after a boat capsized in Bayelsa’s Southern Ijaw, crediting life jackets for their survival with no casualties. Read More: https://punchng.com/navy-rescues-14-passengers-as-boat-ca",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T21:14:27+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Vanguard",
+    "title": "2027: PDP mocks opposition summit, calls coalition gathering of power-hungry politicians",
+    "link": "https://www.vanguardngr.com/2026/11/2027-pdp-mocks-opposition-summit-calls-coalition-gathering-of-power-hungry-politicians/",
+    "summary": "By Luminous Jannamike The Peoples Democratic Party (PDP) has dismissed Monday’s opposition coalition summit, describing its participants as power-hungry politicians whose primary interest is capturing power rather than a",
+    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2025/06/PDP-1024x576.jpeg",
+    "published": "2026-11-30T21:06:34+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
     "title": "FG records nearly 20 million border movements in 10 years",
     "link": "https://punchng.com/fg-records-nearly-20-million-border-movements-in-10-years/?utm_source=rss.punchng.com&utm_medium=web",
     "summary": "The FG says it has nearly 20 million border movements recorded over 10 years via the Immigration Service’s BMIS, now linked to a new interior ministry syst Read More: https://punchng.com/fg-records-nearly-20-million-bord",
     "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
     "published": "2026-11-30T20:56:51+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Vanguard",
+    "title": "2027: APC begins ward-to-ward campaign in Abeokuta South",
+    "link": "https://www.vanguardngr.com/2026/11/2027-apc-begins-ward-to-ward-campaign-in-abeokuta-south/",
+    "summary": "The All Progressives Congress (APC) in Abeokuta South Local Government Area of Ogun State has commenced its ward-to-ward campaign, ahead of the 2027 general elections, urging party members to intensify grassroots mobilis",
+    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/11/APC-CA.jpeg",
+    "published": "2026-11-30T20:54:22+00:00"
    },
    {
     "cat": "nat",
@@ -4882,11 +4981,29 @@
    {
     "cat": "nat",
     "source": "Punch",
+    "title": "World at AI ‘tipping point’, UK PM warns after cyberattack",
+    "link": "https://punchng.com/world-at-ai-tipping-point-uk-pm-warns-after-cyberattack/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "UK PM Andy Burnham says the world is at an AI ‘tipping point’ after a cyberattack on the DWP was enabled using AI tools, and urges a global agreement. Read More: https://punchng.com/world-at-ai-tipping-point-uk-pm-warns-",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T20:11:17+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
     "title": "2027: Oyo Accord candidate Hamzat promises 25% budget for education",
     "link": "https://punchng.com/2027-oyo-accord-candidate-hamzat-promises-25-budget-for-education/?utm_source=rss.punchng.com&utm_medium=web",
     "summary": "Accord’s Oyo governorship candidate Oriyomi Hamzat unveils his manifesto, promising 25 per cent of the budget for education and N1m loans for civil servant Read More: https://punchng.com/2027-oyo-accord-candidate-hamzat-",
     "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
     "published": "2026-11-30T20:09:27+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Vanguard",
+    "title": "2027: INEC under fire in NASS over unknown measures to curtail over voting",
+    "link": "https://www.vanguardngr.com/2026/11/2027-inec-under-fire-in-nass-over-unknown-measures-to-curtail-over-voting/",
+    "summary": "Ahead of 2027 general elections that is 47 days to go, the Independent National Electoral Commission ( INEC) ran into trouble waters at the National Assembly over newly introduced form EEC8A in addition to EC8A known by",
+    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/02/Inec-hd-1024x576.webp",
+    "published": "2026-11-30T20:08:33+00:00"
    },
    {
     "cat": "nat",
@@ -4950,6 +5067,15 @@
     "summary": "The Eastern Naval Command intercepted tanker MT UNITED 1 and arrested 11 crew members over suspected crude oil theft at Utue Terminal in Akwa Ibom State. Read More: https://punchng.com/navy-intercepts-vessel-arrests-11-o",
     "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
     "published": "2026-11-30T19:44:51+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "2027: Opposition appoints Jerry Gana, Tambuwal, Utomi, others to pursue consensus candidate",
+    "link": "https://punchng.com/2027-opposition-appoints-jerry-gana-tambuwal-utomi-others-to-pursue-consensus-candidate/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Opposition parties set up a Presidential Steering Committee including Jerry Gana, Tambuwal and Utomi to pursue a 2027 consensus candidate, with no agreemen Read More: https://punchng.com/2027-opposition-appoints-jerry-ga",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-11-30T19:38:58+00:00"
    },
    {
     "cat": "nat",
@@ -5079,15 +5205,6 @@
    },
    {
     "cat": "nat",
-    "source": "Punch",
-    "title": "Adebule’s death: How Senate seat, 2027 ticket will be filled",
-    "link": "https://punchng.com/adebules-death-how-senate-seat-2027-ticket-will-be-filled/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "After Senator Idiat Adebule’s death, APC has 14 days to replace its Lagos West candidate, while INEC must hold a by-election to fill her vacant Senate seat Read More: https://punchng.com/adebules-death-how-senate-seat-20",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T18:57:32+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Vanguard",
     "title": "FG unveils credit card for solar, vehicle purchases",
     "link": "https://www.vanguardngr.com/2026/11/fg-unveils-credit-card-for-solar-vehicle-purchases/",
@@ -5121,24 +5238,6 @@
     "summary": "By Egufe Yafugborhi ASABA — Social justice advocate, Austin Aghomi, has challenged the Delta State Police Command to disclose the identities of four suspects it said were arrested over the November 23 political violence",
     "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/09/police-1.png",
     "published": "2026-11-30T18:46:28+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "2027: Tinubu thanks Benue for backing him, promises improved security",
-    "link": "https://punchng.com/2027-tinubu-thanks-benue-for-backing-him-promises-improved-security/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "At the APC rally in Makurdi, Shettima said Tinubu was grateful to Benue for its 2023 support and promised more troops and improved security for the state. Read More: https://punchng.com/2027-tinubu-thanks-benue-for-backi",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T18:44:02+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "Detty December: LASTMA to deploy 2,400 personnel for traffic control",
-    "link": "https://punchng.com/detty-december-lastma-to-deploy-2400-personnel-for-traffic-control/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "LASTMA says it will deploy 2,400 personnel across major Lagos corridors for Detty December, with night operations, drone surveillance and tow trucks. Read More: https://punchng.com/detty-december-lastma-to-deploy-2400-pe",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T18:43:23+00:00"
    },
    {
     "cat": "nat",
@@ -5178,15 +5277,6 @@
    },
    {
     "cat": "nat",
-    "source": "Punch",
-    "title": "Atiku appoints ex-Edo gov aspirant as campaign coordinator",
-    "link": "https://punchng.com/atiku-appoints-ex-edo-gov-aspirant-as-campaign-coordinator/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Atiku Abubakar appoints Ken Imasuagbon, a former Edo governorship aspirant, as Edo coordinator of his 2027 presidential campaign council, with two deputies Read More: https://punchng.com/atiku-appoints-ex-edo-gov-aspiran",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T18:34:55+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Vanguard",
     "title": "World at AI ‘tipping point’, UK PM warns",
     "link": "https://www.vanguardngr.com/2026/11/world-at-ai-tipping-point-uk-pm-warns/",
@@ -5196,105 +5286,105 @@
    },
    {
     "cat": "nat",
-    "source": "Punch",
-    "title": "2027: NDC senatorial candidate pledges effective representation for Lagos West",
-    "link": "https://punchng.com/2027-ndc-senatorial-candidate-pledges-effective-representation-for-lagos-west/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Moshood Salvador, NDC senatorial candidate for Lagos West, pledges effective representation in 2027 after an endorsement by Igbo community leaders in Lagos Read More: https://punchng.com/2027-ndc-senatorial-candidate-ple",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T18:19:12+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "FG, Islamic coalition unveil programmes to curb terrorist financing, recruitment",
-    "link": "https://punchng.com/fg-islamic-coalition-unveil-programmes-to-curb-terrorist-financing-recruitment/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Nigeria, the UN and the Islamic Military Counter-Terrorism Coalition launch programmes in Abuja to curb terrorist financing and extremist recruitment. Read More: https://punchng.com/fg-islamic-coalition-unveil-programmes",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T18:16:43+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Vanguard",
     "title": "Improper landing technique caused ValueJet aircraft incident – NSIB",
     "link": "https://www.vanguardngr.com/2026/11/improper-landing-technique-caused-valuejet-aircraft-incident-nsib/",
     "summary": "By Dickson Omobola Nigeria Safety Investigation Bureau, NSIB, Monday, disclosed that inappropriate landing technique and loss of directional control due to excessive speed during runway exit as factors in a serious incid",
     "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-6.04.12-PM.jpeg",
     "published": "2026-11-30T18:09:07+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Vanguard",
-    "title": "JAMB releases 2027 UTME timetable, fixes February for Mock",
-    "link": "https://www.vanguardngr.com/2026/11/jamb-releases-2027-utme-timetable-fixes-february-for-mock/",
-    "summary": "The Joint Admissions and Matriculation Board (JAMB) has released the timetable for the 2027 Unified Tertiary Matriculation Examination (UTME), fixing February 20, 2027, for the mock examination and March 15 to 25 for the",
-    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2019/11/Official_JAMB_logo-e1648482117588-1024x942.png",
-    "published": "2026-11-30T18:08:28+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "Police arrest officers accused of NIN extortion in Adamawa",
-    "link": "https://punchng.com/police-arrest-officers-accused-of-nin-extortion-in-adamawa/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Adamawa Police Command arrests officers accused of NIN extortion in Fufore, says no officer may demand money over NIN slips and orders a full investigation Read More: https://punchng.com/police-arrest-officers-accused-of",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T18:02:09+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "FG unveils investment opportunities in seven priority sectors",
-    "link": "https://punchng.com/fg-unveils-investment-opportunities-in-seven-priority-sectors/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "NIPC unveils an investment opportunities portfolio covering seven sectors, including health, power and agriculture, to attract private capital and create j Read More: https://punchng.com/fg-unveils-investment-opportuniti",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T18:02:01+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "PSC names Fakorede new Oyo CP",
-    "link": "https://punchng.com/psc-names-fakorede-new-oyo-cp/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "The Police Service Commission has “approved the appointment of CP Victor Fakorede as the new Commissioner of Police for the Oyo State Command.” PSC’s Head, Protocol and Public Relations, Torty Njoku… Read More: https://p",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T17:58:31+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "Tinubu targets consumer credit access for 50% of Nigerian workers by 2030",
-    "link": "https://punchng.com/tinubu-targets-consumer-credit-access-for-50-of-nigerian-workers-by-2030/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "President Bola Tinubu has set a target of extending consumer credit access to 50 per cent of Nigeria’s working population by 2030, as his administration seeks to improve household welfare and stimulate local manufacturin",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-11-30T17:55:24+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Vanguard",
-    "title": "Uduere killings: Omo-Agege yet to honour police invitation, says Delta PPRO",
-    "link": "https://www.vanguardngr.com/2026/11/uduere-killings-omo-agege-yet-to-honour-police-invitation-says-delta-ppro/",
-    "summary": "Egbo released on administrative bail By Jimitota Onoyume The Delta State Police Command has said that the Delta Central senatorial candidate of the Nigerian Democratic Congress (NDC), Senator Ovie Omo-Agege, is yet to ho",
-    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/04/Omo-Agege-e1777232891913.jpeg",
-    "published": "2026-11-30T17:52:04+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Vanguard",
-    "title": "ECOWAS faces funding crisis over $873m unpaid levies",
-    "link": "https://www.vanguardngr.com/2026/11/ecowas-faces-funding-crisis-over-873m-unpaid-levies/",
-    "summary": "By Favour Ulebor, Abuja ABUJA — The Economic Community of West African States (ECOWAS) is facing mounting financial pressure over $873 million in unpaid Community Levies owed by member states, declining external funding",
-    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-5.40.54-PM-1024x586.jpeg",
-    "published": "2026-11-30T17:49:53+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Vanguard",
-    "title": "Tonto Dikeh denies using church funds to acquire ₦800m property",
-    "link": "https://www.vanguardngr.com/2026/11/tonto-dikeh-denies-using-church-funds-to-acquire-%e2%82%a6800m-property/",
-    "summary": "Dikeh addressed the controversy in a post on Instagram after unveiling a photograph of a key and property document, announcing that she had secured the property following three months of efforts. The post Tonto Dikeh den",
-    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/11/Pastor-Tonto-Dikeh.jpg",
-    "published": "2026-11-30T17:49:36+00:00"
    }
   ],
   "ZA": [
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "ANALYSIS: Beyond the hype — how SA enterprises are wiring up for the AI-first era",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-beyond-the-hype-how-sa-enterprises-are-wiring-up-for-the-ai-first-era/",
+    "summary": "Rather than dehumanising work or causing immediate net job losses, local leaders argue that AI’s impact depends entirely on human judgement and deliberate operational empathy.",
+    "image": "https://cdn.dailymaverick.co.za/i/Hc0eAfCb0Y_hxjTg9PgZXbsJxnw=/800x0/smart/filters:strip_exif()/file/attachments/orphans/BMAiinbusiness1_662214.jpg",
+    "published": "2026-11-30T22:49:04+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "NEW LEADERS: Mashaba hands Joburg’s purse strings to ANC as coalition executive takes shape",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-mashaba-hands-joburgs-purse-strings-to-anc-as-coalition-executive-takes-shape/",
+    "summary": "Newly elected Joburg Mayor Herman Mashaba swore in seven MMCs under a multiparty coalition deal, while giving the ANC 48 hours to nominate candidates for three remaining portfolios.",
+    "image": "https://cdn.dailymaverick.co.za/i/yVvB6UKYHd-OKs9IrebAS0Ji_VQ=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Naledi-MMCs1_864879.jpg",
+    "published": "2026-11-30T22:16:27+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "US farmers won't receive fuel aid until 2027, says farm agency",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-us-farmers-wont-receive-fuel-aid-until-2027-says-farm-agency/",
+    "summary": "WASHINGTON, Nov 30 (Reuters) - US farmers confronting high diesel prices will not receive expected relief from President Donald Trump until early next year, according to a Monday release from the Department of Agricultur",
+    "image": "https://cdn.dailymaverick.co.za/i/RGoQvaTAxDD0IDFRD84mssq7mlE=/800x0/smart/filters:strip_exif()/file/attachments/3001/13568065_268699.jpg",
+    "published": "2026-11-30T22:00:42+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "SA has made real progress in battle against HIV — but momentum is slowing",
+    "link": "https://www.dailymaverick.co.za/opinionista/2026-11-30-sa-has-made-real-progress-in-battle-against-hiv-but-momentum-is-slowing/",
+    "summary": "If one were to ask the man in the street today about HIV, almost no one would display the fear and deep anxiety that had become part of the communal consciousness of South Africans in the mid 2000s. HIV no longer dominat",
+    "image": "",
+    "published": "2026-11-30T21:59:42+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "JOBURG MASSACRE: Jumpers residents terrified as three murder accused granted bail despite State opposition",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-jumpers-residents-terrified-as-three-murder-accused-granted-bail-despite-state-opposition/",
+    "summary": "The three men accused of murdering 13 people in June have been released on bail, with Jumpers residents now fearing reprisals.",
+    "image": "https://cdn.dailymaverick.co.za/i/PMns77z4kslZEA-bxjdmp9mGuuM=/800x0/smart/filters:strip_exif()/file/attachments/orphans/GUNFIRE14_571494.jpg",
+    "published": "2026-11-30T21:47:47+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "MADLANGA COMMISSION: Former top JMPD officer denies helping Joburg’s copper thieves",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-former-top-jmpd-officer-denies-helping-joburgs-copper-thieves/",
+    "summary": "Former Superintendent Phineas Manyama was once celebrated as the Johannesburg Metropolitan Police Department 2019 Cop of the Year. Now, he is before the Madlanga Commission, facing allegations that he abused his authorit",
+    "image": "https://cdn.dailymaverick.co.za/i/pvvn3hDH6M5xthVkGYvWSHdqCGs=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Vince-JMPD-Manyama-denial2copy_759823.jpg",
+    "published": "2026-11-30T21:46:58+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "Ukraine’s Zelenskiy warns of new Russian attacks",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-ukraines-zelenskiy-warns-of-new-russian-attacks/",
+    "summary": "Nov 30 (Reuters) - President Volodymyr Zelenskiy on Monday said Ukraine had information that Russia was planning new attacks on bridges and other logistical targets in Ukraine.",
+    "image": "https://cdn.dailymaverick.co.za/i/Eo9sFwvSfAbvqDF7przNeGrfNBg=/800x0/smart/filters:strip_exif()/file/attachments/3001/14149567_602407.jpg",
+    "published": "2026-11-30T21:36:07+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "REPORTER’S NOTEBOOK: Inside Equinix’s water-saving, grid-dodging data centre in Ekurhuleni",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-inside-equinixs-water-saving-grid-dodging-data-centre-in-ekurhuleni/",
+    "summary": "On tour with Equinix to its existing 4MW, JN1 facility in Isando – just down the road from the hulking Teraco behemoth, five minutes away from OR Tambo International Airport.",
+    "image": "https://cdn.dailymaverick.co.za/i/sJYnxhp2UlWF6ZqBEKT-77uz0PM=/800x0/smart/filters:strip_exif()/file/attachments/orphans/BM-Inside-Quinix-3_335596.jpg",
+    "published": "2026-11-30T21:32:03+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "‘HALAAL TAKEOVER’: How a TikTok complaint fed into anti-Muslim, anti-immigrant sentiment",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-how-a-tiktok-complaint-fed-into-anti-muslim-anti-immigrant-sentiment/",
+    "summary": "A TikTok video claiming halaal products were ‘taking over’ South Africa’s supermarkets quickly spread across X, Facebook and Instagram. Within days, the halaal debate had become a vehicle for claims of a Muslim ‘takeover",
+    "image": "https://cdn.dailymaverick.co.za/i/Hyfr0dN7rium09O5NCR8RgIcxe4=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Taku-Halaal-AAOSI_201732.jpg",
+    "published": "2026-11-30T21:29:58+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Daily Maverick",
+    "title": "SCHOOL OF HARD KNOCKS: Springboks must heed vital lessons after season of highs and lows",
+    "link": "https://www.dailymaverick.co.za/article/2026-11-30-springboks-must-heed-vital-lessons-after-season-of-highs-and-lows/",
+    "summary": "The Springboks ended 2026 on a low note, dropping to No 4 on the world rankings and losing three consecutive Tests for the first time in five years. But it is not all gloom.",
+    "image": "https://cdn.dailymaverick.co.za/i/kzPMloSlRJ7YNYgV1eNDUPPXaVA=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Rugby-Successforward4_222864.jpg",
+    "published": "2026-11-30T21:05:59+00:00"
+   },
    {
     "cat": "nat",
     "source": "Daily Maverick",
@@ -5744,96 +5834,6 @@
     "summary": "Gender-based violence prevention needs to look beyond physical assault and confront psychological abuse, coercive control, and technology-facilitated harassment. To stop this form of abuse, the youth need to be educated",
     "image": "",
     "published": "2026-11-29T23:20:34+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "HEARTBREAKER: Last gasp Attissogbe try denies Springboks glory in Twickenham thriller",
-    "link": "https://www.dailymaverick.co.za/article/2026-11-29-last-gasp-attissogbe-try-denies-springboks-glory-in-twickenham-thriller/",
-    "summary": "France claimed the inaugural Nations Championship title with a dramatic 40-34 (halftime 20-3) win over the Springboks at Twickenham on Sunday.",
-    "image": "https://cdn.dailymaverick.co.za/i/h0hj5bx4bOWGzTCZIYxVBIoKZUY=/800x0/smart/filters:strip_exif()/file/attachments/3001/TL_2658897_264684.jpg",
-    "published": "2026-11-29T23:10:32+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "ANALYSIS: Ideology is dead, welcome to the age of extraction",
-    "link": "https://www.dailymaverick.co.za/article/2026-11-29-ideology-is-dead-welcome-to-the-age-of-extraction/",
-    "summary": "The coalitions that are now governing in our councils and metros show us that ideology is now dead in our politics. We will miss it. Extraction is taking over.",
-    "image": "https://cdn.dailymaverick.co.za/i/quakKVhzHOgnsoFddMSZOdfTMGU=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Ideology-Extraction_547695.jpg",
-    "published": "2026-11-29T22:54:36+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "DOWN TO BUSINESS: Back in the hot seat, Mayor Retief Odendaal launches 100-day rescue plan for NMB",
-    "link": "https://www.dailymaverick.co.za/article/2026-11-29-back-in-the-hot-seat-mayor-retief-odendaal-launches-100-day-rescue-plan-for-nmb/",
-    "summary": "From depleted cash reserves and stalled procurement to administrative paralysis and failing infrastructure, Nelson Mandela Bay’s new mayor has identified the problems. Now he has to fix them.",
-    "image": "https://cdn.dailymaverick.co.za/i/Nn7IKgqCZOE-Aph4tOJamICcwyw=/800x0/smart/filters:strip_exif()/file/attachments/orphans/Andisa-Troika2_550466.jpg",
-    "published": "2026-11-29T22:51:07+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "IOL",
-    "title": "Life cover premium could cost ten times more by retirement, advisers warn",
-    "link": "https://iol.co.za/news/south-africa/2026-11-29-life-cover-premium-could-cost-ten-times-more-by-retirement-advisers-warn/",
-    "summary": "Advisers have urged policyholders to check what their life cover will cost at 60, 65 and 70, with 8.7 million risk policies lapsing in SA in 2025.",
-    "image": "https://iol-prod.appspot.com/image/3eff4de61fb62eb7c9a28d1584f27836f3d20327",
-    "published": "2026-11-29T14:00:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "Watch — South Africa’s most decorated Olympian now swims for the Netherlands",
-    "link": "https://www.dailymaverick.co.za/video/2026-11-29-watch-south-africas-most-decorated-olympian-now-swims-for-the-netherlands/",
-    "summary": "",
-    "image": "https://cdn.dailymaverick.co.za/i/EG7G4v0m1yyWyOlmz4wv8xu1gkY=/800x0/smart/filters:strip_exif()/file/attachments/3001/ThumbnailAnda3_375452.png",
-    "published": "2026-11-29T08:31:33+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "AI is rapidly advancing while we dangerously sleepwalk, and time is running out",
-    "link": "https://www.dailymaverick.co.za/opinionista/2026-11-27-ai-is-rapidly-advancing-while-we-dangerously-sleepwalk-and-time-is-running-out/",
-    "summary": "Governments are dangerously underestimating how quickly artificial intelligence could automate cognitive work that will disrupt economies and cybersecurity. To meet this uncertain future, South Africa needs to urgently s",
-    "image": "",
-    "published": "2026-11-27T21:15:11+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "When promises become political currency, accountability must be the price",
-    "link": "https://www.dailymaverick.co.za/opinionista/2026-11-27-when-promises-become-political-currency-accountability-must-be-the-price/",
-    "summary": "Parliament must ensure that commitments made by the executive are not reduced to political rhetoric but translated into tangible improvements in the lives of South Africans.",
-    "image": "",
-    "published": "2026-11-27T20:58:36+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "Watch — Ramaphosa’s absence leaves ANC coalition talks to the provinces",
-    "link": "https://www.dailymaverick.co.za/video/2026-11-27-watch-ramaphosas-absence-leaves-anc-coalition-talks-to-the-provinces/",
-    "summary": "",
-    "image": "https://cdn.dailymaverick.co.za/i/H2y2xh11be5WgwpA94-M0Vr__gE=/800x0/smart/filters:strip_exif()/file/attachments/3001/Powerchat-MondliandFerial3_244275.png",
-    "published": "2026-11-27T18:48:09+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "Eskom wants in on the AI revolution, but what’s in it for South Africans?",
-    "link": "https://www.dailymaverick.co.za/opinionista/2026-11-27-eskom-wants-in-on-the-ai-revolution-but-whats-in-it-for-south-africans/",
-    "summary": "Eskom’s participation in South Africa’s Silicon Valley delegation presents an opportunity to turn its operational recovery into commercial growth through data centres, renewable energy and technological innovation. Howev",
-    "image": "",
-    "published": "2026-11-27T11:30:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Daily Maverick",
-    "title": "Baboons are safe for now — but the sanctuary debate is far from over",
-    "link": "https://www.dailymaverick.co.za/opinionista/2026-11-27-baboons-are-safe-for-now-but-the-sanctuary-debate-is-far-from-over/",
-    "summary": "Cape Town’s Waterfall baboons are safe in a sanctuary for now, but welfare, electric fences and the fraught politics of coexistence remain in dispute.",
-    "image": "",
-    "published": "2026-11-27T08:30:00+00:00"
    }
   ]
  }
