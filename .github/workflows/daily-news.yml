@@ -13,10 +13,7 @@ on:
     branches: [main]
     paths:
       - "index.html"
-      - "privacy.html"
       - "scripts/fetch_news.py"
-      - "scripts/summarize.py"
-      - "scripts/trends.py"
       - ".github/workflows/daily-news.yml"
 
 permissions:
@@ -45,24 +42,12 @@ jobs:
         continue-on-error: true      # if feeds are down, keep old data and still deploy
         run: python scripts/fetch_news.py
 
-      - name: Weekly trends
-        if: ${{ !inputs.skip_fetch }}
-        continue-on-error: true
-        run: python scripts/trends.py
-
-      - name: AI summaries
-        if: ${{ !inputs.skip_fetch }}
-        continue-on-error: true      # news still publishes if the AI call fails
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python scripts/summarize.py
-
       - name: Commit updated data
         if: ${{ !inputs.skip_fetch }}
         run: |
           git config user.name "dailybrief-bot"
           git config user.email "dailybrief-bot@users.noreply.github.com"
-          git add data
+          git add data/news.json
           if git diff --cached --quiet; then
             echo "No changes."
           else
@@ -75,7 +60,7 @@ jobs:
         run: |
           git pull --rebase origin main || true
           mkdir _site
-          cp index.html privacy.html _site/
+          cp index.html _site/
           cp -r data _site/
           touch _site/.nojekyll
 
