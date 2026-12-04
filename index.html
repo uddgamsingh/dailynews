@@ -95,6 +95,52 @@ body{padding-bottom:0}
 .tabbar button.on{background:var(--soft)}
 .tabbar svg{width:17px;height:17px}
 }
+
+/* front page */
+:root{--bg:#fff;--serif:Georgia,"Times New Roman",serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1116}}
+.wrap{max-width:1200px}
+.logo{font-size:30px}
+#topnav{display:none}
+.front{display:grid;gap:26px;grid-template-columns:minmax(0,1fr);grid-template-areas:"lead" "rail" "mid"}
+.f-lead{grid-area:lead}.f-mid{grid-area:mid}.f-rail{grid-area:rail}
+.rail-empty{grid-template-areas:"lead" "mid"}
+.item{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0}
+.card{padding:0 0 4px}
+.acts{padding:0 0 4px;justify-content:flex-start;margin-left:-11px}
+.card h3{font-family:var(--serif);font-size:18px;line-height:1.3}
+.item.lead{border:0}
+.lead .card{flex-direction:column;gap:12px}
+.lead .thumb{order:-1;width:100%;height:auto;aspect-ratio:16/9;border-radius:6px}
+.lead .card h3{font-size:30px;line-height:1.15}
+.lead .card p{font-size:16px;-webkit-line-clamp:4}
+.line{margin-bottom:14px}
+.line .card p,.line .thumb{display:none}
+.tile .card{flex-direction:column;gap:10px}
+.tile .thumb{order:-1;width:100%;height:150px;border-radius:6px}
+.grid{gap:24px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.more{border-top:1px solid var(--ink);padding-top:18px;margin-top:28px}
+.more .empty,.f-lead .empty{border-radius:6px}
+.f-rail .panel{background:var(--soft);border:0;border-radius:10px}
+.f-rail .point{grid-template-columns:24px minmax(0,1fr);padding:12px 0}
+.f-rail .point h3{font-size:14.5px}
+.f-rail .point p{font-size:13.5px}
+.f-rail .point details div{background:var(--card)}
+.f-rail .chip:not(.on){background:var(--card)}
+.sec-h h2,.panel h2{font-family:var(--serif)}
+.trends{margin-top:28px}
+@media(min-width:760px){.front{grid-template-columns:minmax(0,2fr) minmax(0,1.2fr);grid-template-areas:"lead mid" "rail rail"}.rail-empty{grid-template-areas:"lead mid"}}
+@media(min-width:1040px){.front{grid-template-columns:minmax(0,2fr) minmax(0,1.2fr) minmax(0,1.25fr);grid-template-areas:"lead mid rail";align-items:start}.rail-empty{grid-template-columns:minmax(0,2fr) minmax(0,1.2fr);grid-template-areas:"lead mid"}}
+@media(min-width:900px){
+.tabbar,#tabs{display:none!important}
+.top{padding-top:16px}
+.logo{font-size:36px}
+.controls{margin-right:0;flex:0 1 460px}
+#topnav{display:flex;gap:26px;border-top:1px solid var(--ink);margin-top:6px;overflow-x:auto}
+#topnav button{border:0;border-bottom:2px solid transparent;background:none;padding:11px 0;color:var(--mute);font-size:14px;font-weight:600;white-space:nowrap}
+#topnav button.on{color:var(--ink);border-bottom-color:var(--ink)}
+}
+@media(min-width:900px){.grid .card{flex-direction:column;gap:10px}.grid .thumb{order:-1;width:100%;height:150px;border-radius:6px}}
 </style>
 </head>
 <body>
@@ -114,6 +160,9 @@ body{padding-bottom:0}
         <input id="q" type="search" placeholder="Search headlines…" aria-label="Search">
       </div>
     </div>
+    <nav id="topnav" aria-label="Sections">
+      <button data-go="today" class="on">Today</button><button data-go="all">Latest</button><button data-go="ai">AI</button><button data-go="aitech">AI Tech</button><button data-go="intl">World</button><button data-go="national">National</button><button data-go="sports">Sports</button><button data-go="saved">Saved</button><button data-go="settings">Settings</button>
+    </nav>
     <nav id="tabs" hidden>
       <button data-t="all" class="on">Recent</button>
       <button data-t="ai">AI Overall</button>
@@ -196,14 +245,14 @@ const PATHS = {up:"M7 11v9H4v-9zM7 11l4-8c1.500 0 2.500 1 2.500 2.500V9H19c1.300
   down:"M17 13V4h3v9zM17 13l-4 8c-1.500 0-2.500-1-2.500-2.500V15H5c-1.300 0-2.200-1.200-1.900-2.400l1.700-7C5 4.700 5.800 4 6.700 4H17",
   save:"M6 3h12v18l-6-4-6 4z", share:"M12 15V3M8 7l4-4 4 4M5 12v8h14v-8"};
 const icon = n => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${PATHS[n]}"/></svg>`;
-function card(a,color,tag){
+function card(a,color,tag,variant){
   const d = new Date(a.published);
   const fresh = Date.now()-d < 6*3600*1000;
   const img = /^https?:/i.test(a.image||"")
     ? `<img class="thumb" loading="lazy" referrerpolicy="no-referrer" src="${esc(a.image)}" alt="" onerror="this.remove()">` : "";
   byLink.set(a.link, a);
   const isSaved = saved.some(x=>x.link===a.link), vote = (votes[a.link]||{}).v, l = esc(a.link);
-  return `<article class="item" style="--c:${color}"><a class="card" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener noreferrer">
+  return `<article class="item ${variant||""}" style="--c:${color}"><a class="card" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener noreferrer">
     <div class="body">
       <div class="meta"><span class="src">${esc(a.source)}</span>·<time datetime="${esc(a.published)}">${ago(d)}</time>${tag?`·<span>${esc(tag)}</span>`:""}${fresh?'<span class="new">New</span>':""}</div>
       <h3>${esc(a.title)}</h3>${a.summary?`<p>${esc(a.summary)}</p>`:""}
@@ -283,10 +332,22 @@ function renderToday(){
   while(picks.length<10 && queues.some(q=>q.list.length)){
     for(const q of queues){
       const a = q.list.shift();
-      if(a && !seen.has(a.link) && picks.length<10){ seen.add(a.link); picks.push(card(a,SECTIONS[q.k].color,NAMES[q.k])); }
+      if(a && !seen.has(a.link) && picks.length<10){ seen.add(a.link); picks.push({a,k:q.k}); }
     }
   }
-  $("#out").innerHTML = `<div class="today"><div class="a-brief">${aiPanel()}</div><aside class="a-trend">${trendPanel()}</aside><div class="a-list">${section("Your stories", picks.length+" stories", picks, "Choose at least one topic in Settings.")}</div></div>`;
+  // the lead is the first story that has a photo
+  const li = Math.max(0, picks.findIndex(x=>/^https?:/i.test(x.a.image||"")));
+  const lead = picks.splice(li,1)[0];
+  const make = variant => x => card(x.a, SECTIONS[x.k].color, NAMES[x.k], variant);
+  const rail = aiPanel();
+  const more = picks.slice(4);
+  $("#out").innerHTML = `<div class="front${rail?"":" rail-empty"}">
+      <div class="f-lead">${lead ? make("lead")(lead) : '<div class="empty">Choose at least one topic in Settings.</div>'}</div>
+      <div class="f-mid">${picks.slice(0,4).map(make("line")).join("")}</div>
+      ${rail?`<aside class="f-rail">${rail}</aside>`:""}
+    </div>
+    ${more.length?`<div class="more">${section("More for you", "", more.map(make("tile")), "")}</div>`:""}
+    <div class="trends">${trendPanel()}</div>`;
 }
 function renderSaved(){
   $("#out").innerHTML = section("Saved", saved.length+" saved", saved.map(a=>card(a,"var(--brand)")), "Tap ☆ Save on a story to read it later.");
@@ -321,10 +382,15 @@ async function share(a){
     else { await navigator.clipboard.writeText(data.url); alert("Link copied"); }
   }catch(e){}
 }
+function markNav(){
+  const key = view==="explore" ? tab : view;
+  document.querySelectorAll("#topnav button").forEach(b=>b.classList.toggle("on",b.dataset.go===key));
+}
 function show(v){
   stopSpeech();
   view = v;
   [...$("#tabbar").children].forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  markNav();
   const ex = v==="explore";
   $("#tabs").hidden = $("#controls").hidden = !ex;
   $("#countryBar").hidden = !(ex && tab==="national");
@@ -378,7 +444,13 @@ function render(){
 $("#today").textContent = new Date().toLocaleDateString(undefined,{weekday:"long",year:"numeric",month:"long",day:"numeric"});
 $("#tabs").addEventListener("click",e=>{
   const b = e.target.closest("button"); if(!b) return;
-  tab = b.dataset.t; $("#countryBar").hidden = tab!=="national"; [...$("#tabs").children].forEach(x=>x.classList.toggle("on",x===b)); render();
+  tab = b.dataset.t; $("#countryBar").hidden = tab!=="national"; [...$("#tabs").children].forEach(x=>x.classList.toggle("on",x===b)); markNav(); render();
+});
+$("#topnav").addEventListener("click",e=>{
+  const b = e.target.closest("button"); if(!b) return;
+  const go = b.dataset.go;
+  if(["today","saved","settings"].includes(go)){ show(go); if(go==="today") refresh(); return; }
+  show("explore"); $(`#tabs [data-t="${go}"]`).click();
 });
 $("#range").addEventListener("change",render);
 $("#q").addEventListener("input",render);
