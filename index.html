@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DailyBrief — AI, International & National News</title>
 <meta name="description" content="Daily news on AI, international and national headlines, updated automatically every 2 hours.">
 <style>
@@ -48,6 +48,30 @@ section{margin-bottom:36px}
 .disc{margin:6px 0;max-width:900px;line-height:1.55}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;padding:20px 0 40px}
 @media(max-width:600px){input{min-width:0;flex:1}.logo{font-size:22px}}
+.item{position:relative}
+.item>.card{flex:1}
+.item{display:flex;flex-direction:column;gap:6px}
+.acts{display:flex;gap:8px}
+.btn{font:inherit;font-size:13px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer}
+.acts .btn{flex:1}
+.btn.on{border-color:var(--brand);color:var(--brand)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.panel h2{margin:0 0 10px;font-size:16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.panel a{color:var(--brand)}
+.point{padding:10px 0;border-top:1px solid var(--line)}
+.point summary{cursor:pointer;color:var(--brand);font-size:13px;padding:6px 0}
+.small{font-size:12.5px;color:var(--mute)}
+.acts .vote{flex:0 0 52px}
+.level{font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:4px;padding:1px 6px;margin-left:6px}
+.point a{color:var(--brand)}
+.tabbar{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:20}
+.tabbar button{flex:1;font:inherit;font-size:12px;font-weight:600;border:0;background:none;color:var(--mute);padding:12px 4px;cursor:pointer}
+.tabbar button.on{color:var(--brand)}
+header{padding-top:env(safe-area-inset-top)}
+body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+[hidden]{display:none!important}
+@media(min-width:700px){.tabbar{justify-content:center}.tabbar button{flex:0 0 160px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -58,7 +82,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;paddi
         <div class="logo">Daily<span>Brief</span></div>
         <div class="date" id="today"></div>
       </div>
-      <div class="controls">
+      <div class="controls" id="controls" hidden>
         <select id="range" aria-label="Time range">
           <option value="1">Last 24 hours</option>
           <option value="2">Last 48 hours</option>
@@ -67,7 +91,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;paddi
         <input id="q" type="search" placeholder="Search headlines…" aria-label="Search">
       </div>
     </div>
-    <nav id="tabs">
+    <nav id="tabs" hidden>
       <button data-t="all" class="on">Recent</button>
       <button data-t="ai">AI Overall</button>
       <button data-t="aitech">AI Tech</button>
@@ -87,13 +111,20 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;paddi
   <div id="out"></div>
 </main>
 
-<footer>
+<footer id="foot">
   <div class="wrap">
     <div>By Uddgam Singh</div>
-    <div class="disc"><strong>Disclaimer:</strong> This website is a news aggregator. It only displays headlines, short summaries and links collected from publicly available RSS feeds and APIs. All news content, images and trademarks belong to, and are the sole responsibility of, the original publishers and source websites. We do not create, edit or verify this content, and we do not guarantee its accuracy or completeness. Please visit the original source for the full story.</div>
+    <div class="disc"><strong>Disclaimer:</strong> DailyBrief is a news aggregator. It only displays headlines, short summaries and links collected from publicly available RSS feeds and APIs. All news content, images and trademarks belong to, and are the sole responsibility of, the original publishers and source websites. We do not create, edit or verify this content, and we do not guarantee its accuracy or completeness. Please visit the original source for the full story.</div>
     <div>&copy; <span id="yr">2026</span> Uddgam Singh. All rights reserved. News headlines and images remain the property of their respective publishers.</div>
   </div>
 </footer>
+
+<nav class="tabbar" id="tabbar">
+  <button data-v="today" class="on">Today</button>
+  <button data-v="explore">Explore</button>
+  <button data-v="saved">Saved</button>
+  <button data-v="settings">Settings</button>
+</nav>
 
 <script>
 (function(){
@@ -114,7 +145,23 @@ const store = {
   set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 };
 const DEFAULT_CC = "IN";
-let DATA = null, tab = "all";
+const isApp = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+document.getElementById("foot").hidden = isApp;
+let DATA = null, tab = "all", view = "today";
+const NEWS_URL = "https://uddgamsingh.github.io/dailynews/data/news.json";
+const plugin = n => window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins[n];
+const load = (k,d) => { try{ return JSON.parse(store.get(k)) || d }catch(e){ return d } };
+const keep = (k,v) => store.set(k, JSON.stringify(v));
+let saved = load("dailybrief:saved", []);
+let topics = load("dailybrief:topics", ["ai","intl","national"]);
+let reminder = load("dailybrief:reminder", {on:false,time:"08:00"});
+const NAMES = {ai:"AI",aitech:"AI Tech",intl:"World",national:"National",sports:"Sports"};
+const byLink = new Map();
+const AI_URL = "https://uddgamsingh.github.io/dailynews/data/ai.json";
+let AI = load("dailybrief:ai", null), aiTopic = "", speaking = false;
+const TRENDS_URL = "https://uddgamsingh.github.io/dailynews/data/trends.json";
+let TRENDS = load("dailybrief:trends", null), trendTopic = "";
+let votes = load("dailybrief:votes", {});   // link -> {v: 1 or -1, source}
 
 function ago(d){
   const m = Math.max(0,Math.round((Date.now()-d)/60000));
@@ -129,14 +176,136 @@ function card(a,color,tag){
   const img = /^https?:/i.test(a.image||"")
     ? `<img class="thumb" loading="lazy" referrerpolicy="no-referrer" src="${esc(a.image)}" alt="" onerror="this.outerHTML=this.dataset.ph" data-ph="${esc(ph)}">`
     : ph;
-  return `<a class="card" style="--c:${color}" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener noreferrer">${img}
+  byLink.set(a.link, a);
+  const isSaved = saved.some(x=>x.link===a.link);
+  return `<article class="item"><a class="card" style="--c:${color}" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener noreferrer">${img}
     <div class="body">
       <div class="meta"><span class="src">${esc(a.source)}</span><span>${tag?`<span class="tag">${esc(tag)}</span>`:""}${fresh?'<span class="new">NEW</span>':""}<time datetime="${esc(a.published)}" title="Published ${esc(d.toLocaleString())}">${ago(d)}</time></span></div>
       <h3>${esc(a.title)}</h3>${a.summary?`<p>${esc(a.summary)}</p>`:""}
-    </div></a>`;
+    </div></a>
+    <div class="acts"><button class="btn vote${(votes[a.link]||{}).v===1?" on":""}" data-vote="1" data-link="${esc(a.link)}" aria-label="Like">👍</button><button class="btn vote${(votes[a.link]||{}).v===-1?" on":""}" data-vote="-1" data-link="${esc(a.link)}" aria-label="Dislike">👎</button><button class="btn${isSaved?" on":""}" data-save="${esc(a.link)}">${isSaved?"★ Saved":"☆ Save"}</button><button class="btn" data-share="${esc(a.link)}">Share</button></div></article>`;
+}
+function section(title, count, list, empty){
+  return `<section style="--c:var(--brand)"><div class="sec-h"><span class="dot"></span><h2>${title}</h2><span class="count">${count}</span></div>`
+    + (list.length ? `<div class="grid">${list.join("")}</div>` : `<div class="empty">${empty}</div>`) + `</section>`;
+}
+const aiKey = k => k==="national" ? "national:"+$("#country").value : k;
+function aiPanel(){
+  const avail = topics.filter(k=>AI && AI.sections[aiKey(k)]);
+  if(!avail.length) return "";
+  if(!avail.includes(aiTopic)) aiTopic = avail[0];
+  const s = AI.sections[aiKey(aiTopic)];
+  return `<div class="panel"><h2>Today in ${s.points.length} points</h2>
+    <div class="row"><select id="aiTopic" aria-label="Summary topic">${avail.map(k=>`<option value="${k}"${k===aiTopic?" selected":""}>${NAMES[k]}</option>`).join("")}</select>
+    <button class="btn" id="listen">${speaking?"■ Stop":"▶ Listen"}</button></div>
+    ${s.points.map(p=>`<div class="point"><div>${esc(p.text)}</div>${p.simple?`<details><summary>Explain simply</summary><div>${esc(p.simple)}</div></details>`:""}
+      <div class="small">Source: ${p.sources.map(x=>`<a data-ext target="_blank" rel="noopener" href="${esc(safeUrl(x.link))}">${esc(x.name)}</a>`).join(", ")}</div></div>`).join("")}
+    <div class="small">AI-generated and may contain mistakes. Check the source. Updated ${ago(new Date(s.generated_at))}. <a data-ext target="_blank" rel="noopener" href="https://github.com/uddgamsingh/dailynews/issues">Report a mistake</a></div></div>`;
+}
+function stopSpeech(){ speaking = false; if(window.speechSynthesis) speechSynthesis.cancel(); const b=$("#listen"); if(b) b.textContent="▶ Listen"; }
+function listen(){
+  if(speaking) return stopSpeech();
+  if(!window.speechSynthesis){ alert("Listening is not supported on this device."); return; }
+  speechSynthesis.cancel();
+  const points = AI.sections[aiKey(aiTopic)].points;
+  speaking = true; $("#listen").textContent="■ Stop";
+  points.forEach((p,i)=>{
+    const u = new SpeechSynthesisUtterance(p.text); u.lang="en-IN";
+    if(i===points.length-1) u.onend = stopSpeech;
+    speechSynthesis.speak(u);
+  });
+}
+function refreshAI(){
+  return fetch(AI_URL+"?ts="+Math.floor(Date.now()/600000),{cache:"no-cache"})
+    .then(r=>{ if(!r.ok) throw new Error(); return r.json(); })
+    .then(j=>{ AI=j; keep("dailybrief:ai",j); if(view==="today" && !speaking) render(); })
+    .catch(()=>{});
+}
+// liked sources move up (3 hours per point, at most 3 points either way)
+function taste(source){
+  const n = Object.values(votes).filter(x=>x.source===source).reduce((t,x)=>t+x.v,0);
+  return Math.max(-3,Math.min(3,n)) * 3*3600*1000;
+}
+function trendPanel(){
+  const avail = topics.map(k=>k==="aitech"?"ai":k).filter((k,i,l)=>l.indexOf(k)===i && TRENDS && (TRENDS.sections[aiKey(k)]||[]).length);
+  if(!avail.length) return "";
+  if(!avail.includes(trendTopic)) trendTopic = avail[0];
+  return `<div class="panel"><h2>Trending this week</h2>
+    <div class="row"><select id="trendTopic" aria-label="Trending section">${avail.map(k=>`<option value="${k}"${k===trendTopic?" selected":""}>${NAMES[k]}</option>`).join("")}</select></div>
+    ${TRENDS.sections[aiKey(trendTopic)].map(t=>`<details class="point"><summary>${esc(t.name)}<span class="level">${esc(t.level)} coverage</span></summary>
+      <div class="small">${t.count} stories from ${t.sources} sources</div>
+      ${t.stories.map(x=>`<div class="row"><a data-ext target="_blank" rel="noopener" href="${esc(safeUrl(x.link))}">${esc(x.title)} (${esc(x.source)})</a></div>`).join("")}</details>`).join("")}
+    <div class="small">Counted automatically from names in headlines. Coverage shows how many sources report it, not its real-world impact.</div></div>`;
+}
+function refreshTrends(){
+  return fetch(TRENDS_URL+"?ts="+Math.floor(Date.now()/600000),{cache:"no-cache"})
+    .then(r=>{ if(!r.ok) throw new Error(); return r.json(); })
+    .then(j=>{ TRENDS=j; keep("dailybrief:trends",j); if(view==="today" && !speaking) render(); })
+    .catch(()=>{});
+}
+function renderToday(){
+  const cc = $("#country").value, seen = new Set(), now = Date.now();
+  const queues = topics.map(k=>({k, list:[...(k==="national" ? DATA.national[cc]||[] : DATA[k]||[])]
+    .filter(a=>new Date(a.published) <= now+600000 && (votes[a.link]||{}).v!==-1)
+    .sort((x,y)=>(new Date(y.published).getTime()+taste(y.source))-(new Date(x.published).getTime()+taste(x.source)))}));
+  const picks = [];
+  // take one story from each chosen topic in turn, up to 10
+  while(picks.length<10 && queues.some(q=>q.list.length)){
+    for(const q of queues){
+      const a = q.list.shift();
+      if(a && !seen.has(a.link) && picks.length<10){ seen.add(a.link); picks.push(card(a,SECTIONS[q.k].color,NAMES[q.k])); }
+    }
+  }
+  $("#out").innerHTML = aiPanel() + section("My Briefing", picks.length+" stories", picks, "Choose at least one topic in Settings.") + trendPanel();
+}
+function renderSaved(){
+  $("#out").innerHTML = section("Saved", saved.length+" saved", saved.map(a=>card(a,"var(--brand)")), "Tap ☆ Save on a story to read it later.");
+}
+function renderSettings(){
+  const opts = Object.entries(DATA ? DATA.countries : {}).map(([k,v])=>`<option value="${k}"${k===$("#country").value?" selected":""}>${esc(v)}</option>`).join("");
+  $("#out").innerHTML = `<div class="panel"><h2>My Briefing topics</h2>${Object.keys(NAMES).map(k=>`<label class="row"><input type="checkbox" style="min-width:0;flex:none" data-topic="${k}"${topics.includes(k)?" checked":""}> ${NAMES[k]}</label>`).join("")}
+    <label class="row">Country <select id="setCountry">${opts}</select></label></div>
+    <div class="panel"${isApp?"":" hidden"}><h2>Daily reminder</h2><div class="row"><input type="time" id="remTime" value="${esc(reminder.time)}"><button class="btn${reminder.on?" on":""}" id="remBtn">${reminder.on?"Turn off":"Turn on"}</button></div><div id="remMsg">${reminder.on?"Reminder is on.":"Reminder is off."}</div></div>
+    <div class="panel"><h2>Likes and dislikes</h2><div class="row"><button class="btn" id="resetVotes">Reset (${Object.keys(votes).length})</button></div></div>
+    <div class="panel"><h2>About</h2><div class="row"><a href="privacy.html">Privacy policy</a></div><div class="row"><a data-ext href="https://github.com/uddgamsingh/dailynews/issues">Support and feedback</a></div></div>`;
+}
+async function setReminder(on, time){
+  const n = plugin("LocalNotifications"), msg = t => { const el=$("#remMsg"); if(el) el.textContent=t; };
+  if(!n){ msg("Reminders work only in the iPhone app."); return; }
+  try{
+    await n.cancel({notifications:[{id:1}]});
+    if(on){
+      const p = await n.requestPermissions();
+      if(p.display!=="granted"){ reminder={on:false,time}; keep("dailybrief:reminder",reminder); renderSettings(); msg("Allow notifications in iPhone Settings first."); return; }
+      const [hour,minute] = time.split(":").map(Number);
+      await n.schedule({notifications:[{id:1,title:"Your DailyBrief",body:"Open the app to read today's briefing.",schedule:{on:{hour,minute}}}]});
+    }
+    reminder={on,time}; keep("dailybrief:reminder",reminder); renderSettings();
+  }catch(e){ msg("Could not set the reminder."); }
+}
+async function share(a){
+  const data = {title:a.title, url:safeUrl(a.link)};
+  try{
+    if(plugin("Share")) await plugin("Share").share(data);
+    else if(navigator.share) await navigator.share(data);
+    else { await navigator.clipboard.writeText(data.url); alert("Link copied"); }
+  }catch(e){}
+}
+function show(v){
+  stopSpeech();
+  view = v;
+  [...$("#tabbar").children].forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  const ex = v==="explore";
+  $("#tabs").hidden = $("#controls").hidden = !ex;
+  $("#countryBar").hidden = !(ex && tab==="national");
+  $("#foot").hidden = isApp && v!=="settings";
+  render(); window.scrollTo(0,0);
 }
 function render(){
-  if(!DATA) return;
+  if(view==="saved") return renderSaved();
+  if(view==="settings") return renderSettings();
+  if(!DATA) { $("#out").innerHTML = ""; return; }
+  if(view==="today") return renderToday();
   const cutoff = Date.now() - (+$("#range").value)*86400000;
   const q = $("#q").value.trim().toLowerCase();
   const cc = $("#country").value;
@@ -185,19 +354,64 @@ $("#range").addEventListener("change",render);
 $("#q").addEventListener("input",render);
 $("#country").addEventListener("change",()=>{ store.set("dailybrief:country",$("#country").value); render(); });
 
-fetch("data/news.json?ts="+Math.floor(Date.now()/600000),{cache:"no-cache"})
-  .then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
-  .then(j=>{
-    DATA = j;
-    if(!j.generated_at){ $("#stamp").textContent="No data yet. Run the “Update news” workflow once from the Actions tab."; return; }
-    $("#country").innerHTML = Object.entries(j.countries).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("");
-    const pref = store.get("dailybrief:country") || DEFAULT_CC;
-    $("#country").value = j.countries[pref] ? pref : Object.keys(j.countries)[0];
-    $("#stamp").textContent = "Last updated " + new Date(j.generated_at).toLocaleString([],{dateStyle:"medium",timeStyle:"short"});
-    $("#srcline").textContent = j.failed_sources.length ? "Unavailable in last run: "+j.failed_sources.join(", ") : "All sources online";
-    render();
-  })
-  .catch(e=>{ $("#stamp").textContent = "Could not load news data ("+e.message+")."; });
+function use(j, offline){
+  DATA = j;
+  $("#country").innerHTML = Object.entries(j.countries).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("");
+  const pref = store.get("dailybrief:country") || DEFAULT_CC;
+  $("#country").value = j.countries[pref] ? pref : Object.keys(j.countries)[0];
+  $("#stamp").textContent = (offline?"Offline copy from ":"Last updated ") + new Date(j.generated_at).toLocaleString([],{dateStyle:"medium",timeStyle:"short"});
+  $("#srcline").textContent = "";
+  render();
+}
+function refresh(){
+  refreshTrends();
+  refreshAI();
+  return fetch(NEWS_URL+"?ts="+Math.floor(Date.now()/600000),{cache:"no-cache"})
+    .then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+    .then(j=>{ if(!j.generated_at) throw new Error("no data"); keep("dailybrief:cache",j); use(j,false); })
+    .catch(()=>{
+      const c = load("dailybrief:cache",null);
+      if(c) use(c,true); else { $("#stamp").textContent = "No connection. Tap Today to try again."; render(); }
+    });
+}
+$("#tabbar").addEventListener("click",e=>{
+  const b = e.target.closest("button"); if(!b) return;
+  show(b.dataset.v); if(b.dataset.v==="today") refresh();
+});
+document.addEventListener("click",e=>{
+  const sv = e.target.closest("[data-save]"), sh = e.target.closest("[data-share]");
+  const vb = e.target.closest("[data-vote]");
+  if(vb){
+    const link = vb.dataset.link, v = +vb.dataset.vote;
+    if((votes[link]||{}).v===v) delete votes[link]; else votes[link] = {v, source:byLink.get(link).source};
+    keep("dailybrief:votes",votes);
+    const y = window.scrollY; render(); window.scrollTo(0,y); return;
+  }
+  if(e.target.id==="resetVotes"){ votes={}; keep("dailybrief:votes",votes); render(); return; }
+  if(sv){
+    const link = sv.dataset.save, i = saved.findIndex(x=>x.link===link);
+    if(i>=0) saved.splice(i,1); else saved.unshift(byLink.get(link));
+    keep("dailybrief:saved",saved);
+    const y = window.scrollY; render(); window.scrollTo(0,y); return;
+  }
+  if(sh){ share(byLink.get(sh.dataset.share)); return; }
+  if(e.target.id==="listen"){ listen(); return; }
+  if(e.target.id==="remBtn"){ setReminder(!reminder.on, $("#remTime").value || "08:00"); return; }
+  const a = e.target.closest("a.card, a[data-ext]");
+  if(a && plugin("Browser") && /^https?:/.test(a.href)){ e.preventDefault(); plugin("Browser").open({url:a.href}); }
+});
+document.addEventListener("change",e=>{
+  if(e.target.id==="aiTopic"){ stopSpeech(); aiTopic = e.target.value; render(); }
+  if(e.target.id==="trendTopic"){ trendTopic = e.target.value; const y = window.scrollY; render(); window.scrollTo(0,y); }
+  if(e.target.dataset.topic){
+    topics = [...document.querySelectorAll("[data-topic]:checked")].map(x=>x.dataset.topic);
+    keep("dailybrief:topics",topics);
+  }
+  if(e.target.id==="setCountry"){ $("#country").value = e.target.value; store.set("dailybrief:country",e.target.value); }
+  if(e.target.id==="remTime" && reminder.on) setReminder(true, e.target.value || "08:00");
+});
+document.addEventListener("visibilitychange",()=>{ if(!document.hidden && view==="today") refresh(); });
+refresh();
 })();
 </script>
 </body>
