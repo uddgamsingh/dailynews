@@ -14,7 +14,8 @@ week were what when where which while who why will with woman women men world wo
 reports update updates cup final match win wins vs test india indian monday tuesday wednesday thursday friday
 saturday sunday january february march april june july august september october november december
 ai city south north east west court house league cm fg pm bbc police government govt minister president state high
-school people home deal live-updates""".split())
+school people home deal live-updates bill sabha lok mp mps mla mlas sp uk us eu fa russian british american
+chinese israeli rahul""".split())
 COUNTRY_WORDS = {"IN": {"india"}, "US": {"america", "american"}, "GB": {"uk", "britain", "british"},
                  "AU": {"australia", "australian"}, "CA": {"canada", "canadian"}, "PK": {"pakistan", "pakistani"},
                  "NG": {"nigeria", "nigerian"}, "ZA": {"africa", "african", "south africa"}}
