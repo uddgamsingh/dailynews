@@ -2,145 +2,52 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DailyBrief — AI, International & National News</title>
 <meta name="description" content="Daily news on AI, international and national headlines, updated automatically every 2 hours.">
 <style>
-:root{--bg:#f4f5f7;--card:#fff;--ink:#111418;--mute:#5f6875;--line:#e3e6ea;--soft:#eef1f5;--brand:#1a4fd6;--ai:#6d3fd1;--intl:#0f6f68;--nat:#b4470f;--tech:#1a4fd6;--sport:#157a3c}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1116;--card:#171b22;--ink:#e8ebf0;--mute:#98a2b1;--line:#272d37;--soft:#202630;--brand:#7aa5ff;--ai:#b49bf5;--intl:#45c9bc;--nat:#f59a62;--tech:#7aa5ff;--sport:#59c983}}
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14171c;--mute:#667085;--line:#e4e7ec;--brand:#1d4ed8;--ai:#7c3aed;--intl:#0f766e;--nat:#c2410c;--tech:#2563eb;--sport:#16a34a;--shadow:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#161b22;--ink:#e6edf3;--mute:#8b98a9;--line:#262d36;--brand:#60a5fa;--ai:#a78bfa;--intl:#2dd4bf;--nat:#fb923c;--tech:#60a5fa;--sport:#4ade80;--shadow:none}}
 *{box-sizing:border-box}
-[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:calc(76px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit;text-decoration:none}
-button,select,input{font:inherit;color:var(--ink)}
-button{cursor:pointer}
-:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
-header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;padding-top:env(safe-area-inset-top)}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:60px;padding-top:8px;padding-bottom:8px}
-.logo{font-family:Georgia,"Times New Roman",serif;font-size:23px;font-weight:700;letter-spacing:-.4px;line-height:1.15}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700;letter-spacing:-.5px}
 .logo span{color:var(--brand)}
-.date{color:var(--mute);font-size:12px}
-.controls{display:flex;gap:8px;flex:1;justify-content:flex-end}
-select,input[type=search],input[type=time]{font-size:14px;background:var(--soft);border:1px solid transparent;border-radius:10px;padding:8px 10px}
-input[type=search]{min-width:0;flex:1;max-width:260px}
-nav#tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-#tabs button{border:0;border-bottom:2px solid transparent;background:none;padding:10px 12px;color:var(--mute);font-size:14px;font-weight:600;white-space:nowrap}
-#tabs button.on{color:var(--ink);border-bottom-color:var(--brand)}
-.subbar{display:flex;align-items:center;gap:10px;padding-top:8px;padding-bottom:8px;font-size:13px;color:var(--mute)}
-main{padding-top:14px;padding-bottom:32px}
-.status{color:var(--mute);font-size:12px;margin-bottom:12px}
-.today{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);grid-template-areas:"brief" "trend" "list"}
-.a-brief{grid-area:brief}.a-trend{grid-area:trend}.a-list{grid-area:list}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
-.today .panel{margin:0}
-.panel h2{margin:0;font-size:17px;letter-spacing:-.2px}
-.panel-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
-.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-bottom:6px}
-.chip{border:0;background:var(--soft);color:var(--mute);border-radius:99px;padding:6px 13px;font-size:13px;font-weight:600;white-space:nowrap}
-.chip.on{background:var(--ink);color:var(--card)}
-.btn{font-size:13px;font-weight:600;background:var(--soft);border:0;border-radius:99px;padding:8px 14px;min-height:36px}
-.btn.on{background:var(--brand);color:var(--card)}
-.points{list-style:none;margin:0;padding:0;counter-reset:p}
-.point{counter-increment:p;display:grid;grid-template-columns:28px minmax(0,1fr);padding:14px 0;border-top:1px solid var(--line)}
-.point:first-child{border-top:0}
-.point::before{content:counter(p);font:700 18px/1.3 Georgia,serif;color:var(--brand)}
-.point h3{margin:0 0 4px;font-size:15.5px;line-height:1.35}
-.point p{margin:0;font-size:14px}
-.point details{margin-top:6px;font-size:13.5px}
-.point summary{cursor:pointer;color:var(--brand);font-weight:600;font-size:12.5px}
-.point details div{margin-top:6px;background:var(--soft);border-radius:10px;padding:10px 12px}
-.small{font-size:12px;color:var(--mute);margin-top:6px}
-.small a,.panel .row a{color:var(--brand)}
-.trend{border-top:1px solid var(--line)}
-.trend summary{display:flex;align-items:center;gap:8px;cursor:pointer;padding:11px 0;font-weight:600;list-style:none}
-.trend summary::-webkit-details-marker{display:none}
-.level{margin-left:auto;font-size:11px;font-weight:600;color:var(--mute);background:var(--soft);border-radius:99px;padding:2px 9px}
-.trend a{display:block;font-size:13.5px;padding:0 0 10px}
-.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 10px}
-.sec-h h2{margin:0;font-size:18px;letter-spacing:-.2px}
-.count{font-size:12px;color:var(--mute)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.item{background:var(--card);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;min-width:0}
-.card{display:flex;gap:12px;padding:14px 14px 6px;flex:1}
-.body{flex:1;min-width:0}
-.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11.5px;color:var(--mute);margin-bottom:5px}
-.src{font-weight:700;color:var(--c)}
-.new{color:#d12b2b;font-weight:700}
-.card h3{margin:0;font-size:15.5px;line-height:1.35}
-.card:hover h3{color:var(--brand)}
-.card p{margin:5px 0 0;color:var(--mute);font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.thumb{width:84px;height:84px;object-fit:cover;border-radius:10px;background:var(--soft);flex:none}
-.acts{display:flex;justify-content:flex-end;padding:0 6px 4px}
-.icon{width:40px;height:38px;display:grid;place-items:center;border:0;background:none;color:var(--mute);border-radius:10px}
-.icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.icon.on{color:var(--brand)}.icon.on svg{fill:currentColor;fill-opacity:.18}
-.empty{padding:28px;text-align:center;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:14px}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
-footer{border-top:1px solid var(--line);color:var(--mute);font-size:12px;padding:20px 0}
-.disc{margin:6px 0;max-width:820px}
-.tabbar{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:20}
-.tabbar button{flex:1;max-width:160px;border:0;background:none;color:var(--mute);padding:9px 4px 8px;font-size:11px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:3px}
-.tabbar svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.tabbar button.on{color:var(--brand)}
-@media(min-width:900px){.today{grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"brief trend" "list trend";grid-template-rows:auto 1fr;align-items:start}.wrap{padding-left:24px;padding-right:24px}}
-.dot{display:none}
-.controls{flex:1 1 100%;min-width:0}
-.controls select{flex:none}
-@media(min-width:900px){
-body{padding-bottom:0}
-.controls{flex:1 1 0;margin-right:440px}
-.tabbar{top:11px;bottom:auto;left:auto;right:max(24px,calc((100% - 1120px)/2 + 24px));border:0;padding:0;background:none;gap:4px}
-.tabbar button{flex:none;flex-direction:row;gap:7px;font-size:13.5px;padding:8px 12px;border-radius:99px}
-.tabbar button.on{background:var(--soft)}
-.tabbar svg{width:17px;height:17px}
-}
-
-/* front page */
-:root{--bg:#fff;--serif:Georgia,"Times New Roman",serif}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1116}}
-.wrap{max-width:1200px}
-.logo{font-size:30px}
-#topnav{display:none}
-.front{display:grid;gap:26px;grid-template-columns:minmax(0,1fr);grid-template-areas:"lead" "rail" "mid"}
-.f-lead{grid-area:lead}.f-mid{grid-area:mid}.f-rail{grid-area:rail}
-.rail-empty{grid-template-areas:"lead" "mid"}
-.item{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0}
-.card{padding:0 0 4px}
-.acts{padding:0 0 4px;justify-content:flex-start;margin-left:-11px}
-.card h3{font-family:var(--serif);font-size:18px;line-height:1.3}
-.item.lead{border:0}
-.lead .card{flex-direction:column;gap:12px}
-.lead .thumb{order:-1;width:100%;height:auto;aspect-ratio:16/9;border-radius:6px}
-.lead .card h3{font-size:30px;line-height:1.15}
-.lead .card p{font-size:16px;-webkit-line-clamp:4}
-.line{margin-bottom:14px}
-.line .card p,.line .thumb{display:none}
-.tile .card{flex-direction:column;gap:10px}
-.tile .thumb{order:-1;width:100%;height:150px;border-radius:6px}
-.grid{gap:24px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
-.more{border-top:1px solid var(--ink);padding-top:18px;margin-top:28px}
-.more .empty,.f-lead .empty{border-radius:6px}
-.f-rail .panel{background:var(--soft);border:0;border-radius:10px}
-.f-rail .point{grid-template-columns:24px minmax(0,1fr);padding:12px 0}
-.f-rail .point h3{font-size:14.5px}
-.f-rail .point p{font-size:13.5px}
-.f-rail .point details div{background:var(--card)}
-.f-rail .chip:not(.on){background:var(--card)}
-.sec-h h2,.panel h2{font-family:var(--serif)}
-.trends{margin-top:28px}
-@media(min-width:760px){.front{grid-template-columns:minmax(0,2fr) minmax(0,1.2fr);grid-template-areas:"lead mid" "rail rail"}.rail-empty{grid-template-areas:"lead mid"}}
-@media(min-width:1040px){.front{grid-template-columns:minmax(0,2fr) minmax(0,1.2fr) minmax(0,1.25fr);grid-template-areas:"lead mid rail";align-items:start}.rail-empty{grid-template-columns:minmax(0,2fr) minmax(0,1.2fr);grid-template-areas:"lead mid"}}
-@media(min-width:900px){
-.tabbar,#tabs{display:none!important}
-.top{padding-top:16px}
-.logo{font-size:36px}
-.controls{margin-right:0;flex:0 1 460px}
-#topnav{display:flex;gap:26px;border-top:1px solid var(--ink);margin-top:6px;overflow-x:auto}
-#topnav button{border:0;border-bottom:2px solid transparent;background:none;padding:11px 0;color:var(--mute);font-size:14px;font-weight:600;white-space:nowrap}
-#topnav button.on{color:var(--ink);border-bottom-color:var(--ink)}
-}
-@media(min-width:900px){.grid .card{flex-direction:column;gap:10px}.grid .thumb{order:-1;width:100%;height:150px;border-radius:6px}}
+.date{color:var(--mute);font-size:13px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+select,input{font:inherit;font-size:13px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+input{min-width:170px}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav button{font:inherit;font-size:14px;font-weight:600;cursor:pointer;border:0;border-bottom:3px solid transparent;background:none;padding:10px 14px;color:var(--mute);white-space:nowrap}
+nav button.on{color:var(--ink);border-bottom-color:var(--brand)}
+.subbar{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.subbar[hidden]{display:none}
+.tag{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#fff;background:var(--c);border-radius:4px;padding:1px 6px;margin-right:6px}
+main{padding:24px 0 48px}
+.status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--mute);font-size:12.5px;margin-bottom:18px}
+section{margin-bottom:36px}
+.sec-h{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--c)}
+.sec-h h2{margin:0;font-size:18px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.count{margin-left:auto;font-size:12px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--c)}
+.thumb{aspect-ratio:16/9;width:100%;display:block;object-fit:cover;background:linear-gradient(135deg,var(--c),var(--bg))}
+.thumb.ph{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:8px}
+.body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--mute)}
+.src{font-weight:700;color:var(--c);text-transform:uppercase;letter-spacing:.04em}
+.card h3{margin:0;font-size:16px;line-height:1.3;font-weight:650}
+.card p{margin:0;color:var(--mute);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.new{background:#dc2626;color:#fff;border-radius:4px;padding:0 5px;font-size:10px;font-weight:700;margin-right:6px}
+.empty{padding:28px;text-align:center;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:12px}
+.disc{margin:6px 0;max-width:900px;line-height:1.55}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;padding:20px 0 40px}
+@media(max-width:600px){input{min-width:0;flex:1}.logo{font-size:22px}}
 </style>
 </head>
 <body>
@@ -151,7 +58,7 @@ body{padding-bottom:0}
         <div class="logo">Daily<span>Brief</span></div>
         <div class="date" id="today"></div>
       </div>
-      <div class="controls" id="controls" hidden>
+      <div class="controls">
         <select id="range" aria-label="Time range">
           <option value="1">Last 24 hours</option>
           <option value="2">Last 48 hours</option>
@@ -160,10 +67,7 @@ body{padding-bottom:0}
         <input id="q" type="search" placeholder="Search headlines…" aria-label="Search">
       </div>
     </div>
-    <nav id="topnav" aria-label="Sections">
-      <button data-go="today" class="on">Today</button><button data-go="all">Latest</button><button data-go="ai">AI</button><button data-go="aitech">AI Tech</button><button data-go="intl">World</button><button data-go="national">National</button><button data-go="sports">Sports</button><button data-go="saved">Saved</button><button data-go="settings">Settings</button>
-    </nav>
-    <nav id="tabs" hidden>
+    <nav id="tabs">
       <button data-t="all" class="on">Recent</button>
       <button data-t="ai">AI Overall</button>
       <button data-t="aitech">AI Tech</button>
@@ -183,20 +87,13 @@ body{padding-bottom:0}
   <div id="out"></div>
 </main>
 
-<footer id="foot">
+<footer>
   <div class="wrap">
     <div>By Uddgam Singh</div>
-    <div class="disc"><strong>Disclaimer:</strong> DailyBrief is a news aggregator. It only displays headlines, short summaries and links collected from publicly available RSS feeds and APIs. All news content, images and trademarks belong to, and are the sole responsibility of, the original publishers and source websites. The summaries in "The briefing" are generated by AI from those headlines and blurbs. We do not verify this content and do not guarantee its accuracy or completeness. Please visit the original source for the full story.</div>
+    <div class="disc"><strong>Disclaimer:</strong> This website is a news aggregator. It only displays headlines, short summaries and links collected from publicly available RSS feeds and APIs. All news content, images and trademarks belong to, and are the sole responsibility of, the original publishers and source websites. We do not create, edit or verify this content, and we do not guarantee its accuracy or completeness. Please visit the original source for the full story.</div>
     <div>&copy; <span id="yr">2026</span> Uddgam Singh. All rights reserved. News headlines and images remain the property of their respective publishers.</div>
   </div>
 </footer>
-
-<nav class="tabbar" id="tabbar">
-  <button data-v="today" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4"/></svg>Today</button>
-  <button data-v="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM15.5 8.500l-2 5-5 2 2-5z"/></svg>Explore</button>
-  <button data-v="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Saved</button>
-  <button data-v="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M16 5v4M4 17h4M12 17h8M10 15v4"/></svg>Settings</button>
-</nav>
 
 <script>
 (function(){
@@ -217,23 +114,7 @@ const store = {
   set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 };
 const DEFAULT_CC = "IN";
-const isApp = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
-document.getElementById("foot").hidden = isApp;
-let DATA = null, tab = "all", view = "today";
-const NEWS_URL = "https://uddgamsingh.github.io/dailynews/data/news.json";
-const plugin = n => window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins[n];
-const load = (k,d) => { try{ return JSON.parse(store.get(k)) || d }catch(e){ return d } };
-const keep = (k,v) => store.set(k, JSON.stringify(v));
-let saved = load("dailybrief:saved", []);
-let topics = load("dailybrief:topics", ["ai","intl","national"]);
-let reminder = load("dailybrief:reminder", {on:false,time:"08:00"});
-const NAMES = {ai:"AI",aitech:"AI Tech",intl:"World",national:"National",sports:"Sports"};
-const byLink = new Map();
-const AI_URL = "https://uddgamsingh.github.io/dailynews/data/ai.json";
-let AI = load("dailybrief:ai", null), aiTopic = "", speaking = false;
-const TRENDS_URL = "https://uddgamsingh.github.io/dailynews/data/trends.json";
-let TRENDS = load("dailybrief:trends", null), trendTopic = "";
-let votes = load("dailybrief:votes", {});   // link -> {v: 1 or -1, source}
+let DATA = null, tab = "all";
 
 function ago(d){
   const m = Math.max(0,Math.round((Date.now()-d)/60000));
@@ -241,167 +122,21 @@ function ago(d){
   const h = Math.round(m/60); if(h<24) return h+"h ago";
   return d.toLocaleDateString(undefined,{month:"short",day:"numeric"});
 }
-const PATHS = {up:"M7 11v9H4v-9zM7 11l4-8c1.500 0 2.500 1 2.500 2.500V9H19c1.300 0 2.200 1.200 1.900 2.400l-1.700 7c-.2.900-1 1.600-1.900 1.600H7",
-  down:"M17 13V4h3v9zM17 13l-4 8c-1.500 0-2.500-1-2.500-2.500V15H5c-1.300 0-2.200-1.200-1.900-2.400l1.700-7C5 4.700 5.800 4 6.700 4H17",
-  save:"M6 3h12v18l-6-4-6 4z", share:"M12 15V3M8 7l4-4 4 4M5 12v8h14v-8"};
-const icon = n => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${PATHS[n]}"/></svg>`;
-function card(a,color,tag,variant){
+function card(a,color,tag){
   const d = new Date(a.published);
   const fresh = Date.now()-d < 6*3600*1000;
+  const ph = `<div class="thumb ph">${esc(a.source)}</div>`;
   const img = /^https?:/i.test(a.image||"")
-    ? `<img class="thumb" loading="lazy" referrerpolicy="no-referrer" src="${esc(a.image)}" alt="" onerror="this.remove()">` : "";
-  byLink.set(a.link, a);
-  const isSaved = saved.some(x=>x.link===a.link), vote = (votes[a.link]||{}).v, l = esc(a.link);
-  return `<article class="item ${variant||""}" style="--c:${color}"><a class="card" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener noreferrer">
+    ? `<img class="thumb" loading="lazy" referrerpolicy="no-referrer" src="${esc(a.image)}" alt="" onerror="this.outerHTML=this.dataset.ph" data-ph="${esc(ph)}">`
+    : ph;
+  return `<a class="card" style="--c:${color}" href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener noreferrer">${img}
     <div class="body">
-      <div class="meta"><span class="src">${esc(a.source)}</span>·<time datetime="${esc(a.published)}">${ago(d)}</time>${tag?`·<span>${esc(tag)}</span>`:""}${fresh?'<span class="new">New</span>':""}</div>
+      <div class="meta"><span class="src">${esc(a.source)}</span><span>${tag?`<span class="tag">${esc(tag)}</span>`:""}${fresh?'<span class="new">NEW</span>':""}<time datetime="${esc(a.published)}" title="Published ${esc(d.toLocaleString())}">${ago(d)}</time></span></div>
       <h3>${esc(a.title)}</h3>${a.summary?`<p>${esc(a.summary)}</p>`:""}
-    </div>${img}</a>
-    <div class="acts">
-      <button class="icon${vote===1?" on":""}" data-vote="1" data-link="${l}" aria-label="Like" title="Like">${icon("up")}</button>
-      <button class="icon${vote===-1?" on":""}" data-vote="-1" data-link="${l}" aria-label="Dislike" title="Dislike">${icon("down")}</button>
-      <button class="icon${isSaved?" on":""}" data-save="${l}" aria-label="${isSaved?"Remove from saved":"Save"}" title="Save">${icon("save")}</button>
-      <button class="icon" data-share="${l}" aria-label="Share" title="Share">${icon("share")}</button>
-    </div></article>`;
-}
-function section(title, count, list, empty){
-  return `<section style="--c:var(--brand)"><div class="sec-h"><span class="dot"></span><h2>${title}</h2><span class="count">${count}</span></div>`
-    + (list.length ? `<div class="grid">${list.join("")}</div>` : `<div class="empty">${empty}</div>`) + `</section>`;
-}
-const aiKey = k => k==="national" ? "national:"+$("#country").value : k;
-const chips = (list, current, attr) => `<div class="chips">${list.map(k=>`<button class="chip${k===current?" on":""}" ${attr}="${k}">${NAMES[k]}</button>`).join("")}</div>`;
-function aiPanel(){
-  const avail = topics.filter(k=>AI && AI.sections[aiKey(k)]);
-  if(!avail.length) return "";
-  if(!avail.includes(aiTopic)) aiTopic = avail[0];
-  const s = AI.sections[aiKey(aiTopic)];
-  return `<div class="panel"><div class="panel-h"><h2>The briefing</h2><button class="btn" id="listen">${speaking?"■ Stop":"▶ Listen"}</button></div>
-    ${chips(avail,aiTopic,"data-ai")}
-    <ol class="points">${s.points.map(p=>`<li class="point"><div>${p.headline?`<h3>${esc(p.headline)}</h3>`:""}<p>${esc(p.text)}</p>
-      ${p.simple?`<details><summary>Explain simply</summary><div>${esc(p.simple)}</div></details>`:""}
-      <div class="small">${[...new Map(p.sources.map(x=>[x.name,x])).values()].map(x=>`<a data-ext target="_blank" rel="noopener" href="${esc(safeUrl(x.link))}">${esc(x.name)}</a>`).join(" · ")}</div></div></li>`).join("")}</ol>
-    <div class="small">AI-generated and may contain mistakes. Check the source. Updated ${ago(new Date(s.generated_at))}. <a data-ext target="_blank" rel="noopener" href="https://github.com/uddgamsingh/dailynews/issues">Report a mistake</a></div></div>`;
-}
-function stopSpeech(){ speaking = false; if(window.speechSynthesis) speechSynthesis.cancel(); const b=$("#listen"); if(b) b.textContent="▶ Listen"; }
-function listen(){
-  if(speaking) return stopSpeech();
-  if(!window.speechSynthesis){ alert("Listening is not supported on this device."); return; }
-  speechSynthesis.cancel();
-  const points = AI.sections[aiKey(aiTopic)].points;
-  speaking = true; $("#listen").textContent="■ Stop";
-  points.forEach((p,i)=>{
-    const u = new SpeechSynthesisUtterance(p.text); u.lang="en-IN";
-    if(i===points.length-1) u.onend = stopSpeech;
-    speechSynthesis.speak(u);
-  });
-}
-function refreshAI(){
-  return fetch(AI_URL+"?ts="+Math.floor(Date.now()/600000),{cache:"no-cache"})
-    .then(r=>{ if(!r.ok) throw new Error(); return r.json(); })
-    .then(j=>{ AI=j; keep("dailybrief:ai",j); if(view==="today" && !speaking) render(); })
-    .catch(()=>{});
-}
-// liked sources move up (3 hours per point, at most 3 points either way)
-function taste(source){
-  const n = Object.values(votes).filter(x=>x.source===source).reduce((t,x)=>t+x.v,0);
-  return Math.max(-3,Math.min(3,n)) * 3*3600*1000;
-}
-function trendPanel(){
-  const avail = topics.map(k=>k==="aitech"?"ai":k).filter((k,i,l)=>l.indexOf(k)===i && TRENDS && (TRENDS.sections[aiKey(k)]||[]).length);
-  if(!avail.length) return "";
-  if(!avail.includes(trendTopic)) trendTopic = avail[0];
-  return `<div class="panel"><div class="panel-h"><h2>Trending this week</h2></div>
-    ${chips(avail,trendTopic,"data-trend")}
-    ${TRENDS.sections[aiKey(trendTopic)].slice(0,6).map(t=>`<details class="trend"><summary>${esc(t.name)}<span class="level">${t.sources} sources</span></summary>
-      ${t.stories.map(x=>`<a data-ext target="_blank" rel="noopener" href="${esc(safeUrl(x.link))}">${esc(x.title)} <span class="count">${esc(x.source)}</span></a>`).join("")}</details>`).join("")}
-    <div class="small">Names counted in headlines. More sources means wider coverage, not greater impact.</div></div>`;
-}
-function refreshTrends(){
-  return fetch(TRENDS_URL+"?ts="+Math.floor(Date.now()/600000),{cache:"no-cache"})
-    .then(r=>{ if(!r.ok) throw new Error(); return r.json(); })
-    .then(j=>{ TRENDS=j; keep("dailybrief:trends",j); if(view==="today" && !speaking) render(); })
-    .catch(()=>{});
-}
-function renderToday(){
-  const cc = $("#country").value, seen = new Set(), now = Date.now();
-  const queues = topics.map(k=>({k, list:[...(k==="national" ? DATA.national[cc]||[] : DATA[k]||[])]
-    .filter(a=>new Date(a.published) <= now+600000 && (votes[a.link]||{}).v!==-1)
-    .sort((x,y)=>(new Date(y.published).getTime()+taste(y.source))-(new Date(x.published).getTime()+taste(x.source)))}));
-  const picks = [];
-  // take one story from each chosen topic in turn, up to 10
-  while(picks.length<10 && queues.some(q=>q.list.length)){
-    for(const q of queues){
-      const a = q.list.shift();
-      if(a && !seen.has(a.link) && picks.length<10){ seen.add(a.link); picks.push({a,k:q.k}); }
-    }
-  }
-  // the lead is the first story that has a photo
-  const li = Math.max(0, picks.findIndex(x=>/^https?:/i.test(x.a.image||"")));
-  const lead = picks.splice(li,1)[0];
-  const make = variant => x => card(x.a, SECTIONS[x.k].color, NAMES[x.k], variant);
-  const rail = aiPanel();
-  const more = picks.slice(4);
-  $("#out").innerHTML = `<div class="front${rail?"":" rail-empty"}">
-      <div class="f-lead">${lead ? make("lead")(lead) : '<div class="empty">Choose at least one topic in Settings.</div>'}</div>
-      <div class="f-mid">${picks.slice(0,4).map(make("line")).join("")}</div>
-      ${rail?`<aside class="f-rail">${rail}</aside>`:""}
-    </div>
-    ${more.length?`<div class="more">${section("More for you", "", more.map(make("tile")), "")}</div>`:""}
-    <div class="trends">${trendPanel()}</div>`;
-}
-function renderSaved(){
-  $("#out").innerHTML = section("Saved", saved.length+" saved", saved.map(a=>card(a,"var(--brand)")), "Tap ☆ Save on a story to read it later.");
-}
-function renderSettings(){
-  const opts = Object.entries(DATA ? DATA.countries : {}).map(([k,v])=>`<option value="${k}"${k===$("#country").value?" selected":""}>${esc(v)}</option>`).join("");
-  $("#out").innerHTML = `<div class="panel"><h2>My Briefing topics</h2>${Object.keys(NAMES).map(k=>`<label class="row"><input type="checkbox" style="min-width:0;flex:none" data-topic="${k}"${topics.includes(k)?" checked":""}> ${NAMES[k]}</label>`).join("")}
-    <label class="row">Country <select id="setCountry">${opts}</select></label></div>
-    <div class="panel"${isApp?"":" hidden"}><h2>Daily reminder</h2><div class="row"><input type="time" id="remTime" value="${esc(reminder.time)}"><button class="btn${reminder.on?" on":""}" id="remBtn">${reminder.on?"Turn off":"Turn on"}</button></div><div id="remMsg">${reminder.on?"Reminder is on.":"Reminder is off."}</div></div>
-    <div class="panel"><h2>Likes and dislikes</h2><div class="row"><button class="btn" id="resetVotes">Reset (${Object.keys(votes).length})</button></div></div>
-    <div class="panel"><h2>About</h2><div class="row"><a href="privacy.html">Privacy policy</a></div><div class="row"><a data-ext href="https://github.com/uddgamsingh/dailynews/issues">Support and feedback</a></div></div>`;
-}
-async function setReminder(on, time){
-  const n = plugin("LocalNotifications"), msg = t => { const el=$("#remMsg"); if(el) el.textContent=t; };
-  if(!n){ msg("Reminders work only in the iPhone app."); return; }
-  try{
-    await n.cancel({notifications:[{id:1}]});
-    if(on){
-      const p = await n.requestPermissions();
-      if(p.display!=="granted"){ reminder={on:false,time}; keep("dailybrief:reminder",reminder); renderSettings(); msg("Allow notifications in iPhone Settings first."); return; }
-      const [hour,minute] = time.split(":").map(Number);
-      await n.schedule({notifications:[{id:1,title:"Your DailyBrief",body:"Open the app to read today's briefing.",schedule:{on:{hour,minute}}}]});
-    }
-    reminder={on,time}; keep("dailybrief:reminder",reminder); renderSettings();
-  }catch(e){ msg("Could not set the reminder."); }
-}
-async function share(a){
-  const data = {title:a.title, url:safeUrl(a.link)};
-  try{
-    if(plugin("Share")) await plugin("Share").share(data);
-    else if(navigator.share) await navigator.share(data);
-    else { await navigator.clipboard.writeText(data.url); alert("Link copied"); }
-  }catch(e){}
-}
-function markNav(){
-  const key = view==="explore" ? tab : view;
-  document.querySelectorAll("#topnav button").forEach(b=>b.classList.toggle("on",b.dataset.go===key));
-}
-function show(v){
-  stopSpeech();
-  view = v;
-  [...$("#tabbar").children].forEach(b=>b.classList.toggle("on",b.dataset.v===v));
-  markNav();
-  const ex = v==="explore";
-  $("#tabs").hidden = $("#controls").hidden = !ex;
-  $("#countryBar").hidden = !(ex && tab==="national");
-  $("#foot").hidden = isApp && v!=="settings";
-  render(); window.scrollTo(0,0);
+    </div></a>`;
 }
 function render(){
-  if(view==="saved") return renderSaved();
-  if(view==="settings") return renderSettings();
-  if(!DATA) { $("#out").innerHTML = ""; return; }
-  if(view==="today") return renderToday();
+  if(!DATA) return;
   const cutoff = Date.now() - (+$("#range").value)*86400000;
   const q = $("#q").value.trim().toLowerCase();
   const cc = $("#country").value;
@@ -444,79 +179,25 @@ function render(){
 $("#today").textContent = new Date().toLocaleDateString(undefined,{weekday:"long",year:"numeric",month:"long",day:"numeric"});
 $("#tabs").addEventListener("click",e=>{
   const b = e.target.closest("button"); if(!b) return;
-  tab = b.dataset.t; $("#countryBar").hidden = tab!=="national"; [...$("#tabs").children].forEach(x=>x.classList.toggle("on",x===b)); markNav(); render();
-});
-$("#topnav").addEventListener("click",e=>{
-  const b = e.target.closest("button"); if(!b) return;
-  const go = b.dataset.go;
-  if(["today","saved","settings"].includes(go)){ show(go); if(go==="today") refresh(); return; }
-  show("explore"); $(`#tabs [data-t="${go}"]`).click();
+  tab = b.dataset.t; $("#countryBar").hidden = tab!=="national"; [...$("#tabs").children].forEach(x=>x.classList.toggle("on",x===b)); render();
 });
 $("#range").addEventListener("change",render);
 $("#q").addEventListener("input",render);
 $("#country").addEventListener("change",()=>{ store.set("dailybrief:country",$("#country").value); render(); });
 
-function use(j, offline){
-  DATA = j;
-  $("#country").innerHTML = Object.entries(j.countries).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("");
-  const pref = store.get("dailybrief:country") || DEFAULT_CC;
-  $("#country").value = j.countries[pref] ? pref : Object.keys(j.countries)[0];
-  $("#stamp").textContent = (offline?"Offline copy from ":"Last updated ") + new Date(j.generated_at).toLocaleString([],{dateStyle:"medium",timeStyle:"short"});
-  $("#srcline").textContent = "";
-  render();
-}
-function refresh(){
-  refreshTrends();
-  refreshAI();
-  return fetch(NEWS_URL+"?ts="+Math.floor(Date.now()/600000),{cache:"no-cache"})
-    .then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
-    .then(j=>{ if(!j.generated_at) throw new Error("no data"); keep("dailybrief:cache",j); use(j,false); })
-    .catch(()=>{
-      const c = load("dailybrief:cache",null);
-      if(c) use(c,true); else { $("#stamp").textContent = "No connection. Tap Today to try again."; render(); }
-    });
-}
-$("#tabbar").addEventListener("click",e=>{
-  const b = e.target.closest("button"); if(!b) return;
-  show(b.dataset.v); if(b.dataset.v==="today") refresh();
-});
-document.addEventListener("click",e=>{
-  const sv = e.target.closest("[data-save]"), sh = e.target.closest("[data-share]");
-  const vb = e.target.closest("[data-vote]");
-  if(vb){
-    const link = vb.dataset.link, v = +vb.dataset.vote;
-    if((votes[link]||{}).v===v) delete votes[link]; else votes[link] = {v, source:byLink.get(link).source};
-    keep("dailybrief:votes",votes);
-    const y = window.scrollY; render(); window.scrollTo(0,y); return;
-  }
-  if(e.target.id==="resetVotes"){ votes={}; keep("dailybrief:votes",votes); render(); return; }
-  if(sv){
-    const link = sv.dataset.save, i = saved.findIndex(x=>x.link===link);
-    if(i>=0) saved.splice(i,1); else saved.unshift(byLink.get(link));
-    keep("dailybrief:saved",saved);
-    const y = window.scrollY; render(); window.scrollTo(0,y); return;
-  }
-  if(sh){ share(byLink.get(sh.dataset.share)); return; }
-  if(e.target.id==="listen"){ listen(); return; }
-  const chip = e.target.closest("[data-ai],[data-trend]");
-  if(chip){
-    if(chip.dataset.ai){ stopSpeech(); aiTopic = chip.dataset.ai; } else trendTopic = chip.dataset.trend;
-    const y = window.scrollY; render(); window.scrollTo(0,y); return;
-  }
-  if(e.target.id==="remBtn"){ setReminder(!reminder.on, $("#remTime").value || "08:00"); return; }
-  const a = e.target.closest("a.card, a[data-ext]");
-  if(a && plugin("Browser") && /^https?:/.test(a.href)){ e.preventDefault(); plugin("Browser").open({url:a.href}); }
-});
-document.addEventListener("change",e=>{
-  if(e.target.dataset.topic){
-    topics = [...document.querySelectorAll("[data-topic]:checked")].map(x=>x.dataset.topic);
-    keep("dailybrief:topics",topics);
-  }
-  if(e.target.id==="setCountry"){ $("#country").value = e.target.value; store.set("dailybrief:country",e.target.value); }
-  if(e.target.id==="remTime" && reminder.on) setReminder(true, e.target.value || "08:00");
-});
-document.addEventListener("visibilitychange",()=>{ if(!document.hidden && view==="today") refresh(); });
-refresh();
+fetch("data/news.json?ts="+Math.floor(Date.now()/600000),{cache:"no-cache"})
+  .then(r=>{ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+  .then(j=>{
+    DATA = j;
+    if(!j.generated_at){ $("#stamp").textContent="No data yet. Run the “Update news” workflow once from the Actions tab."; return; }
+    $("#country").innerHTML = Object.entries(j.countries).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("");
+    const pref = store.get("dailybrief:country") || DEFAULT_CC;
+    $("#country").value = j.countries[pref] ? pref : Object.keys(j.countries)[0];
+    $("#stamp").textContent = "Last updated " + new Date(j.generated_at).toLocaleString([],{dateStyle:"medium",timeStyle:"short"});
+    $("#srcline").textContent = j.failed_sources.length ? "Unavailable in last run: "+j.failed_sources.join(", ") : "All sources online";
+    render();
+  })
+  .catch(e=>{ $("#stamp").textContent = "Could not load news data ("+e.message+")."; });
 })();
 </script>
 </body>
