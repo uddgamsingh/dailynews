@@ -1,0 +1,885 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "sections": {
+  "ai": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://drawsolve.com/blog/building-with-ai",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue",
+    "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
+    "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+   ],
+   "points": [
+    {
+     "text": "Senators questioned Nvidia CEO Jensen Huang over chip smuggling, political ties, and a past affair.",
+     "simple": "U.S. senators asked Nvidia’s boss about illegal chip shipping, his connections to politics, and a former relationship. They want to know if he lied.",
+     "sources": [
+      {
+       "name": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      },
+      {
+       "name": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      }
+     ]
+    },
+    {
+     "text": "DoorDash said customer data was accessed during an AI‑assisted cybersecurity breach.",
+     "simple": "DoorDash revealed that hackers used AI tools to break into its system and see customer information.",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "link": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175"
+      }
+     ]
+    },
+    {
+     "text": "Amazon tightened safety rules for AI toys after incidents involving knives and sexual content.",
+     "simple": "Amazon now requires AI‑powered toys to be checked and approved before sale to avoid dangerous or inappropriate content.",
+     "sources": [
+      {
+       "name": "Ars Technica AI",
+       "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+      }
+     ]
+    },
+    {
+     "text": "A video that mixes real footage with fake camera angles is already possible and raises ethical questions.",
+     "simple": "AI can create videos that look real but change camera views, making it hard to tell what is true.",
+     "sources": [
+      {
+       "name": "The Verge AI",
+       "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+      }
+     ]
+    },
+    {
+     "text": "Silicon Valley’s leadership is under scrutiny as tech giants face political and legal challenges.",
+     "simple": "Tech leaders in Silicon Valley are being questioned by lawmakers about business practices and political ties.",
+     "sources": [
+      {
+       "name": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      },
+      {
+       "name": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+      }
+     ]
+    }
+   ]
+  },
+  "aitech": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+    "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+    "https://tornikeo.com/avoiding-embarrassment/",
+    "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+    "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://www.youtube.com/watch?v=-1AajkwngqM",
+    "https://drawsolve.com/blog/building-with-ai",
+    "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+    "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+    "https://huggingface.co/blog/qwen4"
+   ],
+   "points": [
+    {
+     "text": "Alibaba released Qwen4‑35B‑A3B, a 3B‑parameter open‑weight MoE model that can handle 1M‑token context and outperforms its predecessor on eight benchmarks.",
+     "simple": "Alibaba’s new AI model can read and write very long text, images, and video, and it works better than the older version on several tests.",
+     "sources": [
+      {
+       "name": "MarkTechPost",
+       "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+      }
+     ]
+    },
+    {
+     "text": "Google launched MedGemma 2, an open‑weight medical AI that scores 86.3 on MedAgentBench and can run offline on phones and laptops.",
+     "simple": "Google’s new medical AI can help doctors and patients on their own devices, and it performs well on a medical test set.",
+     "sources": [
+      {
+       "name": "MarkTechPost",
+       "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/"
+      }
+     ]
+    },
+    {
+     "text": "MiniMax introduced M4, a 2.74T‑parameter open‑weight MoE model with 66B active parameters, 1M‑token context, and SSD‑based KV cache, leading peers on 27 of 30 benchmarks.",
+     "simple": "MiniMax’s huge AI model can remember a million words, uses SSDs to store data, and beats most other free models on many tests.",
+     "sources": [
+      {
+       "name": "MarkTechPost",
+       "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+      }
+     ]
+    },
+    {
+     "text": "Senators questioned Nvidia CEO Jensen Huang about chip smuggling to China, ties to Trump, and a past affair, challenging his credibility.",
+     "simple": "Nvidia’s boss was asked by lawmakers if he helped send chips to China, if he worked with former President Trump, and about a personal relationship.",
+     "sources": [
+      {
+       "name": "TechCrunch AI",
+       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      }
+     ]
+    }
+   ]
+  },
+  "intl": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+    "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+    "https://www.theguardian.com/uk-news/2026/dec/04/digested-week-elizabeth-holmes-nathan-fielder-jilly-cooper-jackie-collins",
+    "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+    "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss",
+    "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time",
+    "https://www.aljazeera.com/opinions/2026/12/4/italys-right-has-made-islam-itself-the-enemy?traffic_source=rss",
+    "https://www.aljazeera.com/sports/2026/12/4/chelsea-vs-liverpool-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+    "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells?traffic_source=rss",
+    "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
+    "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee",
+    "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss"
+   ],
+   "points": [
+    {
+     "text": "BBC boss warns UK media faces real jeopardy if licence fee debate continues.",
+     "simple": "The BBC chief says the UK’s TV licence money is in danger, and the BBC could fail if the debate over how it is funded goes on.",
+     "sources": [
+      {
+       "name": "BBC World",
+       "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "The Guardian World",
+       "link": "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee"
+      }
+     ]
+    },
+    {
+     "text": "Five people died in a fire at a Russian nuclear research centre.",
+     "simple": "A blaze at a Russian nuclear lab killed five people, but officials say it does not threaten the environment or public safety.",
+     "sources": [
+      {
+       "name": "The Guardian World",
+       "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+      }
+     ]
+    },
+    {
+     "text": "Senators subpoena Nvidia’s board after CEO’s Senate testimony.",
+     "simple": "US senators asked Nvidia’s board to testify because the company’s chief did not answer questions about chip smuggling and other issues.",
+     "sources": [
+      {
+       "name": "The Guardian World",
+       "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+      },
+      {
+       "name": "NPR World",
+       "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+      }
+     ]
+    },
+    {
+     "text": "Indian Home Minister used an Islamophobic slur in parliament.",
+     "simple": "The Indian Home Minister said a derogatory word about Muslims during a speech, causing public outrage.",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss"
+      }
+     ]
+    },
+    {
+     "text": "London’s FTSE 100 index broke the 11,000‑point barrier for the first time.",
+     "simple": "The UK stock market index, made up of big companies, reached a record high of 11,000 points, the first time it has done so.",
+     "sources": [
+      {
+       "name": "The Guardian World",
+       "link": "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time"
+      }
+     ]
+    }
+   ]
+  },
+  "sports": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+    "https://www.skysports.com/rugby-league/news/12040/13619685/super-league-brian-carney-says-london-broncos-will-face-tough-test-in-2027-but-investment-can-keep-them-competitive",
+    "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
+    "https://www.thehindu.com/sport/races/sovereign-king-and-foxy-please/article71776937.ece",
+    "https://www.thehindu.com/sport/races/knotty-emperor-zayyan-zuniga-and-astraeus-catch-the-eye/article71776922.ece",
+    "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/golf/videos/c8g46ew79ve2o?at_medium=RSS&at_campaign=rss",
+    "https://www.cricinfo.com/ci/content/story/1565634.html?ex_cid=OTC-RSS",
+    "https://www.skysports.com/cricket/news/12040/13619889/afghanistan-t20-league-ecb-could-block-english-cricketers-from-playing-including-moeen-ali",
+    "https://timesofindia.indiatimes.com/sports/cricket/south-africa-vs-bangladesh-sa-vs-ban-live-score-updates-2nd-odi-commentary/liveblog/136451383.cms",
+    "https://www.bbc.co.uk/sport/american-football/videos/cw5y12z87mm8o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/football/articles/cw8dv0gzjjvvo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+    "https://www.cricinfo.com/ci/content/story/1565627.html?ex_cid=OTC-RSS",
+    "https://www.skysports.com/f1/news/12040/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
+   ],
+   "points": [
+    {
+     "text": "London Broncos must recruit wisely to stay competitive in the 2027 Super League.",
+     "simple": "The Broncos need to sign good players to keep up with other teams in the 2027 season.",
+     "sources": [
+      {
+       "name": "Sky Sports",
+       "link": "https://www.skysports.com/rugby-league/news/12040/13619685/super-league-brian-carney-says-london-broncos-will-face-tough-test-in-2027-but-investment-can-keep-them-competitive"
+      }
+     ]
+    },
+    {
+     "text": "Two WSL players apologise for racist language used in old social media posts.",
+     "simple": "Two women from the Women’s Super League said sorry for using racist words in old online comments.",
+     "sources": [
+      {
+       "name": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "text": "Kansas City Chiefs beat the Los Angeles Rams, ending the Rams’ five‑game winning streak.",
+     "simple": "The Chiefs won 17‑10, stopping the Rams from winning five games in a row.",
+     "sources": [
+      {
+       "name": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/american-football/videos/cw5y12z87mm8o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "text": "Max Verstappen set the fastest time in first practice at the Abu Dhabi Grand Prix.",
+     "simple": "The Dutch driver was the quickest in the first practice session for the final race of the Formula 1 season.",
+     "sources": [
+      {
+       "name": "BBC Sport",
+       "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Sky Sports",
+       "link": "https://www.skysports.com/f1/news/12040/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
+      }
+     ]
+    }
+   ]
+  },
+  "national:IN": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.thehindu.com/news/national/used-abstention-to-express-dissent-on-delimitation-bill-says-owaisi-lashes-out-at-rahul-gandhi/article71776881.ece",
+    "https://timesofindia.indiatimes.com/india/pilot-brings-captain-home-congress-gets-its-old-warhorse-back-why-amarinder-singh-matters-in-punjabs-2027-battle/articleshow/136451664.cms",
+    "https://www.ndtv.com/education/jee-main-crash-course-neet-ugc-net-mock-tests-education-ministry-launches-exam-prep-karo-portal-12417533#publisher=newsstand",
+    "https://timesofindia.indiatimes.com/india/monsoon-session-prorogued-after-delimitation-bills-passage-over-100-days-after-scheduled-end/articleshow/136450638.cms",
+    "https://www.ndtv.com/india-news/president-droupadi-murmu-prorogues-lok-sabha-rajya-sabha-after-delimitation-bill-passage-12417214#publisher=newsstand",
+    "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+    "https://www.thehindu.com/news/cities/Hyderabad/lvpei-receives-national-award-for-empowering-persons-with-disabilities/article71776845.ece",
+    "https://www.thehindu.com/news/cities/Hyderabad/bangladeshi-women-brought-to-hyderabad-on-job-promises-forced-into-prostitution-jungle-routes-used-to-evade-bsf/article71776447.ece",
+    "https://www.thehindu.com/news/cities/Coimbatore/farmers-seek-reassessment-of-bhavanisagar-dam-ayacut/article71776470.ece",
+    "https://www.hindustantimes.com/india-news/i-am-your-part-time-brother-stalin-told-rahul-gandhi-says-dmk-leader-101796382771996.html",
+    "https://www.ndtv.com/india-news/video-delivery-agents-assault-bengaluru-housing-complex-guards-over-parking-12417424#publisher=newsstand",
+    "https://www.thehindu.com/news/national/ldf-mps-seek-expunction-of-amit-shahs-controversial-remark-from-rajya-sabha-records-demand-apology/article71776808.ece",
+    "https://www.thehindu.com/news/national/kerala/minor-reportedly-at-the-wheel-as-car-crashes-into-tree-in-keralams-adoor-four-injured/article71775981.ece",
+    "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-students-protest-keralam-govt-ready-for-talks-to-resolve-issue-says-higher-education-minister/article71776286.ece",
+    "https://www.hindustantimes.com/india-news/amarinder-singh-joins-congress-a-40-year-political-journey-from-cm-s-chair-to-political-shifts-101796383379219.html"
+   ],
+   "points": [
+    {
+     "text": "Owaisi used abstention to oppose the Delimitation Bill and criticized Rahul Gandhi.",
+     "simple": "Owaisi said he did not skip the vote and called out Rahul Gandhi for not showing pictures of MPs who may have voted against their party.",
+     "sources": [
+      {
+       "name": "The Hindu",
+       "link": "https://www.thehindu.com/news/national/used-abstention-to-express-dissent-on-delimitation-bill-says-owaisi-lashes-out-at-rahul-gandhi/article71776881.ece"
+      }
+     ]
+    },
+    {
+     "text": "The Education Ministry launched a free portal for exam preparation for JEE Main, NEET, and UGC‑NET.",
+     "simple": "A new website lets students volunteer to help others with doubts for big exams like JEE Main, NEET, and UGC‑NET.",
+     "sources": [
+      {
+       "name": "NDTV India",
+       "link": "https://www.ndtv.com/education/jee-main-crash-course-neet-ugc-net-mock-tests-education-ministry-launches-exam-prep-karo-portal-12417533#publisher=newsstand"
+      }
+     ]
+    },
+    {
+     "text": "The Monsoon Session of Parliament was postponed after the Delimitation Bill passed.",
+     "simple": "Parliament’s summer meeting was delayed because the Delimitation Bill was approved.",
+     "sources": [
+      {
+       "name": "Times of India",
+       "link": "https://timesofindia.indiatimes.com/india/monsoon-session-prorogued-after-delimitation-bills-passage-over-100-days-after-scheduled-end/articleshow/136450638.cms"
+      },
+      {
+       "name": "NDTV India",
+       "link": "https://www.ndtv.com/india-news/president-droupadi-murmu-prorogues-lok-sabha-rajya-sabha-after-delimitation-bill-passage-12417214#publisher=newsstand"
+      }
+     ]
+    },
+    {
+     "text": "Captain Amarinder Singh left the BJP and rejoined Congress, saying he will not contest the 2027 Punjab elections.",
+     "simple": "Former Punjab chief minister Amarinder Singh quit the BJP, joined Congress again, and will not run in the next state election.",
+     "sources": [
+      {
+       "name": "The Hindu",
+       "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece"
+      },
+      {
+       "name": "Hindustan Times",
+       "link": "https://www.hindustantimes.com/india-news/amarinder-singh-joins-congress-a-40-year-political-journey-from-cm-s-chair-to-political-shifts-101796383379219.html"
+      }
+     ]
+    },
+    {
+     "text": "Bangladeshi women were trafficked to Hyderabad under job promises and forced into prostitution.",
+     "simple": "A smuggling ring brought women from Bangladesh to Hyderabad, promising jobs but then making them work in prostitution.",
+     "sources": [
+      {
+       "name": "The Hindu",
+       "link": "https://www.thehindu.com/news/cities/Hyderabad/bangladeshi-women-brought-to-hyderabad-on-job-promises-forced-into-prostitution-jungle-routes-used-to-evade-bsf/article71776447.ece"
+      }
+     ]
+    }
+   ]
+  },
+  "national:US": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+    "https://www.theguardian.com/commentisfree/2026/dec/04/fort-hood-shooter-firing-squad",
+    "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes",
+    "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
+    "https://www.theguardian.com/sport/2026/dec/04/nikola-jokic-nuggets-nba",
+    "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
+    "https://www.npr.org/2026/12/04/nx-s1-6047507/fema-denies-new-mexicos-request-for-recovery-help-after-historic-flash-floods",
+    "https://abcnews.com/US/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655459",
+    "https://abcnews.com/US/wireStory/federal-judge-blocks-trumps-proposed-arch-adding-barrier-138657549",
+    "https://abcnews.com/US/wireStory/armys-plans-fort-hood-shooter-nidal-hasans-firing-138648622",
+    "https://abcnews.com/US/wireStory/trump-promenade-agenda-dec-31-meeting-official-138649708",
+    "https://abcnews.com/US/wireStory/trump-administration-investigating-28-us-colleges-affinity-housing-138651283",
+    "https://abcnews.com/US/wireStory/us-soldiers-accounts-contradict-armys-finding-made-effort-138651613",
+    "https://abcnews.com/US/wireStory/moscow-demands-journalists-release-ice-custody-dhs-admitted-138652116",
+    "https://abcnews.com/US/wireStory/edmundo-gonzlez-widely-recognized-winner-venezuelas-presidential-election-138653759"
+   ],
+   "points": [
+    {
+     "text": "Nvidia CEO warns Senate that more investigation is needed into chip smuggling claims.",
+     "simple": "Nvidia’s chief says senators should keep looking into allegations that chips were smuggled, but he didn’t give clear answers.",
+     "sources": [
+      {
+       "name": "Guardian US",
+       "link": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+      }
+     ]
+    },
+    {
+     "text": "US consumers spend $17.5 million every minute despite economic worries.",
+     "simple": "People are buying a lot of stuff even though they feel the economy is bad. The reason is complicated and involves how money feels to people.",
+     "sources": [
+      {
+       "name": "Guardian US",
+       "link": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy"
+      }
+     ]
+    },
+    {
+     "text": "FEMA denies New Mexico flood recovery aid to remote communities.",
+     "simple": "The federal agency said it will not give money to help people in far‑away parts of New Mexico after big floods.",
+     "sources": [
+      {
+       "name": "NPR National",
+       "link": "https://www.npr.org/2026/12/04/nx-s1-6047507/fema-denies-new-mexicos-request-for-recovery-help-after-historic-flash-floods"
+      }
+     ]
+    },
+    {
+     "text": "The US is investigating 28 colleges for race‑based housing policies.",
+     "simple": "The government is looking into whether schools let students choose roommates by race or other identities.",
+     "sources": [
+      {
+       "name": "ABC News US",
+       "link": "https://abcnews.com/US/wireStory/trump-administration-investigating-28-us-colleges-affinity-housing-138651283"
+      }
+     ]
+    },
+    {
+     "text": "Venezuela’s declared winner returns from exile after two years.",
+     "simple": "The man who many say won Venezuela’s last election is back after living abroad for two years.",
+     "sources": [
+      {
+       "name": "ABC News US",
+       "link": "https://abcnews.com/US/wireStory/edmundo-gonzlez-widely-recognized-winner-venezuelas-presidential-election-138653759"
+      }
+     ]
+    }
+   ]
+  },
+  "national:GB": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cvze7jkgr5l2o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ckm2mydr64zmo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ck9d7v2p9w79o?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/business/2026/dec/04/hydroelectric-power-project-scottish-highlands-sse-ofgem",
+    "https://news.sky.com/story/man-charged-with-more-than-100-child-sexual-abuse-offences-13619799",
+    "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time",
+    "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee",
+    "https://www.bbc.co.uk/news/articles/cm8794ryweqvo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cq4gnw27k2yzo?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/society/2026/dec/04/nhs-dental-crisis-private-healthcare-clinics-upsell",
+    "https://news.sky.com/story/hsbc-scrambles-tech-staff-amid-fears-of-industry-cybersecurity-crisis-13619877",
+    "https://news.sky.com/story/womans-body-found-in-woodland-shallow-grave-months-after-arriving-in-uk-13619873",
+    "https://news.sky.com/story/poundland-staff-to-be-handed-retention-pot-amid-scrutiny-of-former-owner-13619871"
+   ],
+   "points": [
+    {
+     "text": "BBC boss warns UK media faces real jeopardy if licence fee funding debate continues.",
+     "simple": "BBC chief says the TV licence fee may not keep the BBC running, putting UK media at risk.",
+     "sources": [
+      {
+       "name": "BBC UK",
+       "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Guardian UK",
+       "link": "https://www.theguardian.com/media/2026/dec/04/bbc-jeopardy-without-secure-funding-director-general-licence-fee"
+      }
+     ]
+    },
+    {
+     "text": "Man charged with 110 online child abuse offences after four‑year investigation.",
+     "simple": "Police arrested a man for 110 child‑abuse crimes online, found after a long international probe.",
+     "sources": [
+      {
+       "name": "BBC UK",
+       "link": "https://www.bbc.co.uk/news/articles/cvze7jkgr5l2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Sky News UK",
+       "link": "https://news.sky.com/story/man-charged-with-more-than-100-child-sexual-abuse-offences-13619799"
+      }
+     ]
+    },
+    {
+     "text": "Common dolphin sightings off Scotland’s west coast hit record levels.",
+     "simple": "Scientists saw 80 times more dolphins near Scotland than in 2003, a new record.",
+     "sources": [
+      {
+       "name": "BBC UK",
+       "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "text": "UK government approves first pumped‑hydro power projects in 40 years.",
+     "simple": "Ministers and Ofgem green‑lit three new hydro power sites, the first of their kind in decades.",
+     "sources": [
+      {
+       "name": "BBC UK",
+       "link": "https://www.bbc.co.uk/news/articles/ck9d7v2p9w79o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "text": "FTSE 100 index breaks 11,000‑point barrier for first time.",
+     "simple": "The UK’s top share index surpassed 11,000 points, a new record for the market.",
+     "sources": [
+      {
+       "name": "Guardian UK",
+       "link": "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time"
+      }
+     ]
+    }
+   ]
+  },
+  "national:AU": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.abc.net.au/news/2026-12-04/man-charged-over-allegedly-jumping-at-chris-hemsworth/107464626",
+    "https://www.abc.net.au/news/2026-12-04/abby-choi-killers-found-guilty/107464492",
+    "https://www.theguardian.com/business/2026/dec/04/australian-inflation-rate-predicted-to-dip-below-oecd-average-in-2027-as-real-wages-increase-barely",
+    "https://www.abc.net.au/news/2026-12-04/scrymgour-demands-alpurrurulam-police-presence-after-alleged-dv/107455086",
+    "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
+    "https://www.abc.net.au/news/2026-12-04/bancroft-scores-100-in-tense-battle-wth-lyon/107464278",
+    "https://www.abc.net.au/news/2026-12-04/vietnam-motorcyclist-rescued-from-railway-tracks-one-second/107464266",
+    "https://www.abc.net.au/news/2026-12-04/wa-government-phases-out-sandalwood-industry/107452688",
+    "https://www.abc.net.au/news/2026-12-04/goldmine-denies-class-action-pollution-allegations/107463148",
+    "https://www.abc.net.au/news/2026-12-04/australian-open-round-two-rory-mcilroy-kingston-heath/107460018",
+    "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+    "https://www.abc.net.au/news/2026-12-04/cdc-data-centre-hazelmere/107462558",
+    "https://www.abc.net.au/news/2026-12-04/qld-police-car-crash-mackay/107464178",
+    "https://www.abc.net.au/news/2026-12-04/woman-dies-in-bellambi-house-fire/107463834",
+    "https://www.abc.net.au/news/2026-12-04/seb-robinson-outback-wrangler-plead-guilty-croc-egg-theft-kakadu/107447488"
+   ],
+   "points": [
+    {
+     "text": "A man charged with public nuisance after lunging at Chris Hemsworth at a film event on the Gold Coast.",
+     "simple": "A man was arrested for causing a public nuisance after he jumped at actor Chris Hemsworth during a movie premiere. \"Public nuisance\" means he made a disturbance in a public place.",
+     "sources": [
+      {
+       "name": "ABC Australia",
+       "link": "https://www.abc.net.au/news/2026-12-04/man-charged-over-allegedly-jumping-at-chris-hemsworth/107464626"
+      }
+     ]
+    },
+    {
+     "text": "Abby Choi’s ex‑husband and in‑laws sentenced to life for murder and butchery in Hong Kong.",
+     "simple": "The judge in Hong Kong said the crime was more than murder, calling it \"butchery,\" and gave the ex‑husband and his family life sentences.",
+     "sources": [
+      {
+       "name": "ABC Australia",
+       "link": "https://www.abc.net.au/news/2026-12-04/abby-choi-killers-found-guilty/107464492"
+      }
+     ]
+    },
+    {
+     "text": "Five people died in an emergency incident that sparked a fire at a Russian nuclear research centre.",
+     "simple": "Russian authorities said a fire started at a nuclear research centre near Moscow, killing five people.",
+     "sources": [
+      {
+       "name": "ABC Australia",
+       "link": "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422"
+      }
+     ]
+    },
+    {
+     "text": "Two people suffered life‑threatening injuries after a crash with a police car on the Bruce Highway north of Mackay.",
+     "simple": "A collision between a police car and another vehicle on the Bruce Highway north of Mackay left two people with serious injuries.",
+     "sources": [
+      {
+       "name": "ABC Australia",
+       "link": "https://www.abc.net.au/news/2026-12-04/qld-police-car-crash-mackay/107464178"
+      }
+     ]
+    },
+    {
+     "text": "A Vietnamese farmer saved a friend from a train by pulling him off the tracks just before the train passed.",
+     "simple": "A farmer in Vietnam pulled an unconscious motorcyclist from railway tracks, saving his life just seconds before a train came by.",
+     "sources": [
+      {
+       "name": "ABC Australia",
+       "link": "https://www.abc.net.au/news/2026-12-04/vietnam-motorcyclist-rescued-from-railway-tracks-one-second/107464266"
+      }
+     ]
+    }
+   ]
+  },
+  "national:CA": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://globalnews.ca/news/12177519/analog-tech-consumer-trend/",
+    "https://globalnews.ca/news/12177715/deaths-cfb-wainwright-aidan-goulding/",
+    "https://www.cbc.ca/news/canada/ai-scandals-pangram-publishing-9.7441826?cmp=rss",
+    "https://www.cbc.ca/news/politics/army-reserves-defence-budget-cuts-9.7447317?cmp=rss",
+    "https://www.cbc.ca/news/politics/cbsa-border-agency-workplace-complaints-report-9.7446898?cmp=rss",
+    "https://globalnews.ca/news/12178556/montreal-police-hair-trophies-court-documents/",
+    "https://globalnews.ca/news/12178234/penticton-outdoor-rink-to-become-skating-only-facility/",
+    "https://www.cbc.ca/news/canada/prince-edward-island/pei-family-harassment-harassment-education-9.7447455?cmp=rss",
+    "https://globalnews.ca/news/12177979/sask-government-opposition-offer-different-plans-for-those-experiencing-homelessness/",
+    "https://globalnews.ca/news/12177248/nearly-30-calgary-transit-trains-stuck-in-california-over-tariff-concerns/",
+    "https://www.cbc.ca/news/canada/montreal/wab-kinew-quebec-secularism-bill-21-comments-9.7447300?cmp=rss",
+    "https://www.cbc.ca/news/canada/british-columbia/ijc-cross-border-water-investigation-9.7445896?cmp=rss",
+    "https://globalnews.ca/news/12177987/family-violence-canada-data/",
+    "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/",
+    "https://globalnews.ca/news/12177984/ontario-to-allow-billboard-advertising-along-rail-corridors-in-toronto/"
+   ],
+   "points": [
+    {
+     "text": "Retro tech and physical media are resurging as people seek nostalgia and relief from digital overload.",
+     "simple": "People are buying old gadgets and CDs because they miss the past and feel tired of screens. \"Digital fatigue\" means too much time online.",
+     "sources": [
+      {
+       "name": "Global News",
+       "link": "https://globalnews.ca/news/12177519/analog-tech-consumer-trend/"
+      }
+     ]
+    },
+    {
+     "text": "AI detection tools like Pangram are causing controversy over trustworthiness in publishing.",
+     "simple": "Tools that try to spot AI‑written text are being used in journalism, but experts question if they are accurate. \"Generative AI\" means software that creates writing.",
+     "sources": [
+      {
+       "name": "CBC Canada",
+       "link": "https://www.cbc.ca/news/canada/ai-scandals-pangram-publishing-9.7441826?cmp=rss"
+      }
+     ]
+    },
+    {
+     "text": "Canada may cut hundreds of reservist jobs amid new defence spending and workforce restructuring.",
+     "simple": "The army is planning to spend more money but will also reduce the number of part‑time soldiers. \"Reserves\" are soldiers who train part of the year.",
+     "sources": [
+      {
+       "name": "CBC Canada",
+       "link": "https://www.cbc.ca/news/politics/army-reserves-defence-budget-cuts-9.7447317?cmp=rss"
+      }
+     ]
+    },
+    {
+     "text": "An investigation found 27 pollutants, including selenium, in the Elk‑Kootenai watershed from B.C. coal mines.",
+     "simple": "Scientists detected 27 harmful chemicals in a river that crosses Canada and the U.S., showing that mining waste is still a problem.",
+     "sources": [
+      {
+       "name": "CBC Canada",
+       "link": "https://www.cbc.ca/news/canada/british-columbia/ijc-cross-border-water-investigation-9.7445896?cmp=rss"
+      }
+     ]
+    },
+    {
+     "text": "DoorDash confirmed a data breach that exposed customer names, phone numbers, emails and addresses.",
+     "simple": "The food‑delivery company said hackers stole personal details of some users between Oct. 22 and Nov. 25.",
+     "sources": [
+      {
+       "name": "Global News",
+       "link": "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/"
+      }
+     ]
+    }
+   ]
+  },
+  "national:PK": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
+    "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands",
+    "https://www.dawn.com/news/2048980/pm-shehbaz-holds-bilateral-meeting-with-iranian-president-on-sidelines-of-eco-meeting-in-tehran",
+    "https://www.dawn.com/news/2048999/short-term-inflation-falls-to-991pc-year-on-year-pbs-data-shows",
+    "https://www.dawn.com/news/2048993/russia-summons-uk-french-envoys-over-alleged-transcript-of-macron-burnham-call",
+    "https://www.dawn.com/news/2048998/troop-deployment-in-saudi-arabia-not-expected-to-compromise-pakistans-role-as-facilitator-of-regional-dialogue-fo",
+    "https://www.dawn.com/news/2048989/fcc-suspends-order-for-issuance-of-tax-exemption-certificate-to-karachi-dha",
+    "https://www.dawn.com/news/2048991/bangladesh-players-left-out-of-ipl-auction",
+    "https://www.dawn.com/news/2048985/pti-backed-mpas-seek-lhc-directions-for-party-based-lg-polls-in-punjab",
+    "https://www.dawn.com/news/2048981/nepal-makes-first-dna-matches-of-august-flood-victims",
+    "https://www.dawn.com/news/2048979/riyadh-to-issue-worlds-first-purple-gold-coin-to-mark-300-years-of-saudi-state",
+    "https://www.dawn.com/news/2048976/syrian-refugees-in-lebanon-still-fearful-of-going-home-two-years-after-assads-ouster",
+    "https://www.dawn.com/news/2048922/chief-election-commissioner-seeks-electoral-inclusion-of-persons-with-disabilities",
+    "https://tribune.com.pk/story/2643888/pti-challenges-punjab-lg-election-schedule-over-lack-of-provision-for-party-based-polls",
+    "https://www.dawn.com/news/2048861/another-petition-against-construction-on-karachis-nehr-i-khayyam-lands-in-shc"
+   ],
+   "points": [
+    {
+     "text": "Pakistan reports its 12th polio case of 2026, a five‑year‑old boy from Bannu testing positive.",
+     "simple": "Pakistan has a new polio case: a 5‑year‑old boy in Bannu tested positive for the disease.",
+     "sources": [
+      {
+       "name": "Dawn",
+       "link": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12"
+      }
+     ]
+    },
+    {
+     "text": "Indonesian riots over Papua independence ambitions killed 64 people and displaced thousands.",
+     "simple": "Violence in Papua, linked to demands for independence, caused 64 deaths and forced many people to leave their homes.",
+     "sources": [
+      {
+       "name": "Dawn",
+       "link": "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands"
+      }
+     ]
+    },
+    {
+     "text": "Short‑term inflation fell to 9.91% year‑on‑year, driven by higher wheat flour, chicken and energy prices.",
+     "simple": "Prices for wheat flour, chicken and energy rose, but overall inflation for the week ended Dec. 3 was 9.91% compared to last year.",
+     "sources": [
+      {
+       "name": "Dawn",
+       "link": "https://www.dawn.com/news/2048999/short-term-inflation-falls-to-991pc-year-on-year-pbs-data-shows"
+      }
+     ]
+    },
+    {
+     "text": "Russia summoned UK and French ambassadors over a disputed transcript of a Macron‑Burnham call.",
+     "simple": "Russia asked the British and French ambassadors to explain a claimed transcript of a conversation between France’s president and the UK’s prime minister.",
+     "sources": [
+      {
+       "name": "Dawn",
+       "link": "https://www.dawn.com/news/2048993/russia-summons-uk-french-envoys-over-alleged-transcript-of-macron-burnham-call"
+      }
+     ]
+    },
+    {
+     "text": "Neal began handing over remains of August flood victims after first confirmed DNA matches.",
+     "simple": "In Nepal, families received the bodies of flood victims after DNA tests matched the remains to the missing people.",
+     "sources": [
+      {
+       "name": "Dawn",
+       "link": "https://www.dawn.com/news/2048981/nepal-makes-first-dna-matches-of-august-flood-victims"
+      }
+     ]
+    }
+   ]
+  },
+  "national:NG": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://punchng.com/town-planners-new-president-promises-better-members-welfare/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/jorginho-blames-failed-drug-test-on-accidentally-taking-wifes-medication/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/epl-haaland-can-teach-man-city-teammates-how-to-win-maresca/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/lagos-court-sentences-south-african-kenyan-to-15-years-for-drug-smuggling/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/i-filmed-jagun-jagun-2-while-nine-months-pregnant-taaooma/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/epl-dont-judge-players-with-market-value-maresca-praises-enzos-form/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/police-recover-human-skull-arrest-suspected-cultists-in-delta/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/nans-us-journalism-centre-urge-court-to-grant-soyombo-ojukwu-bail/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/okpebholo-faults-obasekis-tenure-says-agencies-will-probe-fund-movements/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/tinubus-aide-criticises-obasanjo-over-2027-obi-endorsement/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://punchng.com/tinubus-reforms-yielding-results-says-osun-rep-candidate/?utm_source=rss.punchng.com&utm_medium=web",
+    "https://www.vanguardngr.com/2026/12/alleged-ivf-fraud-agf-withdraws-charge-against-abuja-doctor-2-others/",
+    "https://www.vanguardngr.com/2026/12/haaland-can-teach-man-city-teammates-how-to-win-maresca/",
+    "https://www.vanguardngr.com/2026/12/obasanjo-should-focus-on-farming-not-endorsements-tinubus-aide/",
+    "https://www.vanguardngr.com/2026/12/monument-distillers-introduces-the-first-ever-1960-rootz-440ml-can-bringing-the-brands-rich-nigerian-heritage-into-a-new-era-of-taste-culture-and-celebration/"
+   ],
+   "points": [
+    {
+     "text": "New president of Nigerian Institute of Town Planners vows digitalisation and better welfare for members.",
+     "simple": "The new head of the town planners’ group says he will use technology and improve support for members.",
+     "sources": [
+      {
+       "name": "Punch",
+       "link": "https://punchng.com/town-planners-new-president-promises-better-members-welfare/?utm_source=rss.punchng.com&utm_medium=web"
+      }
+     ]
+    },
+    {
+     "text": "Flamengo midfielder Jorginho claims he accidentally took his wife’s medication, risking a four‑year ban.",
+     "simple": "Jorginho says he unknowingly used his wife’s drugs, which could lead to a long suspension.",
+     "sources": [
+      {
+       "name": "Punch",
+       "link": "https://punchng.com/jorginho-blames-failed-drug-test-on-accidentally-taking-wifes-medication/?utm_source=rss.punchng.com&utm_medium=web"
+      }
+     ]
+    },
+    {
+     "text": "Lagos court sentences a South African golfer and a Kenyan chef to 15 years each for drug smuggling.",
+     "simple": "A court in Lagos gave 15‑year prison terms to a golfer and a chef who tried to smuggle 50kg of drugs.",
+     "sources": [
+      {
+       "name": "Punch",
+       "link": "https://punchng.com/lagos-court-sentences-south-african-kenyan-to-15-years-for-drug-smuggling/?utm_source=rss.punchng.com&utm_medium=web"
+      }
+     ]
+    },
+    {
+     "text": "Delta police recover a human skull from a suspected cult hideout and arrest two alleged members.",
+     "simple": "Police found a skull in a cult hideout and arrested two people linked to the group.",
+     "sources": [
+      {
+       "name": "Punch",
+       "link": "https://punchng.com/police-recover-human-skull-arrest-suspected-cultists-in-delta/?utm_source=rss.punchng.com&utm_medium=web"
+      }
+     ]
+    },
+    {
+     "text": "Edo Governor Okpebholo says state funds are missing and the agencies must investigate.",
+     "simple": "The governor says money is missing from the state and that agencies should look into it.",
+     "sources": [
+      {
+       "name": "Punch",
+       "link": "https://punchng.com/okpebholo-faults-obasekis-tenure-says-agencies-will-probe-fund-movements/?utm_source=rss.punchng.com&utm_medium=web"
+      }
+     ]
+    }
+   ]
+  },
+  "national:ZA": {
+   "generated_at": "2026-12-04T12:07:13+00:00",
+   "seen": [
+    "https://www.dailymaverick.co.za/opinionista/2026-12-04-with-a-pinch-of-salt-beware-nutrition-influencers-selling-fear-not-facts/",
+    "https://www.dailymaverick.co.za/video/2026-12-04-watch-geordin-hill-lewis-predicts-a-motion-to-dissolve-parliament-by-june-2027/",
+    "https://iol.co.za/news/south-africa/kwazulu-natal/2026-12-04-durban-dance-instructor-accused-of-sexually-assaulting-14-year-old-boy-denied-bail/",
+    "https://iol.co.za/news/south-africa/2026-12-04-prison-overcrowding-dcs-seeks-home-affairs-help-to-deport-foreign-nationals-convicted-of-immigration-offences/",
+    "https://www.dailymaverick.co.za/article/2026-12-04-boks-report-card-for-2026-sa-loses-ground-in-key-areas/",
+    "https://www.dailymaverick.co.za/article/2026-12-04-japan-court-recognises-overseas-same-sex-marriage-in-first-of-its-kind-ruling-lawyers-say/",
+    "https://www.dailymaverick.co.za/article/2026-12-04-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/",
+    "https://www.dailymaverick.co.za/article/2026-12-04-china-to-showcase-stealth-jets-robot-soldiers-at-its-biggest-air-show/",
+    "https://www.dailymaverick.co.za/article/2026-12-04-south-korea-seeks-unesco-taekwondo-listing-after-north-korea-wins-recognition/",
+    "https://www.dailymaverick.co.za/article/2026-12-04-tradition-revived-make-your-own-christmas-pudding-this-weekend/",
+    "https://iol.co.za/news/crime-and-courts/2026-12-04-fake-job-offers-used-to-lure-women-into-dawn-park-rape-and-robbery-spree/",
+    "https://iol.co.za/news/south-africa/2026-12-04-graaff-reinet-name-change-mckenzie-hits-back-at-opposition-to-robert-sobukwe-town-name/",
+    "https://iol.co.za/news/crime-and-courts/2026-12-04-prophet-jailed-for-18-years-for-raping-two-women-and-a-child/",
+    "https://iol.co.za/news/crime-and-courts/2026-12-04-ceres-man-sentenced-to-20-years-in-prison-for-killing-life-partner/",
+    "https://iol.co.za/news/south-africa/2026-12-04-green-id-book-on-its-way-out-home-affairs-opens-smart-id-applications-to-more-south-africans/"
+   ],
+   "points": [
+    {
+     "text": "A study shows most posts from large South African nutrition influencers spread misinformation about food, urging readers to question who funds them.",
+     "simple": "Many popular nutrition posts on social media are false. People should ask who pays the influencers and who is giving the information.",
+     "sources": [
+      {
+       "name": "Daily Maverick",
+       "link": "https://www.dailymaverick.co.za/opinionista/2026-12-04-with-a-pinch-of-salt-beware-nutrition-influencers-selling-fear-not-facts/"
+      }
+     ]
+    },
+    {
+     "text": "A Durban dance teacher accused of raping a 14‑year‑old boy was denied bail by the magistrate’s court.",
+     "simple": "The court said the accused dance teacher cannot leave jail while the case is investigated.",
+     "sources": [
+      {
+       "name": "IOL",
+       "link": "https://iol.co.za/news/south-africa/kwazulu-natal/2026-12-04-durban-dance-instructor-accused-of-sexually-assaulting-14-year-old-boy-denied-bail/"
+      }
+     ]
+    },
+    {
+     "text": "The Correctional Services Department is asking Home Affairs to deport foreign inmates convicted of immigration offences to reduce prison overcrowding.",
+     "simple": "Because prisons are too full, officials want to send foreign prisoners who broke immigration laws back to their countries.",
+     "sources": [
+      {
+       "name": "IOL",
+       "link": "https://iol.co.za/news/south-africa/2026-12-04-prison-overcrowding-dcs-seeks-home-affairs-help-to-deport-foreign-nationals-convicted-of-immigration-offences/"
+      }
+     ]
+    },
+    {
+     "text": "Police report at least 62 people have died in riots in Indonesia’s Papua region since Tuesday.",
+     "simple": "Violence in Papua has killed more than 60 people, according to the police.",
+     "sources": [
+      {
+       "name": "Daily Maverick",
+       "link": "https://www.dailymaverick.co.za/article/2026-12-04-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/"
+      }
+     ]
+    },
+    {
+     "text": "China’s biggest air show will feature stealth jets, anti‑submarine weapons and robot soldiers, showcasing new military technology.",
+     "simple": "The air show will display advanced fighter planes, weapons for fighting submarines, and robots that could fight in wars.",
+     "sources": [
+      {
+       "name": "Daily Maverick",
+       "link": "https://www.dailymaverick.co.za/article/2026-12-04-china-to-showcase-stealth-jets-robot-soldiers-at-its-biggest-air-show/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
