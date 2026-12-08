@@ -1,10 +1,9 @@
 {
- "generated_at": "2026-12-08T18:02:09+00:00",
+ "generated_at": "2026-12-08T18:10:57+00:00",
  "failed_sources": [
   "VentureBeat AI",
   "LangChain Blog",
-  "ESPN",
-  "Dawn"
+  "ESPN"
  ],
  "countries": {
   "IN": "India",
@@ -20,6 +19,15 @@
   {
    "cat": "ai",
    "source": "TechCrunch AI",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+   "image": "",
+   "published": "2026-12-08T18:04:02+00:00"
+  },
+  {
+   "cat": "ai",
+   "source": "TechCrunch AI",
    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
@@ -29,7 +37,7 @@
   {
    "cat": "ai",
    "source": "Ars Technica AI",
-   "title": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
    "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
    "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
@@ -67,7 +75,7 @@
    "source": "Hacker News",
    "title": "Nano Banana 3",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "summary": "206 points · 96 comments on Hacker News · blog.google",
+   "summary": "239 points · 111 comments on Hacker News · blog.google",
    "image": "",
    "published": "2026-12-08T17:03:55+00:00"
   },
@@ -85,7 +93,7 @@
    "source": "Hacker News",
    "title": "State of AI 2026 by OpenRouter",
    "link": "https://openrouter.ai/state-of-ai/2026",
-   "summary": "17 points · 4 comments on Hacker News · openrouter.ai",
+   "summary": "31 points · 8 comments on Hacker News · openrouter.ai",
    "image": "",
    "published": "2026-12-08T17:00:16+00:00"
   },
@@ -157,7 +165,7 @@
    "source": "Hacker News",
    "title": "Anthropic makes first payment in record £1.1B settlement",
    "link": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-   "summary": "93 points · 67 comments on Hacker News · independent.co.uk",
+   "summary": "94 points · 69 comments on Hacker News · independent.co.uk",
    "image": "",
    "published": "2026-12-08T15:34:23+00:00"
   },
@@ -238,7 +246,7 @@
    "source": "Hacker News",
    "title": "Asked coding agents to record the problems while working, they recorded nothing",
    "link": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-   "summary": "46 points · 18 comments on Hacker News · deepsense.ai",
+   "summary": "47 points · 19 comments on Hacker News · deepsense.ai",
    "image": "",
    "published": "2026-12-08T07:52:09+00:00"
   },
@@ -451,6 +459,15 @@
   },
   {
    "cat": "ai",
+   "source": "Hacker News",
+   "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+   "link": "https://freebankmoney.com/",
+   "summary": "32 points · 18 comments on Hacker News · freebankmoney.com",
+   "image": "",
+   "published": "2026-12-07T14:14:01+00:00"
+  },
+  {
+   "cat": "ai",
    "source": "TechCrunch AI",
    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
@@ -538,24 +555,6 @@
    "summary": "39 points · 2 comments on Hacker News · oblomovka.com",
    "image": "",
    "published": "2026-12-07T08:45:33+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "summary": "257 points · 103 comments on Hacker News · vitalik.eth.limo",
-   "image": "",
-   "published": "2026-12-07T07:08:03+00:00"
-  },
-  {
-   "cat": "ai",
-   "source": "Hacker News",
-   "title": "FBI Publishes 102 IP Addresses Tied to AI-Automated Cyberattacks",
-   "link": "https://unbiasedheadlines.com/article/fbi-publishes-102-ip-addresses-tied-to-ai-automated-cyberattacks-on-government",
-   "summary": "27 points · 2 comments on Hacker News · unbiasedheadlines.com",
-   "image": "",
-   "published": "2026-12-07T05:12:43+00:00"
   }
  ],
  "aitech": [
@@ -571,7 +570,7 @@
   {
    "cat": "aitech",
    "source": "Ars Technica AI",
-   "title": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
    "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
    "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
@@ -609,7 +608,7 @@
    "source": "Hacker News",
    "title": "Nano Banana 3",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "summary": "209 points · 95 comments on Hacker News · blog.google",
+   "summary": "239 points · 111 comments on Hacker News · blog.google",
    "image": "",
    "published": "2026-12-08T17:03:55+00:00"
   },
@@ -651,6 +650,15 @@
   },
   {
    "cat": "aitech",
+   "source": "Hacker News",
+   "title": "Life has seven secrets but I can only remember one at a time",
+   "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "summary": "17 points · 0 comments on Hacker News · experimental-history.com",
+   "image": "",
+   "published": "2026-12-08T16:36:12+00:00"
+  },
+  {
+   "cat": "aitech",
    "source": "TechCrunch AI",
    "title": "Nori launches an AI agent to help families manage their everyday lives",
    "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
@@ -672,7 +680,7 @@
    "source": "Hacker News",
    "title": "Australia Post hacked, data of 5M customers accessed",
    "link": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-   "summary": "108 points · 45 comments on Hacker News · nine.com.au",
+   "summary": "108 points · 48 comments on Hacker News · nine.com.au",
    "image": "",
    "published": "2026-12-08T15:15:31+00:00"
   },
@@ -681,7 +689,7 @@
    "source": "Hacker News",
    "title": "Security Update Regarding HashiCorp CI Systems",
    "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "summary": "652 points · 253 comments on Hacker News · discuss.hashicorp.com",
+   "summary": "657 points · 256 comments on Hacker News · discuss.hashicorp.com",
    "image": "",
    "published": "2026-12-08T12:57:15+00:00"
   },
@@ -717,7 +725,7 @@
    "source": "Hacker News",
    "title": "Asked coding agents to record the problems while working, they recorded nothing",
    "link": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-   "summary": "46 points · 18 comments on Hacker News · deepsense.ai",
+   "summary": "47 points · 19 comments on Hacker News · deepsense.ai",
    "image": "",
    "published": "2026-12-08T07:52:09+00:00"
   },
@@ -744,7 +752,7 @@
    "source": "Hacker News",
    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
    "link": "https://zhoujingyu.com/nedo/",
-   "summary": "160 points · 22 comments on Hacker News · zhoujingyu.com",
+   "summary": "161 points · 22 comments on Hacker News · zhoujingyu.com",
    "image": "",
    "published": "2026-12-08T02:03:23+00:00"
   },
@@ -780,7 +788,7 @@
    "source": "Hacker News",
    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
    "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
-   "summary": "615 points · 587 comments on Hacker News · twitter.com",
+   "summary": "621 points · 593 comments on Hacker News · twitter.com",
    "image": "",
    "published": "2026-12-07T23:34:06+00:00"
   },
@@ -834,7 +842,7 @@
    "source": "Hacker News",
    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
    "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-   "summary": "736 points · 167 comments on Hacker News · openwall.com",
+   "summary": "738 points · 167 comments on Hacker News · openwall.com",
    "image": "",
    "published": "2026-12-07T21:06:26+00:00"
   },
@@ -879,7 +887,7 @@
    "source": "Hacker News",
    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
    "link": "https://defyallchallenges.com/",
-   "summary": "502 points · 102 comments on Hacker News · defyallchallenges.com",
+   "summary": "503 points · 102 comments on Hacker News · defyallchallenges.com",
    "image": "",
    "published": "2026-12-07T19:11:24+00:00"
   },
@@ -1089,18 +1097,27 @@
    "summary": "17 points · 3 comments on Hacker News · github.com",
    "image": "",
    "published": "2026-12-06T21:46:30+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: German Enigma Machine Walkthrough",
-   "link": "https://raemond.com/enigma/",
-   "summary": "171 points · 18 comments on Hacker News · raemond.com",
-   "image": "",
-   "published": "2026-12-06T21:36:50+00:00"
   }
  ],
  "intl": [
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One",
+   "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd",
+   "published": "2026-12-08T17:59:23+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Tories say Palace of Westminster restoration should focus on ‘essential works’ ahead of vote – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+   "summary": "No 10 earlier said ‘indecision’ over restoring parliament is ‘costing money’ ahead of a Commons debate Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under",
+   "image": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=140&quality=85&auto=format&fit=max&s=d06ed25591efaee7139b0d1ab2cc90cc",
+   "published": "2026-12-08T17:57:15+00:00"
+  },
   {
    "cat": "intl",
    "source": "BBC World",
@@ -1113,11 +1130,38 @@
   {
    "cat": "intl",
    "source": "The Guardian World",
-   "title": "Alexandria Ocasio-Cortez Senate run welcomed by Mamdani and El-Sayed – US politics live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-   "summary": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next election Alexandria Ocasio-Cortez announces run for US Senate in 2028 Sign up for the Breaking News US email One",
-   "image": "https://i.guim.co.uk/img/media/851279ecb157a53faccedaef660fed2dce323d68/322_0_3001_2402/master/3001.jpg?width=140&quality=85&auto=format&fit=max&s=37075a72e77e409aaecebf093073c0cd",
-   "published": "2026-12-08T17:48:19+00:00"
+   "title": "Supreme court justices appear split over Trump-backed push for voters to prove citizenship – live",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
+   "summary": "Court weighs arguments over case which could require people to produce documents proving citizenship when they register to vote US supreme court to weigh last-minute GOP voter purges of suspected non-citizens Justice Amy",
+   "image": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=12f30273b6165cb600db518974816ce5",
+   "published": "2026-12-08T17:54:20+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "BBC licence fee cut alongside ‘Netflix tax’ would leave it worse off, insiders say",
+   "link": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
+   "summary": "Combining extending the fee to streaming services with price reduction could be a disaster, staff and analysts warn Combining an extension of the BBC’s licence fee to streaming services with a cut to the price of a TV li",
+   "image": "https://i.guim.co.uk/img/media/8102f4d48cc4c677de6fb4d6df38958ad775f2b8/383_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=7d8f8dc58e89d44e8e60eec571634475",
+   "published": "2026-12-08T17:52:08+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+   "link": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+   "summary": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power Israel’s ultra-orthodox United Torah Judaism party is expected to break a long-term alliance with Benjamin Netanyah",
+   "image": "https://i.guim.co.uk/img/media/8b842798f72af4adf49e41ae136f790513f55acc/635_71_3508_2807/master/3508.jpg?width=140&quality=85&auto=format&fit=max&s=6257587f08cf395ddf743487ba0d743b",
+   "published": "2026-12-08T17:51:35+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+   "link": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+   "summary": "Former PM cites Meta’s new AI assistant Muse, currently not covered by the under-16 social media ban, as among tools needing ‘urgent’ guardrails Ministers must urgently legislate to protect children from agentic AI chatb",
+   "image": "https://i.guim.co.uk/img/media/9d932cd00ab31d906a697442c24d8e348c8ec5af/584_0_3760_3008/master/3760.jpg?width=140&quality=85&auto=format&fit=max&s=feff6f8134976be6f92402c36b2b7c29",
+   "published": "2026-12-08T17:50:08+00:00"
   },
   {
    "cat": "intl",
@@ -1127,15 +1171,6 @@
    "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg",
    "published": "2026-12-08T17:47:05+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
-   "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-   "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to",
-   "image": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=140&quality=85&auto=format&fit=max&s=d06ed25591efaee7139b0d1ab2cc90cc",
-   "published": "2026-12-08T17:46:50+00:00"
   },
   {
    "cat": "intl",
@@ -1151,27 +1186,9 @@
    "source": "The Guardian World",
    "title": "Thousands of people using online networks to organise sexual crimes, UK operation finds",
    "link": "https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds",
-   "summary": "Perpetrators swapping ‘tips’ on obtaining drugs and rendering victims unconscious, then sharing imagery of abuse, National Crime Agency finds Thousands of people are conspiring online to commit rape and sexual assault, o",
+   "summary": "Perpetrators swapping ‘tips’ on obtaining drugs and rendering victims unconscious, then sharing imagery of abuse, National Crime Agency finds Thousands of people are conspiring online to rape unconscious victims, or shar",
    "image": "https://i.guim.co.uk/img/media/52acf8b065bfa156099caa1c67b002be116e2356/500_0_5000_4004/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fddf8cb2dcb8fb105e13ee7473499141",
    "published": "2026-12-08T17:46:43+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Reform UK and Restore Britain make ‘hostile environment’ pact in Norfolk",
-   "link": "https://www.theguardian.com/politics/2026/dec/08/reform-uk-and-restore-britain-make-hostile-environment-pact-in-norfolk",
-   "summary": "First pact of its kind on council where Reform is in power will unite the right, says local authority’s newly elected leader Reform UK and Restore Britain councillors have struck a deal to create a “hostile environment”",
-   "image": "https://i.guim.co.uk/img/media/0374a0d7c29850a423581ca3b120182f0e3a5fa7/316_0_2497_1998/master/2497.jpg?width=140&quality=85&auto=format&fit=max&s=4f22e2baeb943ab2e0e9a55febd7eec6",
-   "published": "2026-12-08T17:45:27+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "Supreme court weighs Trump-backed push for voters to prove citizenship – live",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/08/supreme-court-voting-rights-arizona-non-citizen-trump-latest",
-   "summary": "Case could make it easier for states to kick people it suspects of being non-citizens off the voter rolls Justice Amy Coney Barrett also earlier pointed out that federal law still allows the removal of non-citizens close",
-   "image": "https://i.guim.co.uk/img/media/5d4b55eeb5e9a165bec4bbb2714cb5f8eb558fba/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=12f30273b6165cb600db518974816ce5",
-   "published": "2026-12-08T17:44:45+00:00"
   },
   {
    "cat": "intl",
@@ -1181,6 +1198,15 @@
    "summary": "The artist and author died Sunday at a New York hospital of atherosclerotic cardiovascular disease Frank Miller, the prolific comic book author whose stories across the DC and Marvel universes have been highly sought in",
    "image": "https://i.guim.co.uk/img/media/2e960ce8984711f9afd54f4e6ee005ebc6e2ac74/124_0_3069_2456/master/3069.jpg?width=140&quality=85&auto=format&fit=max&s=dac3c135f748f2fb96a291742fb2410a",
    "published": "2026-12-08T17:42:13+00:00"
+  },
+  {
+   "cat": "intl",
+   "source": "Al Jazeera",
+   "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
+   "summary": "A manhunt is underway in Belgium for a convicted murderer who escaped prison after swapping places with her daughter.",
+   "image": "",
+   "published": "2026-12-08T17:41:26+00:00"
   },
   {
    "cat": "intl",
@@ -1226,15 +1252,6 @@
    "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1442/live/3a6cd2c0-f311-11f1-88b9-059a8c8889e3.jpg",
    "published": "2026-12-08T17:18:43+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "The Guardian World",
-   "title": "London private school fined £140,000 for taking fees for children of jailed Putin ally",
-   "link": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
-   "summary": "Royal Russell school in Croydon accepted tuition costs from relative of Dmitrii Ovsiannikov, who was guilty of breach of UK sanctions A private school in south London has been fined £140,000 for breaching UK sanctions af",
-   "image": "https://i.guim.co.uk/img/media/489affae96c307f445409172e9902b35ef89b1bd/2569_7_1550_1240/master/1550.jpg?width=140&quality=85&auto=format&fit=max&s=6bca32f6020b95ee66910eb78d1bde9e",
-   "published": "2026-12-08T17:06:17+00:00"
   },
   {
    "cat": "intl",
@@ -1562,15 +1579,6 @@
   },
   {
    "cat": "intl",
-   "source": "Al Jazeera",
-   "title": "Ocasio-Cortez announces 2028 US Senate bid after Schumer’s retirement",
-   "link": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
-   "summary": "The New York congresswoman enters the race for the seat Schumer will vacate.",
-   "image": "",
-   "published": "2026-12-08T13:41:23+00:00"
-  },
-  {
-   "cat": "intl",
    "source": "The Guardian World",
    "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
    "link": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
@@ -1631,15 +1639,6 @@
    "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
    "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=g-s1-158048",
    "published": "2026-12-08T11:57:52+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "BBC World",
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
-   "published": "2026-12-08T11:35:44+00:00"
   }
  ],
  "sports": [
@@ -2242,6 +2241,15 @@
    },
    {
     "cat": "nat",
+    "source": "Hindustan Times",
+    "title": "'Khisiyani billi khamba noche': Foreign Secy Misri's sharp retort to ex-Pak envoy over G20 exclusion",
+    "link": "https://www.hindustantimes.com/india-news/khisiyani-billi-khamba-noche-foreign-secretary-vikram-misri-sharp-retort-to-ex-pak-envoy-over-g20-exclusion-video-101796750896640.html",
+    "summary": "Responding to questions on Pakistan's exclusion from G20 Summit in US, Misri clarified that India had no role in determining the list of invitees.",
+    "image": "https://www.hindustantimes.com/ht-img/img/2026/12/08/1600x900/logo/vikrammisri_1796750979186_wE9X_1796750979402_cJ7b_00cafc7a-b144-456c-821b-e18853a26bd9_2ngb.jpg",
+    "published": "2026-12-08T17:45:45+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "The Hindu",
     "title": "10-year-old girl raped, murdered in Pune; three arrested",
     "link": "https://www.thehindu.com/news/national/maharashtra/10-year-old-girl-raped-murdered-in-pune-three-arrested/article71792529.ece",
@@ -2716,15 +2724,6 @@
     "summary": "The meeting discussed key infrastructure and passenger-centric facilities added in 2026, including the ADS-B surveillance, IP-based VHF communication equipment, Flybrary, herbal garden, vehicle parking management system",
     "image": "https://th-i.thgim.com/public/incoming/rlxqo0/article71792534.ece/alternates/LANDSCAPE_1200/5964_8_12_2026_19_48_17_1_AIRPORTADVISORYCOMMITTEE.JPEG",
     "published": "2026-12-08T16:34:57+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "The Hindu",
-    "title": "Operation Thunder: 15,450 arrests made in 72,030 cases",
-    "link": "https://www.thehindu.com/news/national/kerala/operation-thunder-15450-arrests-made-in-72030-cases/article71792289.ece",
-    "summary": "",
-    "image": "",
-    "published": "2026-12-08T16:34:40+00:00"
    }
   ],
   "US": [
@@ -3225,30 +3224,12 @@
    },
    {
     "cat": "nat",
-    "source": "ABC News US",
-    "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
-    "link": "https://abcnews.com/US/wireStory/tornado-injures-25-arkansas-dangerous-storm-system-pushes-138701635",
-    "summary": "A tornado that tore through a small Arkansas community in the early hours has left a trail of destruction and more than two dozen people injured",
-    "image": "https://s.abcnews.com/images/US/wirestory_0d84d99bf1c8619888bd9695e3ac00b2_4x3_384.jpg",
-    "published": "2026-12-07T04:16:36+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Guardian US",
     "title": "Aerial footage shows tornado destruction in Arkansas as severe weather hits southern US – video",
     "link": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south",
     "summary": "Aerial footage shows the destruction wreaked upon the small city of Siloam Springs in Arkansas after a tornado ripped through it, devastating much of the town and injuring several residents. Nearly 5 million people were",
     "image": "https://i.guim.co.uk/img/media/1483187b88524658aac70e33c51231aa1270bc06/167_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=4f9d47f11c3f7baa6c302080bfc2d6f2",
     "published": "2026-12-06T19:50:59+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC News US",
-    "title": "Israeli opposition leader Eisenkot says he's formed new government",
-    "link": "https://abcnews.com/US/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138707340",
-    "summary": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
-    "image": "https://s.abcnews.com/images/International/wirestory_7b8a0feab90305813016c9265ea93165_4x3_384.jpg",
-    "published": "2026-12-06T19:35:02+00:00"
    },
    {
     "cat": "nat",
@@ -3267,9 +3248,36 @@
     "summary": "Red Bull driver Max Verstappen wins Formula 1’s season-ending Abu Dhabi Grand Prix",
     "image": "https://s.abcnews.com/images/Sports/wirestory_3edab901b66de28d9652d7a0117e48e2_4x3_384.jpg",
     "published": "2026-12-06T17:11:07+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian US",
+    "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+    "link": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+    "summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FX The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more th",
+    "image": "https://i.guim.co.uk/img/media/2b7c0d5ab4fb1c92d327affd0bee95ae9d7d9840/509_0_5031_4024/master/5031.jpg?width=140&quality=85&auto=format&fit=max&s=7a9be1d56311ca1a96d2f9e3f56e10a3",
+    "published": "2026-12-06T14:39:33+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC News US",
+    "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef",
+    "link": "https://abcnews.com/US/wireStory/new-yorkers-march-brooklyn-bridge-honor-chinese-chef-138695286",
+    "summary": "Liang Jie Cai died after being beaten in a subway on his way home from work.",
+    "image": "https://s.abcnews.com/images/US/wirestory_16a45ae71f458404233451efbe35f29b_4x3_384.jpg",
+    "published": "2026-12-05T23:17:52+00:00"
    }
   ],
   "GB": [
+   {
+    "cat": "nat",
+    "source": "Guardian UK",
+    "title": "BBC licence fee cut alongside ‘Netflix tax’ would leave it worse off, insiders say",
+    "link": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
+    "summary": "Combining extending the fee to streaming services with price reduction could be a disaster, staff and analysts warn Combining an extension of the BBC’s licence fee to streaming services with a cut to the price of a TV li",
+    "image": "https://i.guim.co.uk/img/media/8102f4d48cc4c677de6fb4d6df38958ad775f2b8/383_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=7d8f8dc58e89d44e8e60eec571634475",
+    "published": "2026-12-08T17:52:08+00:00"
+   },
    {
     "cat": "nat",
     "source": "BBC UK",
@@ -3282,11 +3290,47 @@
    {
     "cat": "nat",
     "source": "Guardian UK",
+    "title": "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
+    "link": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users",
+    "summary": "Former PM cites Meta’s new AI assistant Muse, currently not covered by the under-16 social media ban, as among tools needing ‘urgent’ guardrails Ministers must urgently legislate to protect children from agentic AI chatb",
+    "image": "https://i.guim.co.uk/img/media/9d932cd00ab31d906a697442c24d8e348c8ec5af/584_0_3760_3008/master/3760.jpg?width=140&quality=85&auto=format&fit=max&s=feff6f8134976be6f92402c36b2b7c29",
+    "published": "2026-12-08T17:50:08+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian UK",
     "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
     "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
     "summary": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to",
     "image": "https://i.guim.co.uk/img/media/3c566cdd7b880eb65434f6c8c5ca13a13835d5b3/220_0_2565_2052/master/2565.jpg?width=140&quality=85&auto=format&fit=max&s=d06ed25591efaee7139b0d1ab2cc90cc",
-    "published": "2026-12-08T17:41:01+00:00"
+    "published": "2026-12-08T17:46:50+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian UK",
+    "title": "Two arrested for suspected neglect after four-year-old boy’s body found in Guildford pond",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/08/two-arrested-suspected-neglect-four-year-old-boy-body-found-guildford-pond",
+    "summary": "Surrey police arrest man and woman after death of child who had been reported missing A man and a woman have been arrested on suspicion of neglect after the body of a four-year-old boy was found in a pond in Guildford. H",
+    "image": "https://i.guim.co.uk/img/media/c328c63d46c7b21a47714e7aa4fe0697b40ce977/89_0_2678_2142/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=d2cdea77ba2090761d13d4f82d4631b5",
+    "published": "2026-12-08T17:46:45+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian UK",
+    "title": "Thousands of people using online networks to organise sexual crimes, UK operation finds",
+    "link": "https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds",
+    "summary": "Perpetrators swapping ‘tips’ on obtaining drugs and rendering victims unconscious, then sharing imagery of abuse, National Crime Agency finds Thousands of people are conspiring online to rape unconscious victims, or shar",
+    "image": "https://i.guim.co.uk/img/media/52acf8b065bfa156099caa1c67b002be116e2356/500_0_5000_4004/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fddf8cb2dcb8fb105e13ee7473499141",
+    "published": "2026-12-08T17:46:43+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Guardian UK",
+    "title": "Reform UK and Restore Britain make ‘hostile environment’ pact in Norfolk",
+    "link": "https://www.theguardian.com/politics/2026/dec/08/reform-uk-and-restore-britain-make-hostile-environment-pact-in-norfolk",
+    "summary": "First pact of its kind on council where Reform is in power will unite the right, says local authority’s newly elected leader Reform UK and Restore Britain councillors have struck a deal to create a “hostile environment”",
+    "image": "https://i.guim.co.uk/img/media/0374a0d7c29850a423581ca3b120182f0e3a5fa7/316_0_2497_1998/master/2497.jpg?width=140&quality=85&auto=format&fit=max&s=4f22e2baeb943ab2e0e9a55febd7eec6",
+    "published": "2026-12-08T17:45:27+00:00"
    },
    {
     "cat": "nat",
@@ -3398,24 +3442,6 @@
    },
    {
     "cat": "nat",
-    "source": "Guardian UK",
-    "title": "Thousands of people using online networks to organise sexual crimes, UK operation finds",
-    "link": "https://www.theguardian.com/society/2026/dec/08/thousands-of-people-using-online-networks-to-organise-sexual-crimes-uk-operation-finds",
-    "summary": "Perpetrators swapping ‘tips’ on obtaining drugs and rendering victims unconscious, then sharing imagery of abuse, National Crime Agency finds Thousands of people are conspiring online to commit rape and sexual assault, o",
-    "image": "https://i.guim.co.uk/img/media/52acf8b065bfa156099caa1c67b002be116e2356/500_0_5000_4004/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fddf8cb2dcb8fb105e13ee7473499141",
-    "published": "2026-12-08T16:13:50+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian UK",
-    "title": "Man confronted by ‘paedophile hunters’ in Gloucestershire died within hours of release on bail",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/08/gloucestershire-man-confronted-paedophile-hunters-died-bail-m4",
-    "summary": "Adrian Smith was freed by police despite history of self-harm and later died in fall from motorway bridge A man with a history of self-harm who was accused of being a sex offender by an online “child protection team” die",
-    "image": "https://i.guim.co.uk/img/media/486a1e081419eb4d41842a293a1544747924099d/229_0_2918_2334/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=4b513e381baeb42664c3e62e88f714fe",
-    "published": "2026-12-08T16:07:20+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "BBC UK",
     "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
     "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
@@ -3471,11 +3497,11 @@
    {
     "cat": "nat",
     "source": "Guardian UK",
-    "title": "Russell Brand case triggers rise in abuse reports in creative sector where NDAs are ‘blanket tool’, MPs hear",
-    "link": "https://www.theguardian.com/world/2026/dec/08/russell-brand-case-ndas-rise-in-abuse-reports-uk-creative-industries-ciisa",
-    "summary": "Head of new whistleblowing service says ‘very disturbing’ picture coming to light, even as rules around non-disclosure agreements strengthened The number of people in the creative industries reporting abusive behaviour a",
-    "image": "https://i.guim.co.uk/img/media/129601a5c511a324c66d7efdec68a948459542bd/478_0_3171_2537/master/3171.jpg?width=140&quality=85&auto=format&fit=max&s=b7286e6365094bd394d504b05680f39d",
-    "published": "2026-12-08T15:19:49+00:00"
+    "title": "Allow scientists to grow human embryos for 30 days, says Nuffield report",
+    "link": "https://www.theguardian.com/science/2026/dec/08/allow-scientists-grow-human-embryos-30-days-nuffield-report-uk",
+    "summary": "Extension of current 14-day rule would require UK law change – although some groups are opposed Scientists should be able to grow human embryos for up to a month so they can pursue medical advances that could save lives,",
+    "image": "https://i.guim.co.uk/img/media/0746aa4dcd744b1cd3cbc3e6fcd5aac864f231da/520_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=72b55540326abbecf768e6c4456c4395",
+    "published": "2026-12-08T15:12:09+00:00"
    },
    {
     "cat": "nat",
@@ -3572,18 +3598,9 @@
     "source": "Guardian UK",
     "title": "Grid operator issues power supply alert in Great Britain for second day in a row",
     "link": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-    "summary": "Crisis-hit Neso calls on generators to make more capacity available on Tuesday, in sixth warning in a fortnight Business live – latest updates Great Britain faces an electricity squeeze for the second day in a row on Tue",
+    "summary": "Crisis-hit Neso calls on generators to make more capacity available on Tuesday, in sixth warning in a fortnight Business live – latest updates Great Britain faced an electricity squeeze for the second day in a row on Tue",
     "image": "https://i.guim.co.uk/img/media/913ed042f239516bf1ac4a9b68ee2abaa8d381a4/936_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=fd24307ec47d63fa87a8c6195905d316",
     "published": "2026-12-08T12:05:12+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian UK",
-    "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
-    "link": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
-    "summary": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files Business live – latest updates Nestlé is investigating a possible “cybersecurity incident”, after reports that",
-    "image": "https://i.guim.co.uk/img/media/a25606dd5a7b0c00c19e111ed675b3669af6b8f9/469_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=47a07251951e1255db3aa6ba6db5a715",
-    "published": "2026-12-08T12:00:31+00:00"
    },
    {
     "cat": "nat",
@@ -3696,15 +3713,6 @@
    {
     "cat": "nat",
     "source": "Guardian UK",
-    "title": "Manchester prison stuck in vicious cycle of violence, watchdog warns",
-    "link": "https://www.theguardian.com/society/2026/dec/08/manchester-prison-violence-watchdog-intervention",
-    "summary": "Fresh intervention urged after review finds little progress in tackling high rates of assaults, self-harm and drug use A notorious high-security prison needs another emergency intervention from Whitehall after becoming s",
-    "image": "https://i.guim.co.uk/img/media/b616a26d1936800e76a0a3195eae9a38bb3b0eaf/870_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=e5b05a1dfe090b92689839d1ebd8b7fc",
-    "published": "2026-12-08T00:01:44+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian UK",
     "title": "Government failing to protect homes in England from chronic flooding, green groups say",
     "link": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
     "summary": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050 The government is failing to protect households from chronic flooding, green groups have",
@@ -3719,15 +3727,6 @@
     "summary": "Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the \"black carpet\".",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dee5/live/ed5463b0-f28c-11f1-99b6-a35a62fa4264.jpg",
     "published": "2026-12-07T23:30:17+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian UK",
-    "title": "Ofsted to pause school inspections during Sats and in week before Christmas",
-    "link": "https://www.theguardian.com/education/2026/dec/07/ofsted-school-inspections-during-sats-week-before-christmas-lucy-powell-headteachers",
-    "summary": "Exclusive: Lucy Powell, the education secretary, is expected to set out reforms on Tuesday that will ease pressure on England’s headteachers and rebuild trust School inspections will be banned during Sats tests and in th",
-    "image": "https://i.guim.co.uk/img/media/6f1696d0b861afb90fbed5c2af03b241ce37698a/1277_0_6668_5335/master/6668.jpg?width=140&quality=85&auto=format&fit=max&s=570b262f3d33c7e28574de78d563a173",
-    "published": "2026-12-07T22:30:42+00:00"
    },
    {
     "cat": "nat",
@@ -3815,15 +3814,6 @@
    {
     "cat": "nat",
     "source": "ABC Australia",
-    "title": "Borrowers pay an extra $68m a day after year of rate hikes",
-    "link": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
-    "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
-    "image": "",
-    "published": "2026-12-08T18:00:00+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "ABC Australia",
     "title": "Borrowers should budget for a tough year in 2027",
     "link": "https://www.abc.net.au/news/2026-12-09/should-you-budget-for-further-interest-rate-hikes-in-2027/107473848",
     "summary": "After five interest rate hikes this past year and inflation increasing more than the Reserve Bank would like, here's how to budget for the year ahead.",
@@ -3833,9 +3823,9 @@
    {
     "cat": "nat",
     "source": "ABC Australia",
-    "title": "Time to strip juice of 'health halo', experts say amid new dietary guidelines",
-    "link": "https://www.abc.net.au/news/2026-12-09/fruit-juice-industry-to-fight-new-diet-advice/107460850",
-    "summary": "With sales already down, citrus growers and the beverage industry push back on new dietary guidelines grouping juice with soft drinks.",
+    "title": "Borrowers pay an extra $68m a day after year of rate hikes",
+    "link": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
+    "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals.",
     "image": "",
     "published": "2026-12-08T18:00:00+00:00"
    },
@@ -3851,9 +3841,9 @@
    {
     "cat": "nat",
     "source": "ABC Australia",
-    "title": "The 'death tourism' rule stopping some from dying when they choose",
-    "link": "https://www.abc.net.au/news/2026-12-09/vad-residency-rules/107456510",
-    "summary": "Voluntary assisted dying is legal in all states and territories across Australia, but some people are still struggling to access the procedure due to residency requirements.",
+    "title": "Time to strip juice of 'health halo', experts say amid new dietary guidelines",
+    "link": "https://www.abc.net.au/news/2026-12-09/fruit-juice-industry-to-fight-new-diet-advice/107460850",
+    "summary": "With sales already down, citrus growers and the beverage industry push back on new dietary guidelines grouping juice with soft drinks.",
     "image": "",
     "published": "2026-12-08T18:00:00+00:00"
    },
@@ -3863,6 +3853,15 @@
     "title": "Nvidia scandal still sending shockwaves through China's corridors of power",
     "link": "https://www.abc.net.au/news/2026-12-09/china-shanghai-chen-jining-purge-nvidia-ai-chips-megaspeed/107470104",
     "summary": "The shock purging of a top Chinese official shows how quickly things can go wrong in the race to capitalise on AI technology.",
+    "image": "",
+    "published": "2026-12-08T18:00:00+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC Australia",
+    "title": "The 'death tourism' rule stopping some from dying when they choose",
+    "link": "https://www.abc.net.au/news/2026-12-09/vad-residency-rules/107456510",
+    "summary": "Voluntary assisted dying is legal in all states and territories across Australia, but some people are still struggling to access the procedure due to residency requirements.",
     "image": "",
     "published": "2026-12-08T18:00:00+00:00"
    },
@@ -4457,6 +4456,141 @@
   "PK": [
    {
     "cat": "nat",
+    "source": "Dawn",
+    "title": "Brother of South African killed in Reko Diq attack says terrorists sent hostage video",
+    "link": "https://www.dawn.com/news/2049904/brother-of-south-african-killed-in-reko-diq-attack-says-terrorists-sent-hostage-video",
+    "summary": "Juan Enslin was sending messages to his family in South Africa as gunfire and explosions ripped through Barrick Mining’s Reko Diq copper-gold project, where terrorists launched a deadly attack over the weekend. The 38-ye",
+    "image": "https://i.dawn.com/large/2026/12/082250121e41553.webp",
+    "published": "2026-12-08T18:02:13+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Ali Wazir sentenced to 5 years in jail in case pertaining to 'instigating’ PTM workers",
+    "link": "https://www.dawn.com/news/2049901/ali-wazir-sentenced-to-5-years-in-jail-in-case-pertaining-to-instigating-ptm-workers",
+    "summary": "HYDERABAD: A Jamshoro trial court has sentenced former MNA Ali Wazir of the outlawed Pashtun Tahaffuz Movement (PTM) to five years in a March case accusing him of “abetting and instigating” workers against law enforcemen",
+    "image": "https://i.dawn.com/large/2026/04/030918368150425.webp",
+    "published": "2026-12-08T17:40:25+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged",
+    "link": "https://www.dawn.com/news/2049896/govt-cuts-diesel-price-by-rs4-per-litre-keeps-petrol-price-unchanged",
+    "summary": "The government on Tuesday reduced the price of diesel by Rs4 per litre and kept that of petrol unchanged at Rs315 per litre, according to a notification by the Oil and Gas Regulatory Authority (Ogra). Following the revis",
+    "image": "https://i.dawn.com/large/2022/06/62990811c8aa8.jpg",
+    "published": "2026-12-08T17:31:37+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "US charges person working on behalf of Megaspeed with diverting Nvidia technology to China",
+    "link": "https://www.dawn.com/news/2049902/us-charges-person-working-on-behalf-of-megaspeed-with-diverting-nvidia-technology-to-china",
+    "summary": "The US Justice Department said on Tuesday it had charged a person with conspiring to divert computer servers with Nvidia technology to China, in violation of US export control laws. The department said it had charged Shu",
+    "image": "https://i.dawn.com/large/2026/12/08221432f545335.webp",
+    "published": "2026-12-08T17:16:11+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
+    "link": "https://www.dawn.com/news/2049862/pakistan-airstrike-in-afghanistan-kills-dozens-of-terrorists-including-high-value-targets-linked-to-reko-diq-attack",
+    "summary": "Pakistan successfully targeted a “terrorist planning and facilitation complex” in Afghanistan’s Nimroz province, killing more than three dozen terrorists, including a “few high-value targets”, the information minister sa",
+    "image": "https://i.dawn.com/large/2026/12/08142011d73c988.webp",
+    "published": "2026-12-08T15:38:56+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Senate Secretariat says JUI-F senator detained under MPO has been released",
+    "link": "https://www.dawn.com/news/2049892/senate-secretariat-says-jui-f-senator-detained-under-mpo-has-been-released",
+    "summary": "ISLAMABAD/QUETTA: A statement issued by the Senate Secretariat on Tuesday said that Jamiat Ulema-i-Islam-Fazl’s (JUI-F) Senator Maulana Abdul Wasey, who was detained under the Maintenance of Public Order (MPO) Ordinance,",
+    "image": "https://i.dawn.com/large/2026/12/08201241902dfe7.webp",
+    "published": "2026-12-08T15:31:24+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Apple Pay launches in Pakistan as country moves towards cashless economy",
+    "link": "https://www.dawn.com/news/2049858/apple-pay-launches-in-pakistan-as-country-moves-towards-cashless-economy",
+    "summary": "Apple Pay on Tuesday launched its services in Pakistan, confirmed IT Minister Shaza Fatima Khawaja, describing it as a significant milestone in the country’s digital economy. “Welcome to Pakistan Apple Pay! Glad to see t",
+    "image": "https://i.dawn.com/large/2026/12/0813094134b101f.webp",
+    "published": "2026-12-08T15:14:42+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Joint sitting of Parliament approves resolution for extension of governor's rule in KP amid opposition outcry",
+    "link": "https://www.dawn.com/news/2049855/joint-sitting-of-parliament-approves-resolution-for-extension-of-governors-rule-in-kp-amid-opposition-outcry",
+    "summary": "ISLAMABAD: A joint sitting of Parliament on Tuesday approved a resolution extending governor’s rule in Khyber Pakhtunkhwa amid an outcry from the opposition. The Centre had imposed governor’s rule in the province on Oct",
+    "image": "https://i.dawn.com/large/2026/12/08180723a3e8c2d.webp",
+    "published": "2026-12-08T15:11:51+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Progressive Democrat Alexandria Ocasio-Cortez launches bid to succeed Chuck Schumer in US Senate",
+    "link": "https://www.dawn.com/news/2049886/progressive-democrat-alexandria-ocasio-cortez-launches-bid-to-succeed-chuck-schumer-in-us-senate",
+    "summary": "Progressive US Representative Alexandria Ocasio-Cortez announced on Tuesday that she would run for the US Senate in 2028, seeking to succeed retiring Democratic leader Chuck Schumer in a contest that could help shape the",
+    "image": "https://i.dawn.com/large/2026/12/08185502a096d37.webp",
+    "published": "2026-12-08T14:29:39+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Pakistan expects world support in fight against terrorism, PM tells federal cabinet after Reko Diq attack",
+    "link": "https://www.dawn.com/news/2049859/pakistan-expects-world-support-in-fight-against-terrorism-pm-tells-federal-cabinet-after-reko-diq-attack",
+    "summary": "Prime Minister Shehbaz Sharif on Tuesday said Pakistan expected the international community to “stand fully” with it in the fight against terrorism, as he spoke about the Reko Diq attack during a federal cabinet meeting.",
+    "image": "https://i.dawn.com/large/2026/12/08152436c250fd7.webp",
+    "published": "2026-12-08T14:10:46+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR",
+    "link": "https://www.dawn.com/news/2049883/4-soldiers-martyred-in-exchange-of-fire-with-terrorists-along-pak-afghan-border-in-kurram-ispr",
+    "summary": "Four security personnel were martyred during an exchange of fire with terrorists along the Pak-Afghan border in Khyber Pakhtunkhwa’s Kurram district, the military’s media affairs wing said on Tuesday. Eleven terrorists o",
+    "image": "https://i.dawn.com/large/2026/12/081803462fdff2b.webp",
+    "published": "2026-12-08T13:57:54+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "GTA fever",
+    "link": "https://www.dawn.com/news/2049820/gta-fever",
+    "summary": "OF all the hours I spent playing the infamous action game Call of Duty , the few minutes I remember best took place in an airport. The mission was called ‘No Russian’, and you played as an American undercover agent, embe",
+    "image": "https://i.dawn.com/large/2026/10/140654324dff77f.webp",
+    "published": "2026-12-08T13:44:32+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Bangladesh summons India diplomat over alleged drone incursion",
+    "link": "https://www.dawn.com/news/2049884/bangladesh-summons-india-diplomat-over-alleged-drone-incursion",
+    "summary": "Bangladesh summoned one of New Delhi’s top diplomats in Dhaka on Tuesday over an alleged incursion into its airspace by nine Indian drones. Relations between the two countries have soured since Bangladesh’s former leader",
+    "image": "https://i.dawn.com/large/2026/12/08182941ffcc006.webp",
+    "published": "2026-12-08T13:31:59+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "UK to ban social media for under-16s from May",
+    "link": "https://www.dawn.com/news/2049867/uk-to-ban-social-media-for-under-16s-from-may",
+    "summary": "A UK social media ban for children under 16 is to come into force in May next year, the government has said, as a growing number of countries move to curb young people’s access to the platforms. The ban is to include You",
+    "image": "https://i.dawn.com/large/2026/12/08154414c0db6af.webp",
+    "published": "2026-12-08T10:58:37+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "PCB reopens direct signing window for PSL 12 after franchise push",
+    "link": "https://www.dawn.com/news/2049864/pcb-reopens-direct-signing-window-for-psl-12-after-franchise-push",
+    "summary": "The Pakistan Cricket Board (PCB) has approved additional direct player signings for the eight HBL Pakistan Super League (PSL) franchises ahead of the 12th edition, reversing its earlier decision to restrict each team to",
+    "image": "https://i.dawn.com/large/2026/12/08151235c2517e1.webp",
+    "published": "2026-12-08T10:12:56+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "Express Tribune",
     "title": "PM seeks international help in rooting out terrorism, bringing Reko Diq attackers to justice",
     "link": "https://tribune.com.pk/story/2644574/pm-seeks-international-help-in-rooting-out-terrorism-bringing-reko-diq-attackers-to-justice",
@@ -4475,12 +4609,75 @@
    },
    {
     "cat": "nat",
+    "source": "Dawn",
+    "title": "Govt raises $471m through inaugural rupee-linked bond",
+    "link": "https://www.dawn.com/news/2049851/govt-raises-471m-through-inaugural-rupee-linked-bond",
+    "summary": "ISLAMABAD: Pakistan has raised $471 million (Rs130 billion) through its inaugural rupee-denominated, US dollar-settled bond, Adviser to the Finance Minister Khurram Schehzad announced on Tuesday. “The Ministry of Finance",
+    "image": "https://i.dawn.com/large/2026/04/22072951eb7d30d.webp",
+    "published": "2026-12-08T08:41:40+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "Express Tribune",
     "title": "11 terrorists killed, four soldiers martyred in Kurram operation: ISPR",
     "link": "https://tribune.com.pk/story/2644568/11-terrorists-killed-four-soldiers-martyred-in-kurram-operation-ispr",
     "summary": "PM Shehbaz praises security forces, pays tribute to martyred personnel",
     "image": "",
     "published": "2026-12-08T07:21:52+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "9 dead, 6 injured as vehicle carrying wedding party plunges into ravine in KP's Lower Kohistan",
+    "link": "https://www.dawn.com/news/2049841/9-dead-6-injured-as-vehicle-carrying-wedding-party-plunges-into-ravine-in-kps-lower-kohistan",
+    "summary": "MANSEHRA: A couple was among nine people who died, while six others were seriously injured on Tuesday when a coach carrying members of a wedding party plunged into a deep ravine in the Guloz Banda area of Lower Kohistan.",
+    "image": "https://i.dawn.com/large/2026/12/08120821bb6b8cb.webp",
+    "published": "2026-12-08T07:17:09+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "CDA demolishes boundary walls, structures of Bari Imam House",
+    "link": "https://www.dawn.com/news/2049729/cda-demolishes-boundary-walls-structures-of-bari-imam-house",
+    "summary": "ISLAMABAD: The Capital Development Authority (CDA) on Monday carried out a demolition operation to raze the boundary walls and structures of Bari Imam House as part of its efforts to complete the retrieval of state land",
+    "image": "https://i.dawn.com/large/2019/10/5d9fb5bf90906.jpg",
+    "published": "2026-12-08T05:27:19+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "No change in country’s position on freedoms ranking",
+    "link": "https://www.dawn.com/news/2049787/no-change-in-countrys-position-on-freedoms-ranking",
+    "summary": "KARACHI: The continued criminalisation of activists, repression of protests and targeting of journalists mean that Pakistan’s needle has not moved in the latest ranking of fundamental freedoms across 198 countries and te",
+    "image": "https://i.dawn.com/large/2026/03/140922206d88623.webp",
+    "published": "2026-12-08T05:16:17+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "UN Security Council condemns Reko Diq attack as ‘heinous and cowardly’",
+    "link": "https://www.dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly",
+    "summary": "WASHINGTON: The United Nations Security Council (UNSC) has strongly condemned the terrorist attack on the Reko Diq mining project camp in Balochistan, expressing condolences to the families of the nine people killed in t",
+    "image": "https://i.dawn.com/large/2026/12/0810070095e97e3.jpg",
+    "published": "2026-12-08T05:07:16+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "‘Slow internet’ from today as cable maintenance begins",
+    "link": "https://www.dawn.com/news/2049781/slow-internet-from-today-as-cable-maintenance-begins",
+    "summary": "ISLAMABAD: Trans­w­orld Associates (TWA) cu­­stomers may experience slo­wer internet speeds from Dec 8 to 19 due to repair and maintenance work on one of the company’s submarine internet cables. The company has info­r­me",
+    "image": "https://i.dawn.com/large/2020/10/5f755f774fc8c.jpg",
+    "published": "2026-12-08T04:59:10+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "High energy costs, expensive financing hit export growth",
+    "link": "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth",
+    "summary": "ISLAMABAD: The Ministry of Commerce has informed the National Assembly Standing Committee on Finance that high energy costs and expensive financing remain major impediments to export growth, prompting lawmakers to call f",
+    "image": "https://i.dawn.com/large/2021/08/610f593c86e00.jpg",
+    "published": "2026-12-08T04:44:34+00:00"
    },
    {
     "cat": "nat",
@@ -4493,12 +4690,57 @@
    },
    {
     "cat": "nat",
+    "source": "Dawn",
+    "title": "Ruckus in Sindh Assembly after move to table resolution against ‘Sindhudesh’ denied",
+    "link": "https://www.dawn.com/news/2049751/ruckus-in-sindh-assembly-after-move-to-table-resolution-against-sindhudesh-denied",
+    "summary": "• Noisy protest by MQM-P members forces speaker to put off sitting in half hour • Muttahida alleges national flag, Quaid monument desecrated under patronage of ‘pro-Sindhudesh parties’ • Minister Nasir Shah says those ac",
+    "image": "https://i.dawn.com/large/2026/05/26034527d699251.webp",
+    "published": "2026-12-08T04:18:02+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "Express Tribune",
     "title": "Pakistan calls to address root causes of Rohingya Muslim displacement",
     "link": "https://tribune.com.pk/story/2644542/pakistan-calls-to-address-root-causes-of-rohingya-muslim-displacement",
     "summary": "Envoy says citizenship pathways, safety, equal rights in Myanmar essential for safe, dignified, voluntary repatriation",
     "image": "",
     "published": "2026-12-08T03:58:05+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Belgian prisoner escapes after swapping clothes with daughter",
+    "link": "https://www.dawn.com/news/2049765/belgian-prisoner-escapes-after-swapping-clothes-with-daughter",
+    "summary": "BRUSSELS: A Belgian prisoner serving 30 years for murder escaped from jail by swapping clothes with her 15-year-old daughter and slipping past the guards, authorities said on Monday. Jessica Lancini pulled off the specta",
+    "image": "https://i.dawn.com/large/2026/12/080807339b55557.webp",
+    "published": "2026-12-08T03:08:20+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Poonch sit-in ended with ‘no strings attached’: AJK PM",
+    "link": "https://www.dawn.com/news/2049771/poonch-sit-in-ended-with-no-strings-attached-ajk-pm",
+    "summary": "MUZAFFARABAD: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gilani on Monday said no terms and conditions had been agr­e­ed upon with the proscribed Jammu Kashmir Joint Awami Action Committee (JAAC) to bring an en",
+    "image": "https://i.dawn.com/large/2026/08/28155842f463500.webp",
+    "published": "2026-12-08T02:32:54+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "FCC eyes provincial expansion by mid-2027 as caseload mounts",
+    "link": "https://www.dawn.com/news/2049772/fcc-eyes-provincial-expansion-by-mid-2027-as-caseload-mounts",
+    "summary": "• Permanent registries planned to spare litigants travel to Islamabad • Govt earmarks plot for FCC’s own building ISLAMABAD: The Fed­eral Constitutional Court (FCC) is set to expand its operations to all four provinces b",
+    "image": "https://i.dawn.com/large/2026/05/050823079e84dc1.webp",
+    "published": "2026-12-08T02:31:04+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Dawn",
+    "title": "Over 90 Pindi police officials face departmental action",
+    "link": "https://www.dawn.com/news/2049713/over-90-pindi-police-officials-face-departmental-action",
+    "summary": "RAWALPINDI: The Rawalpindi police have taken departmental action against 91 officials for serious negligence, links with criminal elements and corruption, with 29 personnel dismissed from service and nine demoted as part",
+    "image": "https://i.dawn.com/large/2026/05/2708374452042a4.webp",
+    "published": "2026-12-08T01:11:33+00:00"
    },
    {
     "cat": "nat",
@@ -4675,6 +4917,15 @@
    },
    {
     "cat": "nat",
+    "source": "Vanguard",
+    "title": "Taribo West: Lagos AG, Pedro denies wrongdoing, describes video as defamatory",
+    "link": "https://www.vanguardngr.com/2026/12/taribo-west-lagos-ag-pedro-denies-wrongdoing-describes-video-as-defamatory/",
+    "summary": "By Henry Ojelu Lagos State Attorney-General and Commissioner for Justice, Lawal Pedro, SAN, has denied wrongdoing in the land ownership dispute involving former Super Eagles defender, Taribo West, describing a trending v",
+    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2015/04/Taribo.jpg",
+    "published": "2026-12-08T18:09:28+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "Punch",
     "title": "Lagos West: Salu-Hundeyin vows to sustain Adebule’s legacy, prioritise youth welfare",
     "link": "https://punchng.com/lagos-west-salu-hundeyin-vows-to-sustain-adebules-legacy-prioritise-youth-welfare/?utm_source=rss.punchng.com&utm_medium=web",
@@ -4690,6 +4941,15 @@
     "summary": "SERAP says it will appeal to the Supreme Court after the Court of Appeal upheld a N100m defamation award in a suit filed by two DSS officials. Read More: https://punchng.com/n100m-defamation-judgment-serap-heads-to-supre",
     "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
     "published": "2026-12-08T18:06:56+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Vanguard",
+    "title": "Aiyedatiwa hails Tinubu over State Police Law",
+    "link": "https://www.vanguardngr.com/2026/12/aiyedatiwa-hails-tinubu-over-state-police-law/",
+    "summary": "Governor says Amotekun demonstrates effectiveness of state policing By Dayo Johnson, Akure Ondo State Governor, Lucky Aiyedatiwa, has commended President Bola Tinubu for signing the constitutional amendment establishing",
+    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/04/Gov.-Aiyedatiwa.jpeg",
+    "published": "2026-12-08T18:05:16+00:00"
    },
    {
     "cat": "nat",
@@ -4726,6 +4986,15 @@
     "summary": "Tinubu, represented by Shettima, pledged Ajaokuta Steel revival, River Niger dredging to Warri and 200 engineers at the APC campaign rally in Lokoja, Kogi. Read More: https://punchng.com/2027-tinubu-pledges-ajaokuta-stee",
     "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
     "published": "2026-12-08T17:59:22+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Vanguard",
+    "title": "‎Tinubu departs Abuja Wednesday to attend G20 leaders summit in Miami, Florida, USA",
+    "link": "https://www.vanguardngr.com/2026/12/tinubu-departs-abuja-wednesday-to-attend-g20-leaders-summit-in-miami-florida-usa/",
+    "summary": "PRESIDENT Bola Tinubu will depart Abuja on Wednesday, 9 December, for the 21st G20 Leaders' Summit in Miami, Florida, United States of America. The post ‎Tinubu departs Abuja Wednesday to attend G20 leaders summit in Mia",
+    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/08/Tinubu-jet.webp",
+    "published": "2026-12-08T17:59:00+00:00"
    },
    {
     "cat": "nat",
@@ -4987,33 +5256,6 @@
     "summary": "By Kingsley Omonobi The Minister of Defence, General Christopher Gwabin Musa (retd.), has charged newly promoted Air Vice Marshals (AVMs) of the Nigerian Air Force (NAF) to demonstrate professionalism, discipline and pur",
     "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-1.19.18-PM.jpeg",
     "published": "2026-12-08T17:07:02+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Vanguard",
-    "title": "2027: ADC vows education emergency, bans kickbacks, vote-buying",
-    "link": "https://www.vanguardngr.com/2026/12/2027-adc-vows-education-emergency-bans-kickbacks-vote-buying/",
-    "summary": "By Luminous Jannamike ABUJA — The African Democratic Congress (ADC) has promised to declare a national emergency in education, introduce a funding system that guarantees every Nigerian child educational support and prohi",
-    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/05/ADC.png",
-    "published": "2026-12-08T17:05:56+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Vanguard",
-    "title": "NDLEA dismantles Enugu meth lab, evacuates 7,000kg chemicals",
-    "link": "https://www.vanguardngr.com/2026/12/ndlea-dismantles-enugu-meth-lab-evacuates-7000kg-chemicals/",
-    "summary": "y Kingsley Omonobi The National Drug Law Enforcement Agency (NDLEA) has dismantled an industrial-scale methamphetamine laboratory in Emene, Enugu State, evacuating 1,512kg of methamphetamine and 6.68 tonnes of precursor",
-    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-2.42.14-PM-1024x683.jpeg",
-    "published": "2026-12-08T17:04:09+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Vanguard",
-    "title": "IGP deploys four additional police units to Plateau",
-    "link": "https://www.vanguardngr.com/2026/12/igp-deploys-four-additional-police-units-to-plateau/",
-    "summary": "By Kingsley Omonobi The Inspector-General of Police, Olatunji Disu, has ordered the deployment of four additional police units to communities affected by the recent attacks in Gashish District, Barkin Ladi Local Governme",
-    "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/11/IGP-Disu.jpg",
-    "published": "2026-12-08T17:03:17+00:00"
    },
    {
     "cat": "nat",
@@ -5362,10 +5604,10 @@
    {
     "cat": "nat",
     "source": "IOL",
-    "title": "Judge Motha’s resignation sparks outrage as various organisations demand judicial transformation",
-    "link": "https://iol.co.za/news/south-africa/2026-12-08-judge-mothas-resignation-sparks-outrage-as-various-organisations-demand-judicial-transformation/",
-    "summary": "Judge Mandlenkosi Motha’s planned departure after a reprimand over comments on the lack of African advocates in a B-BBEE case has prompted support from the BLA, EFF and AZAPO.",
-    "image": "https://iol-prod.appspot.com/image/b242322b116ed6465e7e66ee53044e4574ad73a0",
+    "title": "Mossel Bay vet’s embryo work cannot save him from restraint of trade",
+    "link": "https://iol.co.za/business/jobs/2026-12-08-mossel-bay-vets-embryo-work-cannot-save-him-from-restraint-of-trade/",
+    "summary": "The Western Cape High Court has dismissed Mossel Bay veterinarian Dr Reinhardt Venter’s appeal against enforcement of a restraint of trade barring him from large-animal work, and ordered him to pay the costs.",
+    "image": "https://iol-prod.appspot.com/image/66bc933b83452375fee5492c6a5cb77bc4cb4f0c",
     "published": "2026-12-08T03:50:00+00:00"
    },
    {
@@ -5380,10 +5622,10 @@
    {
     "cat": "nat",
     "source": "IOL",
-    "title": "Mossel Bay vet’s embryo work cannot save him from restraint of trade",
-    "link": "https://iol.co.za/business/jobs/2026-12-08-mossel-bay-vets-embryo-work-cannot-save-him-from-restraint-of-trade/",
-    "summary": "The Western Cape High Court has dismissed Mossel Bay veterinarian Dr Reinhardt Venter’s appeal against enforcement of a restraint of trade barring him from large-animal work, and ordered him to pay the costs.",
-    "image": "https://iol-prod.appspot.com/image/66bc933b83452375fee5492c6a5cb77bc4cb4f0c",
+    "title": "Judge Motha’s resignation sparks outrage as various organisations demand judicial transformation",
+    "link": "https://iol.co.za/news/south-africa/2026-12-08-judge-mothas-resignation-sparks-outrage-as-various-organisations-demand-judicial-transformation/",
+    "summary": "Judge Mandlenkosi Motha’s planned departure after a reprimand over comments on the lack of African advocates in a B-BBEE case has prompted support from the BLA, EFF and AZAPO.",
+    "image": "https://iol-prod.appspot.com/image/b242322b116ed6465e7e66ee53044e4574ad73a0",
     "published": "2026-12-08T03:50:00+00:00"
    },
    {
