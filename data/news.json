@@ -1,8 +1,9 @@
 {
- "generated_at": "2026-12-27T23:46:35+00:00",
+ "generated_at": "2026-12-28T00:05:40+00:00",
  "failed_sources": [
   "VentureBeat AI",
   "LangChain Blog",
+  "Hacker News (AI Tech)",
   "ESPN"
  ],
  "countries": {
@@ -21,7 +22,7 @@
    "source": "Hacker News",
    "title": "Anthropic engineer argues Claude should have conditional lethal authority",
    "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
-   "summary": "50 points · 27 comments on Hacker News · x.com",
+   "summary": "55 points · 41 comments on Hacker News · x.com",
    "image": "",
    "published": "2026-12-27T23:05:55+00:00"
   },
@@ -30,7 +31,7 @@
    "source": "Hacker News",
    "title": "My framework for AI-free game dev",
    "link": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
-   "summary": "26 points · 7 comments on Hacker News · joelotter.com",
+   "summary": "26 points · 8 comments on Hacker News · joelotter.com",
    "image": "",
    "published": "2026-12-27T22:34:42+00:00"
   },
@@ -48,7 +49,7 @@
    "source": "Hacker News",
    "title": "US AI Compute to More Than Quintuple by 2028",
    "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-   "summary": "45 points · 42 comments on Hacker News · apollo.com",
+   "summary": "54 points · 45 comments on Hacker News · apollo.com",
    "image": "",
    "published": "2026-12-27T21:24:28+00:00"
   },
@@ -75,7 +76,7 @@
    "source": "Hacker News",
    "title": "AI debt insurance cost surges to record level",
    "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "summary": "143 points · 75 comments on Hacker News · ft.com",
+   "summary": "148 points · 81 comments on Hacker News · ft.com",
    "image": "",
    "published": "2026-12-27T19:28:49+00:00"
   },
@@ -84,7 +85,7 @@
    "source": "Hacker News",
    "title": "Things AI won't do in 2027",
    "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-   "summary": "94 points · 91 comments on Hacker News · arnoldkling.substack.com",
+   "summary": "96 points · 92 comments on Hacker News · arnoldkling.substack.com",
    "image": "",
    "published": "2026-12-27T19:18:59+00:00"
   },
@@ -111,7 +112,7 @@
    "source": "Hacker News",
    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "summary": "166 points · 187 comments on Hacker News · deepmind.google",
+   "summary": "166 points · 188 comments on Hacker News · deepmind.google",
    "image": "",
    "published": "2026-12-27T15:01:07+00:00"
   },
@@ -129,7 +130,7 @@
    "source": "Hacker News",
    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "summary": "332 points · 261 comments on Hacker News · epoch.ai",
+   "summary": "338 points · 265 comments on Hacker News · epoch.ai",
    "image": "",
    "published": "2026-12-27T13:29:24+00:00"
   },
@@ -156,7 +157,7 @@
    "source": "Hacker News",
    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "link": "https://www.nippon.com/en/articles/-/58275",
-   "summary": "488 points · 246 comments on Hacker News · nippon.com",
+   "summary": "493 points · 247 comments on Hacker News · nippon.com",
    "image": "",
    "published": "2026-12-27T09:16:39+00:00"
   },
@@ -282,7 +283,7 @@
    "source": "Hacker News",
    "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
    "link": "https://github.com/MuhammadSadiyev/zllm",
-   "summary": "29 points · 3 comments on Hacker News · github.com",
+   "summary": "30 points · 3 comments on Hacker News · github.com",
    "image": "",
    "published": "2026-12-26T20:11:08+00:00"
   },
@@ -336,7 +337,7 @@
    "source": "Hacker News",
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "summary": "1166 points · 463 comments on Hacker News · epoch.ai",
+   "summary": "1167 points · 463 comments on Hacker News · epoch.ai",
    "image": "",
    "published": "2026-12-26T16:19:19+00:00"
   },
@@ -345,7 +346,7 @@
    "source": "Hacker News",
    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
    "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-   "summary": "272 points · 147 comments on Hacker News · futurism.com",
+   "summary": "273 points · 147 comments on Hacker News · futurism.com",
    "image": "",
    "published": "2026-12-26T15:20:23+00:00"
   },
@@ -560,15 +561,6 @@
  "aitech": [
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-   "link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
-   "summary": "50 points · 27 comments on Hacker News · x.com",
-   "image": "",
-   "published": "2026-12-27T23:05:55+00:00"
-  },
-  {
-   "cat": "aitech",
    "source": "TechCrunch AI",
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
@@ -596,84 +588,12 @@
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "link": "http://chunkofcoal.com/posts/gpu-json/",
-   "summary": "416 points · 82 comments on Hacker News · chunkofcoal.com",
-   "image": "",
-   "published": "2026-12-27T16:51:00+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "summary": "166 points · 187 comments on Hacker News · deepmind.google",
-   "image": "",
-   "published": "2026-12-27T15:01:07+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Rust's LLM policy doesn't work",
-   "link": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-   "summary": "28 points · 63 comments on Hacker News · txt.ltdk.xyz",
-   "image": "",
-   "published": "2026-12-27T14:29:52+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "What Did We Get Stuck in Our Rectums Last Year?",
-   "link": "https://defector.com/what-did-we-get-stuck-in-our-rectums-last-year-2026",
-   "summary": "17 points · 0 comments on Hacker News · defector.com",
-   "image": "",
-   "published": "2026-12-27T11:39:11+00:00"
-  },
-  {
-   "cat": "aitech",
    "source": "MarkTechPost",
    "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
    "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
    "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compar",
    "image": "",
    "published": "2026-12-27T10:47:20+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Full Birch and Swinnerton-Dyer Conjecture",
-   "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-   "summary": "103 points · 27 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-27T10:10:21+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: OpenSurgery – practice surgery in your browser",
-   "link": "https://www.opensurgery.com",
-   "summary": "19 points · 17 comments on Hacker News · opensurgery.com",
-   "image": "",
-   "published": "2026-12-27T09:53:54+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
-   "link": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-   "summary": "26 points · 5 comments on Hacker News · youtube.com",
-   "image": "",
-   "published": "2026-12-27T09:10:31+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "OpenAI proves the non-rank part of BSD as well",
-   "link": "https://github.com/openai/math/blob/main/CONTENTS.md",
-   "summary": "20 points · 5 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-27T07:32:47+00:00"
   },
   {
    "cat": "aitech",
@@ -686,273 +606,12 @@
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Big Tech's Worst Nightmare Is a Lawyer from New Mexico",
-   "link": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
-   "summary": "18 points · 3 comments on Hacker News · wsj.com",
-   "image": "",
-   "published": "2026-12-27T06:04:37+00:00"
-  },
-  {
-   "cat": "aitech",
    "source": "MarkTechPost",
    "title": "Meet Orion: A New Superhuman Optimization Software",
    "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
    "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orio",
    "image": "",
    "published": "2026-12-27T05:43:54+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "summary": "139 points · 68 comments on Hacker News · intel.com",
-   "image": "",
-   "published": "2026-12-27T04:46:00+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-   "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-   "summary": "110 points · 10 comments on Hacker News · tianxingwu.github.io",
-   "image": "",
-   "published": "2026-12-27T04:36:46+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Parrot – Find tests that pass without testing anything",
-   "link": "https://github.com/ghassan-gaidi/parrot",
-   "summary": "47 points · 18 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-27T04:11:48+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Nvidia GPUs and foundation models are obsolete",
-   "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
-   "summary": "24 points · 23 comments on Hacker News · momandpop.network",
-   "image": "",
-   "published": "2026-12-27T02:36:47+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: An ESP32 Car Gauge",
-   "link": "https://github.com/zhengnanli/round-gauge",
-   "summary": "68 points · 30 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-27T02:35:48+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-   "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-   "summary": "77 points · 17 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-27T02:28:47+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Seagate Destroyed My Limited Edition Cyberpunk SSD, Refuse Any Compensation",
-   "link": "https://www.reddit.com/r/pcmasterrace/comments/1ykzg1h/seagate_destroyed_my_limited_edition_cyberpunk/",
-   "summary": "23 points · 7 comments on Hacker News · reddit.com",
-   "image": "",
-   "published": "2026-12-27T02:07:54+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Query Git with SQL",
-   "link": "https://github.com/patrickdevivo/askgit",
-   "summary": "25 points · 0 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-27T00:53:49+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Moved from Vercel to Cloudflare, went from $1000 to $49",
-   "link": "https://twitter.com/johnrush/status/2136498056757473583",
-   "summary": "27 points · 11 comments on Hacker News · twitter.com",
-   "image": "",
-   "published": "2026-12-26T23:42:34+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "US bill would require identity checks to download certain AI models",
-   "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "summary": "136 points · 73 comments on Hacker News · biometricupdate.com",
-   "image": "",
-   "published": "2026-12-26T23:38:35+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Windows to get real NVMe support",
-   "link": "https://www.osnews.com/story/147193/windows-to-finally-get-real-nvme-support/",
-   "summary": "34 points · 7 comments on Hacker News · osnews.com",
-   "image": "",
-   "published": "2026-12-26T22:38:20+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-   "summary": "195 points · 44 comments on Hacker News · lesswrong.com",
-   "image": "",
-   "published": "2026-12-26T21:18:28+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Embrace the suck",
-   "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
-   "summary": "86 points · 134 comments on Hacker News · arslan.io",
-   "image": "",
-   "published": "2026-12-26T21:16:53+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-   "link": "https://github.com/RavenscarAI/WholeChip",
-   "summary": "22 points · 5 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-26T21:03:07+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "I regret my website redesign (2022)",
-   "link": "https://mtlynch.io/tinypilot-redesign/",
-   "summary": "22 points · 6 comments on Hacker News · mtlynch.io",
-   "image": "",
-   "published": "2026-12-26T20:59:48+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "UK Pirate Radio – Archive of British pirate radio stations",
-   "link": "https://ukpirateradio.co.uk/",
-   "summary": "242 points · 95 comments on Hacker News · ukpirateradio.co.uk",
-   "image": "",
-   "published": "2026-12-26T20:44:20+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "C/C++: Faster Than Light Compiler",
-   "link": "https://rysana.com/ftlc",
-   "summary": "212 points · 174 comments on Hacker News · rysana.com",
-   "image": "",
-   "published": "2026-12-26T20:23:20+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
-   "link": "https://github.com/MuhammadSadiyev/zllm",
-   "summary": "29 points · 3 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-26T20:11:08+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "A C++ compiler that is 40 times faster than GCC",
-   "link": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
-   "summary": "28 points · 13 comments on Hacker News · lemire.me",
-   "image": "",
-   "published": "2026-12-26T19:01:49+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
-   "link": "https://nycoverworld.volkopat.me",
-   "summary": "23 points · 11 comments on Hacker News · nycoverworld.volkopat.me",
-   "image": "",
-   "published": "2026-12-26T18:58:43+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-   "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-   "summary": "68 points · 14 comments on Hacker News · surgehq.ai",
-   "image": "",
-   "published": "2026-12-26T17:32:50+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "My blog does not have DNSSEC any more",
-   "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-   "summary": "104 points · 85 comments on Hacker News · ralfj.de",
-   "image": "",
-   "published": "2026-12-26T16:48:44+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "How BART (Balanced Routing Tables) works",
-   "link": "https://gaissmai.github.io/bart/",
-   "summary": "64 points · 27 comments on Hacker News · gaissmai.github.io",
-   "image": "",
-   "published": "2026-12-26T16:00:24+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "If using Opus 5.6, check your projects and skills with a different provider",
-   "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "summary": "622 points · 322 comments on Hacker News · reddit.com",
-   "image": "",
-   "published": "2026-12-26T15:33:02+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-   "link": "https://github.com/CyberTofue/Superintelligence-1",
-   "summary": "246 points · 159 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-26T15:29:30+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-   "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-   "summary": "272 points · 147 comments on Hacker News · futurism.com",
-   "image": "",
-   "published": "2026-12-26T15:20:23+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-   "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-   "summary": "171 points · 114 comments on Hacker News · tomshardware.com",
-   "image": "",
-   "published": "2026-12-26T14:19:02+00:00"
-  },
-  {
-   "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: Last Page",
-   "link": "https://last-page-game.vercel.app",
-   "summary": "39 points · 20 comments on Hacker News · last-page-game.vercel.app",
-   "image": "",
-   "published": "2026-12-26T14:18:15+00:00"
   },
   {
    "cat": "aitech",
@@ -965,141 +624,276 @@
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-   "link": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "summary": "252 points · 67 comments on Hacker News · github.com",
+   "source": "TechCrunch AI",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
    "image": "",
-   "published": "2026-12-26T10:26:18+00:00"
+   "published": "2026-12-24T22:32:42+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "summary": "215 points · 228 comments on Hacker News · science.org",
+   "source": "TechCrunch AI",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "image": "",
-   "published": "2026-12-26T06:21:09+00:00"
+   "published": "2026-12-24T15:00:00+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "OpenPOL: An open project to build an AI that belongs to everyone",
-   "link": "https://github.com/openpol-world/openpol",
-   "summary": "16 points · 3 comments on Hacker News · github.com",
+   "source": "MarkTechPost",
+   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+   "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money",
    "image": "",
-   "published": "2026-12-26T05:06:00+00:00"
+   "published": "2026-12-24T13:59:18+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-   "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-   "summary": "91 points · 106 comments on Hacker News · artificialanalysis.ai",
+   "source": "The Verge AI",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and",
    "image": "",
-   "published": "2026-12-26T01:55:21+00:00"
+   "published": "2026-12-24T10:50:37+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "summary": "368 points · 87 comments on Hacker News · michiganmedicine.org",
+   "source": "MarkTechPost",
+   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+   "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+   "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Go",
    "image": "",
-   "published": "2026-12-26T00:31:37+00:00"
+   "published": "2026-12-24T06:45:15+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Bash is the only tool a coding agent needs",
-   "link": "https://ytimesy.com/blog/bash-only",
-   "summary": "116 points · 117 comments on Hacker News · ytimesy.com",
+   "source": "MarkTechPost",
+   "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+   "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+   "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red",
    "image": "",
-   "published": "2026-12-26T00:25:10+00:00"
+   "published": "2026-12-24T06:13:54+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Evil Attractor States in LLMs",
-   "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "summary": "253 points · 172 comments on Hacker News · lesswrong.com",
+   "source": "TechCrunch AI",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
    "image": "",
-   "published": "2026-12-25T23:17:07+00:00"
+   "published": "2026-12-23T18:51:10+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-   "link": "https://github.com/italianconcerto/roguelm",
-   "summary": "95 points · 16 comments on Hacker News · github.com",
-   "image": "",
-   "published": "2026-12-25T17:48:18+00:00"
+   "source": "Ars Technica AI",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+   "published": "2026-12-23T17:22:03+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-   "link": "https://github.com/ErikHellman/kiri/",
-   "summary": "61 points · 61 comments on Hacker News · github.com",
+   "source": "The Verge AI",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear",
    "image": "",
-   "published": "2026-12-25T17:15:56+00:00"
+   "published": "2026-12-23T16:24:01+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-   "link": "https://rejigged.app/",
-   "summary": "91 points · 26 comments on Hacker News · rejigged.app",
+   "source": "The Verge AI",
+   "title": "Claude is refusing to do a ton of math now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throt",
    "image": "",
-   "published": "2026-12-25T16:49:28+00:00"
+   "published": "2026-12-23T15:30:08+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "I think I suffer from what I'd call AGI nihilism",
-   "link": "https://twitter.com/nicbstme/status/2135928039590805633",
-   "summary": "59 points · 121 comments on Hacker News · twitter.com",
+   "source": "OpenAI News",
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "image": "",
-   "published": "2026-12-25T16:47:52+00:00"
+   "published": "2026-12-23T00:00:00+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-   "link": "https://github.com/cr0sh/leo-public",
-   "summary": "45 points · 8 comments on Hacker News · github.com",
+   "source": "OpenAI News",
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "image": "",
-   "published": "2026-12-25T16:15:17+00:00"
+   "published": "2026-12-23T00:00:00+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-   "link": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
-   "summary": "27 points · 21 comments on Hacker News · szymkowiak.fr",
+   "source": "TechCrunch AI",
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
    "image": "",
-   "published": "2026-12-25T16:13:28+00:00"
+   "published": "2026-12-22T20:43:51+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "After self-hosting my email for 23 years I have thrown in the towel (2022)",
-   "link": "https://cfenollosa.com/blog/after-self-hosting-my-email-for-twenty-three-years-i-have-thrown-in-the-towel-the-oligopoly-has-won.html",
-   "summary": "32 points · 3 comments on Hacker News · cfenollosa.com",
+   "source": "OpenAI News",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "image": "",
-   "published": "2026-12-25T15:54:48+00:00"
+   "published": "2026-12-22T19:00:00+00:00"
   },
   {
    "cat": "aitech",
-   "source": "Hacker News",
-   "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
-   "link": "https://twitter.com/MistralAI/status/2136113685974421903",
-   "summary": "41 points · 10 comments on Hacker News · twitter.com",
+   "source": "TechCrunch AI",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
    "image": "",
-   "published": "2026-12-25T15:36:31+00:00"
+   "published": "2026-12-22T16:41:50+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "GitHub Blog AI",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+   "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png",
+   "published": "2026-12-22T16:00:00+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "OpenAI News",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "image": "",
+   "published": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "OpenAI News",
+   "title": "Opening an OpenAI Office in Canada",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "image": "",
+   "published": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "NVIDIA Developer",
+   "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+   "link": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
+   "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-tech-blog-post-training-vlm-csi-nemotron-600x338-5983241.gif",
+   "published": "2026-12-21T21:03:59+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "Hugging Face Blog",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-21T18:12:39+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "NVIDIA Developer",
+   "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+   "link": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+   "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+   "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/image3-2-768x432.png",
+   "published": "2026-12-21T18:00:31+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "GitHub Blog AI",
+   "title": "Highlights from Git 2.98",
+   "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on",
+   "image": "",
+   "published": "2026-12-21T17:30:16+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "Hugging Face Blog",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": "",
+   "image": "",
+   "published": "2026-12-21T17:08:49+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "Google AI Blog",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+   "published": "2026-12-21T16:00:00+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "GitHub Blog AI",
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+   "image": "",
+   "published": "2026-12-21T16:00:00+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "OpenAI News",
+   "title": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "image": "",
+   "published": "2026-12-21T14:00:00+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "OpenAI News",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "image": "",
+   "published": "2026-12-21T06:00:00+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "OpenAI News",
+   "title": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "image": "",
+   "published": "2026-12-21T05:44:00+00:00"
+  },
+  {
+   "cat": "aitech",
+   "source": "MarkTechPost",
+   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+   "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+   "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect R",
+   "image": "",
+   "published": "2026-12-21T04:24:45+00:00"
   }
  ],
  "intl": [
+  {
+   "cat": "intl",
+   "source": "The Guardian World",
+   "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+   "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season befo",
+   "image": "https://i.guim.co.uk/img/media/1eba36fe1929361c90668a7f36d77ac54d921e32/61_0_1149_919/master/1149.jpg?width=140&quality=85&auto=format&fit=max&s=df4755f222e32bafa3a5b19e92b8d1bd",
+   "published": "2026-12-27T23:39:54+00:00"
+  },
   {
    "cat": "intl",
    "source": "Al Jazeera",
@@ -1159,7 +953,7 @@
    "source": "The Guardian World",
    "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
    "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-   "summary": "Exit polls give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election,",
+   "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election",
    "image": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=140&quality=85&auto=format&fit=max&s=5056366a9a2b73cb916accda1da99ab3",
    "published": "2026-12-27T22:33:48+00:00"
   },
@@ -1630,18 +1424,18 @@
    "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg",
    "published": "2026-12-27T10:00:00+00:00"
-  },
-  {
-   "cat": "intl",
-   "source": "BBC World",
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-   "published": "2026-12-27T09:18:03+00:00"
   }
  ],
  "sports": [
+  {
+   "cat": "sports",
+   "source": "BBC Sport",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png",
+   "published": "2026-12-27T23:56:04+00:00"
+  },
   {
    "cat": "sports",
    "source": "BBC Sport",
@@ -1658,7 +1452,7 @@
    "link": "https://www.theguardian.com/sport/live/2026/dec/28/australia-v-new-zealand-third-test-boxing-day-three-cricket-mcg-live-updates",
    "summary": "Updates from the Boxing Day Test at the MCG Get our cricket newsletter The Spin | Get in touch with an email 49th over: New Zealand 120-4 (Ravindra 25, Mitchell 9) Cummins with the Members Stand behind him. Keeper back.",
    "image": "https://i.guim.co.uk/img/media/b1d13b101b012ba98a71ae1b452d4b064635be23/508_0_4358_3486/master/4358.jpg?width=140&quality=85&auto=format&fit=max&s=4a40b269249769eb0235a41aae7dfd8e",
-   "published": "2026-12-27T23:38:46+00:00"
+   "published": "2026-12-27T23:44:35+00:00"
   },
   {
    "cat": "sports",
@@ -1702,7 +1496,7 @@
    "title": "Littler continues title charge after Greaves makes Ally Pally history",
    "link": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
    "summary": "Beau Greaves made more history at the World Darts Championship, as Luke Littler continued his title charge and Martin Schindler produced nine-dart magic at Alexandra Palace.",
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-littler-world-darts-championship_7438971.jpg?20261220224402",
+   "image": "https://e0.365dm.com/26/12/1920x1080/skysports-beau-greaves-luke-littler_7442787.jpg?20261227235205",
    "published": "2026-12-27T23:05:00+00:00"
   },
   {
@@ -1770,10 +1564,19 @@
   },
   {
    "cat": "sports",
+   "source": "Sky Sports",
+   "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+   "link": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+   "summary": "The top stories and transfer rumours from Monday's newspapers...",
+   "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+   "published": "2026-12-27T22:00:00+00:00"
+  },
+  {
+   "cat": "sports",
    "source": "Guardian Sport",
    "title": "NFL roundup: Ravens top Browns in OT; Dolphins’ doink helps No 1 pick odds",
    "link": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
-   "summary": "Cleveland’s playoff hopes take hit against Baltimore Miami lose to Chargers in battle of NFL’s worst Jets backup Klubnik steps up to thrash Patriots Panthers spoil Howard’s debut as Steelers QB Tyler Loop kicked a 44-yar",
+   "summary": "Cleveland’s playoff hopes take hit against Baltimore Miami lose to Chargers in battle of NFL’s worst Jets backup Klubnik steps up to thrash Patriots Panthers spoil Howard’s debut as Steelers QB As poorly as they’ve playe",
    "image": "https://i.guim.co.uk/img/media/8e52e6d5f114dac0e863eaf3fcd0a3589fe22099/582_0_4796_3837/master/4796.jpg?width=140&quality=85&auto=format&fit=max&s=4c45c5b56fe406697dc235c0b182c664",
    "published": "2026-12-27T21:59:58+00:00"
   },
@@ -2163,24 +1966,6 @@
    "summary": "It was a remarkable turnaround for Punjab, who had spent much of the opening half defending against an Odisha side that created several clear opportunities.",
    "image": "https://static.toiimg.com/photo/msid-137089159,imgsize-222610.cms",
    "published": "2026-12-27T17:58:24+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "BBC Sport",
-   "title": "Exeter seal dramatic win over Saracens in Prem",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-   "summary": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ab/live/9fbc7c60-0217-11f2-bd56-651598cca0c5.jpg",
-   "published": "2026-12-27T17:58:20+00:00"
-  },
-  {
-   "cat": "sports",
-   "source": "The Hindu Sport",
-   "title": "New Zealand 109-3 with third Test against Australia on knife edge",
-   "link": "https://www.thehindu.com/sport/cricket/new-zealand-109-3-with-third-test-against-australia-on-knife-edge/article71862851.ece",
-   "summary": "At stumps, the visitors were 109-3 with Rachin Ravindra on 23 and nightwatchman Michael Rae not out on five as they chase the hosts' first innings 228",
-   "image": "https://th-i.thgim.com/public/incoming/l9bdok/article71862906.ece/alternates/LANDSCAPE_1200/Australia_New_Zealand_Cricket_92314.jpg",
-   "published": "2026-12-27T17:58:06+00:00"
   }
  ],
  "national": {
@@ -2750,7 +2535,7 @@
     "source": "Guardian US",
     "title": "NFL roundup: Ravens top Browns in OT; Dolphins’ doink helps No 1 pick odds",
     "link": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
-    "summary": "Cleveland’s playoff hopes take hit against Baltimore Miami lose to Chargers in battle of NFL’s worst Jets backup Klubnik steps up to thrash Patriots Panthers spoil Howard’s debut as Steelers QB Tyler Loop kicked a 44-yar",
+    "summary": "Cleveland’s playoff hopes take hit against Baltimore Miami lose to Chargers in battle of NFL’s worst Jets backup Klubnik steps up to thrash Patriots Panthers spoil Howard’s debut as Steelers QB As poorly as they’ve playe",
     "image": "https://i.guim.co.uk/img/media/8e52e6d5f114dac0e863eaf3fcd0a3589fe22099/582_0_4796_3837/master/4796.jpg?width=140&quality=85&auto=format&fit=max&s=4c45c5b56fe406697dc235c0b182c664",
     "published": "2026-12-27T21:59:58+00:00"
    },
@@ -3162,6 +2947,15 @@
    {
     "cat": "nat",
     "source": "ABC News US",
+    "title": "US and China agree to extend their trade truce for 6 months",
+    "link": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+    "summary": "China and the U.S. have extended their trade truce by six months, following a meeting between President Trump and Chinese leader Xi Jinping",
+    "image": "https://s.abcnews.com/images/US/wirestory_35c0c1d24eaae230333cc930de3d7061_4x3_384.jpg",
+    "published": "2026-12-24T10:58:14+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC News US",
     "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
     "link": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547",
     "summary": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve",
@@ -3207,65 +3001,56 @@
    {
     "cat": "nat",
     "source": "ABC News US",
-    "title": "Arizona to host a rapid-response sterile fly facility for fight flesh-eating screwworm",
-    "link": "https://abcnews.com/US/wireStory/arizona-host-rapid-response-sterile-fly-facility-fight-139154039",
-    "summary": "Arizona will be home to the nation's second facility for dispersing sterile flies to combat the New World screwworm outbreak",
-    "image": "https://s.abcnews.com/images/US/wirestory_6ca0a0afa5cd665516e0bff818d06885_4x3_384.jpg",
-    "published": "2026-12-23T21:03:31+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian US",
-    "title": "Self-censorship is one of the most insidious issues of our time: please help us combat it",
-    "link": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/self-censorship-jounralism-politics",
-    "summary": "If you want to shut someone up, there are plenty of ways to do so If you want to shut someone up, there are plenty of ways to do so. You can, most drastically, kill them. Over the last decade we have seen record numbers",
-    "image": "https://i.guim.co.uk/img/media/7acb31025d38d5a3b0e3bb7435e62a161727ce00/0_338_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=891901d8ec2ad1dac6698f7dd7a725b2",
-    "published": "2026-12-23T18:55:26+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian US",
-    "title": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
-    "link": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/the-guardian-view-on-us-threats-to-havana-trump-wants-an-easy-win-cubans-are-likely-to-lose-either-way",
-    "summary": "The president longs for a distraction from political difficulties. The US is already reshaping Cuba’s future, but military action would be a terrible error A bad year end for Donald Trump may mean a worse one for Cubans,",
-    "image": "https://i.guim.co.uk/img/media/0d768eb58dee02e2eb012c7b4325b38bca97ceb6/78_0_2880_2304/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=8218e57966f4e56cd34d103ef8a726b2",
-    "published": "2026-12-23T18:25:39+00:00"
+    "title": "New York launches criminal probe into Queens hospital’s treatment of pregnant patients",
+    "link": "https://abcnews.com/US/wireStory/new-york-launches-criminal-probe-queens-hospitals-treatment-139155871",
+    "summary": "New York Gov. Kathy Hochul has announced a criminal investigation into a Queens hospital after inspectors found dozens of pregnant patients were prescribed medications without being told of the risks",
+    "image": "https://s.abcnews.com/images/US/wirestory_5ad9ab40558e4a83e571981b14a0dc1f_4x3_384.jpg",
+    "published": "2026-12-24T00:34:21+00:00"
    },
    {
     "cat": "nat",
     "source": "ABC News US",
-    "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-    "link": "https://abcnews.com/US/wireStory/uae-investors-pulling-stake-trump-family-linked-crypto-139150786",
-    "summary": "UAE investors are pulling their stake in a crypto firm linked to President Donald Trump’s family as Democrats prepare for more oversight of president",
-    "image": "https://s.abcnews.com/images/US/wirestory_fbdfe5a466c5b2edd042b62290bac7ed_4x3_384.jpg",
-    "published": "2026-12-23T18:13:18+00:00"
+    "title": "Head Start providers launch legal challenge to halt Trump overhaul of early education program",
+    "link": "https://abcnews.com/US/wireStory/head-start-providers-launch-legal-challenge-halt-trump-139157207",
+    "summary": "A national coalition of parent advocacy groups and Head Start providers has launched a legal challenge against the Trump administration's planned overhaul of the federally funded preschool program",
+    "image": "https://s.abcnews.com/images/US/wirestory_3100f5f4ab7a0db47e3cff17da96de66_4x3_384.jpg",
+    "published": "2026-12-24T00:18:22+00:00"
    },
    {
     "cat": "nat",
-    "source": "Guardian US",
-    "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-    "link": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-    "summary": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last? If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison Av",
-    "image": "https://i.guim.co.uk/img/media/33320ae351503101cffd503a65124a2ee75d56e2/6_0_1168_934/master/1168.jpg?width=140&quality=85&auto=format&fit=max&s=18aa3435c3d18b44740fc84bb238f1b9",
-    "published": "2026-12-23T12:30:32+00:00"
+    "source": "ABC News US",
+    "title": "Ohio gov urges reforms after review finds 13 reports alleging abuse of 16 siblings",
+    "link": "https://abcnews.com/US/wireStory/ohio-governor-urges-reforms-after-review-finds-13-139154978",
+    "summary": "Republican Gov. Mike DeWine is recommending sweeping changes to Ohio’s child protective system after a review found that three counties fielded 13 child welfare complaints involving 16 siblings held for an extended perio",
+    "image": "https://s.abcnews.com/images/US/wirestory_453ac7b1fdbdb8a9bea333996f0db598_4x3_384.jpg",
+    "published": "2026-12-24T00:02:21+00:00"
    },
    {
     "cat": "nat",
-    "source": "Guardian US",
-    "title": "'I have a mission' - Gavin Newsom is weighing up a 2028 run | Politics Weekly America",
-    "link": "https://www.theguardian.com/politics/video/2026/dec/23/gavin-newsom-2028-run-politics-weekly-america",
-    "summary": "Gavin Newsom says he will decide in early January whether to run for president in 2028. In February of this year though, before the Democrats won big in the midterm elections, Jonathan Freedland spoke with the governor o",
-    "image": "https://i.guim.co.uk/img/media/bd7482b2c72d19ab9c00cf2d5095f695aa03e307/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=30e592f14864fafdb73eecc5f283204d",
-    "published": "2026-12-23T12:00:31+00:00"
+    "source": "ABC News US",
+    "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
+    "link": "https://abcnews.com/US/wireStory/venezuelan-man-shot-ice-officer-texas-pleaded-guilty-139155819",
+    "summary": "A Venezuelan man who pleaded guilty to an assault charge for striking an immigration officer while driving away from a traffic stop in Texas has been released from federal custody",
+    "image": "https://s.abcnews.com/images/US/wirestory_e716611b05158b8223f2e48a57d9f7ee_4x3_384.jpg",
+    "published": "2026-12-23T22:56:57+00:00"
    },
    {
     "cat": "nat",
-    "source": "Guardian US",
-    "title": "My father believed connection could heal hatred. What happened in Watts proves him right | Bernice A King and Michael Soenen",
-    "link": "https://www.theguardian.com/commentisfree/2026/dec/23/martin-luther-king-jr-watts-documentary",
-    "summary": "Martin Luther King Jr saw fear at the root of division. A documentary by community residents traces the process of overcoming fractures Fear is fueling much of the dissension, discrimination and division of today. As my",
-    "image": "https://i.guim.co.uk/img/media/e80c9170cc98bd61d316e9f9d976793ac1234963/528_0_5278_4223/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=e09968ab399b48993b2602c706852c3f",
-    "published": "2026-12-23T11:00:31+00:00"
+    "source": "ABC News US",
+    "title": "US Rep. Grace Meng touts 'Get Home Safe' legislation in wake of NYC subway attack",
+    "link": "https://abcnews.com/US/wireStory/us-rep-grace-meng-touts-home-safe-legislation-139154678",
+    "summary": "U.S. Rep. Grace Meng of New York has detailed public safety legislation she intends to make a priority in the wake of the fatal beating of a Chinese immigrant chef on a city subway",
+    "image": "https://s.abcnews.com/images/US/wirestory_3f7d722257857b44b1a557e3f91c2c0d_4x3_384.jpg",
+    "published": "2026-12-23T22:10:18+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "ABC News US",
+    "title": "Democrats seek to halt Trump's overhaul of agencies that oversee national parks, wildlife and energy",
+    "link": "https://abcnews.com/US/wireStory/democrats-seek-halt-trumps-overhaul-agencies-oversee-national-139154404",
+    "summary": "Democratic lawmakers are calling for the Trump administration to halt its reorganization of agencies that oversee national parks, wildlife conservation and energy extraction",
+    "image": "https://s.abcnews.com/images/US/wirestory_6a6256127580fe4519f4dcc00d4ac6c8_4x3_384.jpg",
+    "published": "2026-12-23T21:03:30+00:00"
    }
   ],
   "GB": [
@@ -3524,19 +3309,19 @@
    {
     "cat": "nat",
     "source": "Guardian UK",
-    "title": "Fast track: Eurostar gears up for new future with rival Virgin",
-    "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
-    "summary": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitors Lined up in a depot in east London are members of Eurostar’s original and newer fleet; more or",
-    "image": "https://i.guim.co.uk/img/media/4640c160f2282b57db248c2717cbba4689da4604/1297_522_3888_3110/master/3888.jpg?width=140&quality=85&auto=format&fit=max&s=d8e06ba6972163475e79fab3be344de4",
+    "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+    "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+    "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen",
+    "image": "https://i.guim.co.uk/img/media/df16cd028f6dff8000c7e1d24122a9695e134d26/608_0_4295_3436/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=01cf1723129420b841ef920dc621216b",
     "published": "2026-12-27T08:00:45+00:00"
    },
    {
     "cat": "nat",
     "source": "Guardian UK",
-    "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-    "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
-    "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen",
-    "image": "https://i.guim.co.uk/img/media/df16cd028f6dff8000c7e1d24122a9695e134d26/608_0_4295_3436/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=01cf1723129420b841ef920dc621216b",
+    "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+    "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+    "summary": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitors Lined up in a depot in east London are members of Eurostar’s original and newer fleet; more or",
+    "image": "https://i.guim.co.uk/img/media/4640c160f2282b57db248c2717cbba4689da4604/1297_522_3888_3110/master/3888.jpg?width=140&quality=85&auto=format&fit=max&s=d8e06ba6972163475e79fab3be344de4",
     "published": "2026-12-27T08:00:45+00:00"
    },
    {
@@ -3813,6 +3598,15 @@
   "AU": [
    {
     "cat": "nat",
+    "source": "Guardian Australia",
+    "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+    "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season befo",
+    "image": "https://i.guim.co.uk/img/media/1eba36fe1929361c90668a7f36d77ac54d921e32/61_0_1149_919/master/1149.jpg?width=140&quality=85&auto=format&fit=max&s=df4755f222e32bafa3a5b19e92b8d1bd",
+    "published": "2026-12-27T23:39:54+00:00"
+   },
+   {
+    "cat": "nat",
     "source": "ABC Australia",
     "title": "The island that is 'the nearest thing to utopia' is at a turning point",
     "link": "https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984",
@@ -3825,7 +3619,7 @@
     "source": "ABC Australia",
     "title": "Grampians visitors asked to leave before Tuesday's catastrophic fire danger",
     "link": "https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004",
-    "summary": "Parks Victoria is asking all visitors and campers to leave park areas in the Wimmera and Mallee, including the Grampians (Gariwerd) National Park, ahead of catastrophic fire danger forecast on Tuesday.",
+    "summary": "Parks Victoria is asking campers in parks in the state's north and west to leave today because it will close all parks in the Wimmera and Mallee fire weather districts tomorrow.",
     "image": "",
     "published": "2026-12-27T23:35:09+00:00"
    },
@@ -4080,15 +3874,6 @@
     "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email , free app or daily news podcast Queenslanders are bracing for t",
     "image": "https://i.guim.co.uk/img/media/f0a81568df358634b3973d74e8ac08df1a3b8329/261_0_2027_1623/master/2027.jpg?width=140&quality=85&auto=format&fit=max&s=5ddbc2e9584bc480791ef6ccabd1dcf4",
     "published": "2026-12-27T06:21:25+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Guardian Australia",
-    "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
-    "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a clu",
-    "image": "https://i.guim.co.uk/img/media/f151ad2e7cb4919bc346b6a212dadd58fc6b5f01/203_0_1658_1326/master/1658.jpg?width=140&quality=85&auto=format&fit=max&s=b0fc3a75710270557afc66784570ff31",
-    "published": "2026-12-27T05:12:28+00:00"
    },
    {
     "cat": "nat",
@@ -4819,6 +4604,51 @@
    {
     "cat": "nat",
     "source": "Punch",
+    "title": "SERAP urges Tinubu, Atiku, Obi to reject violence",
+    "link": "https://punchng.com/serap-urges-tinubu-atiku-obi-to-reject-violence/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "SERAP urges 19 presidential candidates, including Tinubu, Atiku and Obi, to publicly reject political violence and thuggery ahead of the 2027 elections. Read More: https://punchng.com/serap-urges-tinubu-atiku-obi-to-reje",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:53:56+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "State police: Falana warns against replicating federal police abuses",
+    "link": "https://punchng.com/state-police-falana-warns-against-replicating-federal-police-abuses/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Femi Falana (SAN) warns that state police must not replicate torture, extrajudicial killings and bail payments, urging civil society control of policing. Read More: https://punchng.com/state-police-falana-warns-against-r",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:24:05+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Osimhen blows Super Lig trumpet",
+    "link": "https://punchng.com/osimhen-blows-super-lig-trumpet/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Victor Osimhen says the Turkish Super Lig will rise within years after his EA SPORTS FC 27 Team of the Year nomination, the only Nigerian on the shortlist. Read More: https://punchng.com/osimhen-blows-super-lig-trumpet/",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:22:35+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "United contact Bassey’s agent despite Fulham stance",
+    "link": "https://punchng.com/united-contact-basseys-agent-despite-fulham-stance/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Manchester United have contacted Calvin Bassey’s agents over a January move, but Fulham will not sell the Nigeria defender, Fabrizio Romano says. Read More: https://punchng.com/united-contact-basseys-agent-despite-fulham",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:20:34+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Ebonyi 2027: Wike ‘Rainbow Coalition’ plans consensus candidate against Nwifuru",
+    "link": "https://punchng.com/ebonyi-2027-wike-rainbow-coalition-plans-consensus-candidate-against-nwifuru/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Wike-backed Rainbow Coalition in Ebonyi says it will field a consensus governorship candidate in 2027 to challenge Governor Nwifuru and the ruling APC. Read More: https://punchng.com/ebonyi-2027-wike-rainbow-coalition-pl",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:14:37+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
     "title": "Atiku questions Tinubu’s capacity, alleges governance by proxy",
     "link": "https://punchng.com/atiku-questions-tinubus-capacity-alleges-governance-by-proxy/?utm_source=rss.punchng.com&utm_medium=web",
     "summary": "Atiku Abubakar accuses Tinubu of running the presidency through family and unelected associates, questioning his capacity to govern, in a Sunday statement. Read More: https://punchng.com/atiku-questions-tinubus-capacity-",
@@ -4846,6 +4676,24 @@
    {
     "cat": "nat",
     "source": "Punch",
+    "title": "ADC alleges anti-Atiku plot, APC counters",
+    "link": "https://punchng.com/adc-alleges-anti-atiku-plot-apc-counters/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "The ADC alleges a plot to block Atiku Abubakar from the 2027 elections. The APC calls the claim false, while the PDP blames the ADC’s internal crisis. Read More: https://punchng.com/adc-alleges-anti-atiku-plot-apc-counte",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:09:54+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Lawmakers pause campaigns for 2027 budget",
+    "link": "https://punchng.com/lawmakers-pause-campaigns-for-2027-budget/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Senators and Reps are returning to Abuja from campaigns ahead of Tinubu’s presentation of the 2027 Appropriation Bill to the National Assembly on Tuesday. Read More: https://punchng.com/lawmakers-pause-campaigns-for-2027",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:09:03+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
     "title": "Lost in translation: How airport announcements confuse travellers",
     "link": "https://punchng.com/lost-in-translation-how-airport-announcements-confuse-travellers/?utm_source=rss.punchng.com&utm_medium=web",
     "summary": "Unclear accents, faulty PA systems and overlapping calls make airport announcements in Nigeria hard to follow, leaving some passengers to miss flights. Read More: https://punchng.com/lost-in-translation-how-airport-annou",
@@ -4864,11 +4712,65 @@
    {
     "cat": "nat",
     "source": "Punch",
+    "title": "Bolaji Idowu: Lawyers demand release of detained hairstylist",
+    "link": "https://punchng.com/bolaji-idowu-lawyers-demand-release-of-detained-hairstylist/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Lawyers for hairstylist Callistus Obinna demand his release from Lagos police custody, alleging unlawful detention over claims involving Pastor Bolaji Idow Read More: https://punchng.com/bolaji-idowu-lawyers-demand-relea",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:04:24+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
     "title": "Lawal, Matawalle mobilise support for Tinubu in Zamfara",
     "link": "https://punchng.com/lawal-matawalle-mobilise-support-for-tinubu-in-zamfara/?utm_source=rss.punchng.com&utm_medium=web",
     "summary": "Bello Matawalle joins Governor Dauda Lawal at an APC rally in Maradun, Zamfara, to mobilise votes for President Tinubu’s 2027 re-election. Read More: https://punchng.com/lawal-matawalle-mobilise-support-for-tinubu-in-zam",
     "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
     "published": "2026-12-28T00:03:35+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Tinubu to inaugurate medical college in Benue",
+    "link": "https://punchng.com/tinubu-to-inaugurate-medical-college-in-benue/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "President Tinubu will inaugurate a College of Medicine at the Federal University of Health Sciences, Otukpo, among 10 TETFund projects in Benue State. Read More: https://punchng.com/tinubu-to-inaugurate-medical-college-i",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:03:22+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "UI wins £20,000 British Council grant",
+    "link": "https://punchng.com/ui-wins-20000-british-council-grant/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "The University of Ibadan’s Centre for Entrepreneurship and Innovation wins a £20,000 British Council grant to boost student entrepreneurship in Nigeria. Read More: https://punchng.com/ui-wins-20000-british-council-grant/",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:02:21+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Akume demands stronger publicity for Tinubu’s achievements",
+    "link": "https://punchng.com/akume-demands-stronger-publicity-for-tinubus-achievements/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "SGF George Akume urges ministers and FEC members to intensify publicity of President Tinubu’s achievements, saying communication builds public confidence. Read More: https://punchng.com/akume-demands-stronger-publicity-f",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:01:20+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "FCT police order hotels, short-lets to tighten security",
+    "link": "https://punchng.com/fct-police-order-hotels-short-lets-to-tighten-security/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "FCT police command directs hotels, serviced apartments and short-lets to verify guests’ IDs and install working CCTV cameras to curb criminal activities. Read More: https://punchng.com/fct-police-order-hotels-short-lets-",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:00:41+00:00"
+   },
+   {
+    "cat": "nat",
+    "source": "Punch",
+    "title": "Kogi communities get N50m for electrification project",
+    "link": "https://punchng.com/kogi-communities-get-n50m-for-electrification-project/?utm_source=rss.punchng.com&utm_medium=web",
+    "summary": "Kogi Commissioner Abubakar Gegu has released N50m for the electrification of Manyare, Ikara and Igbogo communities in Kogi Local Government Area. Read More: https://punchng.com/kogi-communities-get-n50m-for-electrificati",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
+    "published": "2026-12-28T00:00:27+00:00"
    },
    {
     "cat": "nat",
@@ -5088,66 +4990,12 @@
    },
    {
     "cat": "nat",
-    "source": "Punch",
-    "title": "High airfares not evidence of failed economic policy – FG",
-    "link": "https://punchng.com/high-airfares-not-evidence-of-failed-economic-policy-fg/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "The FG says high airfares are not proof of failed economic policy, citing operating costs, forex exposure and fuel prices, but admits affordability concern Read More: https://punchng.com/high-airfares-not-evidence-of-fai",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T20:24:20+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "EPL: Man Utd beat Forest 2-0 to climb out of relegation zone",
-    "link": "https://punchng.com/epl-man-utd-beat-forest-2-0-to-climb-out-of-relegation-zone/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Man Utd beat Forest 2-0 as Youri Tielemans and Marcus Rashford struck after half-time, lifting Pochettino’s side out of the Premier League bottom three. Read More: https://punchng.com/epl-man-utd-beat-forest-2-0-to-climb",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:54:32+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "Bauchi stampede: I feel guilty, gov apologises to victims’ families",
-    "link": "https://punchng.com/bauchi-stampede-i-feel-guilty-gov-apologises-to-victims-families/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Bauchi Governor Bala Mohammed says he feels guilty and apologises to families of the 21 people killed in the Government House Christmas stampede. Read More: https://punchng.com/bauchi-stampede-i-feel-guilty-gov-apologise",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:48:19+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Vanguard",
     "title": "Photos: ‘Nigeria’s future needs experience’ – says Atiku after meeting Babangida",
     "link": "https://www.vanguardngr.com/2026/12/photos-nigerias-future-needs-experience-says-atiku-after-meeting-babangida/",
     "summary": "Former Vice-President Atiku Abubakar has visited former military Head of State, Ibrahim Babangida, in Minna, Niger State, as part of consultations ahead of the 2027 presidential election. The post Photos: ‘Nigeria’s futu",
     "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/atiku-ibb-1024x1024.jpg",
     "published": "2026-12-27T19:44:44+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "2027: ADC warns against alleged plot to stop Atiku, other candidates",
-    "link": "https://punchng.com/2027-adc-warns-against-alleged-plot-to-stop-atiku-other-candidates/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "ADC warns President Tinubu he will be held responsible for any alleged plot to stop Atiku and other party candidates from contesting the 2027 elections. Read More: https://punchng.com/2027-adc-warns-against-alleged-plot-",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:41:22+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "Hezbollah warns of ‘dangerous consequences’ after Israel kills military commander",
-    "link": "https://punchng.com/hezbollah-warns-of-dangerous-consequences-after-israel-kills-military-commander/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Hezbollah warns of dangerous consequences after Israel killed military commander Mohammad Sharaf, as Lebanon’s president calls the strikes a dangerous esca Read More: https://punchng.com/hezbollah-warns-of-dangerous-cons",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:26:48+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "Sudan declares Ethiopia ‘aggressor state’",
-    "link": "https://punchng.com/sudan-declares-ethiopia-aggressor-state/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Sudan declares Ethiopia an ‘aggressor state’, accusing it of allowing RSF cross-border attacks near Gallabat. Ethiopia denies involvement as thousands flee Read More: https://punchng.com/sudan-declares-ethiopia-aggressor",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:25:34+00:00"
    },
    {
     "cat": "nat",
@@ -5169,33 +5017,6 @@
    },
    {
     "cat": "nat",
-    "source": "Punch",
-    "title": "Hezbollah confirms death of senior commander in Israeli strike",
-    "link": "https://punchng.com/hezbollah-confirms-death-of-senior-commander-in-israeli-strike/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Hezbollah said Sunday an Israeli strike killed one of the armed group’s senior commanders south of Lebanon’s capital. The Israeli military said the previous day it had conducted an airstrike near Beirut targeting the hea",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:10:43+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "2027: Makinde proposes 50 free electricity units, N200 credit per litre of petrol",
-    "link": "https://punchng.com/2027-makinde-proposes-50-free-electricity-units-n200-credit-per-litre-of-petrol/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "APM presidential candidate Seyi Makinde proposes 50 free monthly electricity units and a N200 credit per litre of petrol if elected president in 2027. Read More: https://punchng.com/2027-makinde-proposes-50-free-electric",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:07:39+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "100 arrested, 31 police officers injured in Israel anti-government riots",
-    "link": "https://punchng.com/100-arrested-31-police-officers-injured-in-israel-anti-government-riots/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Israeli police arrested 100 people and 31 officers were injured in Tel Aviv riots after a protest against Prime Minister Gadi Eisenkot’s government. Read More: https://punchng.com/100-arrested-31-police-officers-injured-",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:07:34+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Vanguard",
     "title": "Atiku to Tinubu: If campaign is exhausting, how can you govern Nigeria?",
     "link": "https://www.vanguardngr.com/2026/12/atiku-to-tinubu-if-campaign-is-exhausting-how-can-you-govern-nigeria/",
@@ -5214,15 +5035,6 @@
    },
    {
     "cat": "nat",
-    "source": "Punch",
-    "title": "Adamawa records 744 human rights violation complaints in 2026 – NHRC",
-    "link": "https://punchng.com/adamawa-records-744-human-rights-violation-complaints-in-2026-nhrc/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "NHRC says Adamawa received 744 human rights violation complaints between January and December 24, 2026, with 75 per cent of cases handled and concluded. Read More: https://punchng.com/adamawa-records-744-human-rights-vio",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:01:51+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Vanguard",
     "title": "Tinubu must answer allegations of state complicity in insecurity or vacate office – NDC",
     "link": "https://www.vanguardngr.com/2026/12/tinubu-must-answer-allegations-of-state-complicity-in-insecurity-or-vacate-office-ndc/",
@@ -5232,39 +5044,12 @@
    },
    {
     "cat": "nat",
-    "source": "Punch",
-    "title": "APC campaign accuses Obi of diverting attention from asset declaration allegations",
-    "link": "https://punchng.com/apc-campaign-accuses-obi-of-diverting-attention-from-asset-declaration-allegations/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "The All Progressives Congress Presidential Campaign Council has accused the presidential candidate of the Nigeria Democratic Congress, Peter Obi, of attempting to divert public attention from… Read More: https://punchng.",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T19:00:06+00:00"
-   },
-   {
-    "cat": "nat",
     "source": "Vanguard",
     "title": "Yuletide: Zone 9 AIG warns against stampede at public gift distribution",
     "link": "https://www.vanguardngr.com/2026/12/yuletide-zone-9-aig-warns-against-stampede-at-public-gift-distribution/",
     "summary": "The Assistant Inspector-General of Police in charge of Zone 9, Umuahia, CP Enechukwu Cyriacus, has warned against overcrowding and possible stampedes during public distribution of food, cash, gifts and other relief mater",
     "image": "https://cdn.vanguardngr.com/wp-content/uploads/2026/12/Cyriacus-807x1024.jpeg",
     "published": "2026-12-27T18:57:57+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "Oyo LG poll: 15 parties to contest as electoral body distributes sensitive materials",
-    "link": "https://punchng.com/oyo-lg-poll-15-parties-to-contest-as-electoral-body-distributes-sensitive-materials/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "OYSIEC begins distributing sensitive materials for Tuesday’s Oyo LG poll, with 15 parties contesting in 33 councils and 18,000 police personnel deployed. Read More: https://punchng.com/oyo-lg-poll-15-parties-to-contest-a",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T18:55:33+00:00"
-   },
-   {
-    "cat": "nat",
-    "source": "Punch",
-    "title": "Stampedes: Police issue safety rules for palliative sharing in Osun, Rivers, Kaduna",
-    "link": "https://punchng.com/stampedes-police-issue-safety-rules-for-palliative-sharing-in-osun-rivers-kaduna/?utm_source=rss.punchng.com&utm_medium=web",
-    "summary": "Police in Osun, Rivers and Kaduna urge organisers of palliative distribution to notify them and adopt crowd control measures to prevent festive season stam Read More: https://punchng.com/stampedes-police-issue-safety-rul",
-    "image": "https://cdn.punchng.com/wp-content/uploads/2020/08/18131509/punch-logo-500x179-1.png",
-    "published": "2026-12-27T18:53:05+00:00"
    }
   ],
   "ZA": [
@@ -5487,19 +5272,19 @@
    {
     "cat": "nat",
     "source": "IOL",
-    "title": "July 2021 unrest: Five years on, key questions remain unanswered",
-    "link": "https://iol.co.za/news/south-africa/2026-12-27-july-2021-unrest-five-years-on-key-questions-remain-unanswered/",
-    "summary": "Five years after the July 2021 unrest claimed 353 lives and caused billions in damage, the SAHRC says accountability, reparations and community healing remain unfinished.",
-    "image": "https://iol-prod.appspot.com/image/6637cf4f256950f8c6b51bebcb173e3b934431b7",
+    "title": "New Zealand 109-3 with third Test against Australia on knife edge",
+    "link": "https://iol.co.za/sport/cricket/2026-12-27-new-zealand-109-3-with-third-test-against-australia-on-knife-edge/",
+    "summary": "New Zealand finished day two of the third Test on 109-3 at the MCG, trailing Australia’s first-innings 228 by 119 runs after losing three wickets in the final session.",
+    "image": "https://iol-prod.appspot.com/image/3069e933ee01c25b0fc7ed58fd4e1c446f5f4833",
     "published": "2026-12-27T08:00:00+00:00"
    },
    {
     "cat": "nat",
     "source": "IOL",
-    "title": "New Zealand 109-3 with third Test against Australia on knife edge",
-    "link": "https://iol.co.za/sport/cricket/2026-12-27-new-zealand-109-3-with-third-test-against-australia-on-knife-edge/",
-    "summary": "New Zealand finished day two of the third Test on 109-3 at the MCG, trailing Australia’s first-innings 228 by 119 runs after losing three wickets in the final session.",
-    "image": "https://iol-prod.appspot.com/image/3069e933ee01c25b0fc7ed58fd4e1c446f5f4833",
+    "title": "July 2021 unrest: Five years on, key questions remain unanswered",
+    "link": "https://iol.co.za/news/south-africa/2026-12-27-july-2021-unrest-five-years-on-key-questions-remain-unanswered/",
+    "summary": "Five years after the July 2021 unrest claimed 353 lives and caused billions in damage, the SAHRC says accountability, reparations and community healing remain unfinished.",
+    "image": "https://iol-prod.appspot.com/image/6637cf4f256950f8c6b51bebcb173e3b934431b7",
     "published": "2026-12-27T08:00:00+00:00"
    },
    {
